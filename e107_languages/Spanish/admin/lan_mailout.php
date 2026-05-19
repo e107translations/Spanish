@@ -1,258 +1,265 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 18:19:23
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("CORE_DATE_ORDER", "DMY");
-define("LAN_MAILOUT_01", "De nombre");
-define("LAN_MAILOUT_02", "De correo electrónico");
-define("LAN_MAILOUT_03", "Para");
-define("LAN_MAILOUT_04", "CC");
-define("LAN_MAILOUT_05", "BCC");
-define("LAN_MAILOUT_06", "Asunto");
-define("LAN_MAILOUT_07", "Archivo adjunto");
-define("LAN_MAILOUT_08", "Enviar correo electrónico");
-define("LAN_MAILOUT_09", "Enviar formato de");
-define("LAN_MAILOUT_10", "Usuario suscrito");
-define("LAN_MAILOUT_11", "Introducir Variables");
-define("LAN_MAILOUT_12", "Todos los usuarios");
-define("LAN_MAILOUT_13", "Todos los usuarios no verificados");
-define("LAN_MAILOUT_14", "Nombre para mostrar");
-define("LAN_MAILOUT_15", "Envio de correo");
-define("LAN_MAILOUT_16", "Nombre de usuario");
-define("LAN_MAILOUT_17", "Enlace de suscripción");
-define("LAN_MAILOUT_18", "ID de usuario");
-define("LAN_MAILOUT_19", "Ninguna dirección de correo electrónico de destino especificada");
-define("LAN_MAILOUT_20", "Ruta de acceso de sendmail");
-define("LAN_MAILOUT_21", "Entradas de correo electrónico a granel");
-define("LAN_MAILOUT_22", "Hay actualmente no hay entradas guardadas");
-define("LAN_MAILOUT_23", "clase de usuario:");
-define("LAN_MAILOUT_24", "email(s) está listos para ser enviados");
-define("LAN_MAILOUT_25", "Bulto postal controles");
-define("LAN_MAILOUT_26", "Correo a granel una pausa cada");
-define("LAN_MAILOUT_27", "correos electrónicos para");
-define("LAN_MAILOUT_28", "Guardar los cambios");
-define("LAN_MAILOUT_29", "segundos");
-define("LAN_MAILOUT_30", "Utilizado sobre todo con keepalive SMTP. Una pausa de más de 30 segundos puede causar el explorador en tiempo de espera");
-define("LAN_MAILOUT_31", "Procesamiento de correo electrónico devuelto");
-define("LAN_MAILOUT_33", "Servidor de correo entrante");
-define("LAN_MAILOUT_34", "Cuenta (usuario) nombre");
-define("LAN_MAILOUT_36", "Eliminar Mails devueltos después de comprobar");
-define("LAN_MAILOUT_37", "Proceder");
-define("LAN_MAILOUT_38", "Cancelar");
-define("LAN_MAILOUT_39", "Un correo electrónico a");
-define("LAN_MAILOUT_41", "antes de enviar correo desde esta página.");
-define("LAN_MAILOUT_43", "Nombre de usuario");
-define("LAN_MAILOUT_44", "Inicio de sesión de usuario");
-define("LAN_MAILOUT_45", "Correo electrónico del usuario");
-define("LAN_MAILOUT_46", "Usuario Match");
-define("LAN_MAILOUT_47", "contiene");
-define("LAN_MAILOUT_48", "es igual a");
-define("LAN_MAILOUT_51", "Asunto");
-define("LAN_MAILOUT_52", "Última mod");
-define("LAN_MAILOUT_53", "Administradores");
-define("LAN_MAILOUT_54", "Del uno mismo");
-define("LAN_MAILOUT_55", "Clase de usuario");
-define("LAN_MAILOUT_56", "Última visita (dd-mm-aa)");
-define("LAN_MAILOUT_57", "Enviar mensajes de correo electrónico SMTP a granel en bloques");
-define("LAN_MAILOUT_67", "No se podría enviar el correo electrónico. Revise su configuración de SMTP, seleccione otro método de correo electrónico y vuelva a intentarlo.");
-define("LAN_MAILOUT_68", "Usuarios registrados");
-define("LAN_MAILOUT_69", "los partidos, después");
-define("LAN_MAILOUT_70", "desnudaron de duplicados.");
-define("LAN_MAILOUT_71", "Total de correos electrónicos para enviar");
-define("LAN_MAILOUT_72", "Registro de envío");
-define("LAN_MAILOUT_73", "Sin registro");
-define("LAN_MAILOUT_74", "Sólo registro (no enviar)");
-define("LAN_MAILOUT_75", "Registro y envío");
-define("LAN_MAILOUT_76", "Incluyen información de correo electrónico en el registro");
-define("LAN_MAILOUT_77", "Fuentes de la dirección de correo electrónico");
-define("LAN_MAILOUT_78", "Estado de envío");
-define("LAN_MAILOUT_79", "No hay correo para mostrar");
-define("LAN_MAILOUT_81", "El correo ha sido enviado con éxito, por favor revise su bandeja de entrada.");
-define("LAN_MAILOUT_82", "Correos enviados");
-define("LAN_MAILOUT_83", "Mails para ir");
-define("LAN_MAILOUT_84", "ID de correo");
-define("LAN_MAILOUT_85", "Creador");
-define("LAN_MAILOUT_86", "Volver a enviar");
-define("LAN_MAILOUT_87", "Servidor SMTP");
-define("LAN_MAILOUT_88", "Nombre de usuario SMTP");
-define("LAN_MAILOUT_89", "Contraseña de SMTP");
-define("LAN_MAILOUT_90", "Características de SMTP");
-define("LAN_MAILOUT_91", "POP antes de SMTP");
-define("LAN_MAILOUT_92", "SSL");
-define("LAN_MAILOUT_93", "TLS");
-define("LAN_MAILOUT_94", "(Usar SSL en gmail/googlemail)");
-define("LAN_MAILOUT_95", "Utilizar VERP por correo a granel");
-define("LAN_MAILOUT_97", "Resultados Mailer");
-define("LAN_MAILOUT_98", "Entradas huérfanas");
-define("LAN_MAILOUT_99", "Confirmar envío de reintento");
-define("LAN_MAILOUT_100", "Mensaje");
-define("LAN_MAILOUT_101", "Detalle del correo electrónico");
-define("LAN_MAILOUT_102", "Detalle de envío");
-define("LAN_MAILOUT_103", "Resultados de los intentos de enviar");
-define("LAN_MAILOUT_104", "No intento enviar, o error al guardar el resultado");
-define("LAN_MAILOUT_105", "Detalles de un máximo de 10 fallos");
-define("LAN_MAILOUT_106", "No se podría enviar el correo electrónico. Parece que el servidor no está configurado correctamente para enviar mensajes de correo electrónico, por favor intente de nuevo utilizando SMTP, o póngase en contacto con sus anfitriones y les pedimos que compruebe su sendmail / configuración del servidor de correo electrónico.");
-define("LAN_MAILOUT_107", "en");
-define("LAN_MAILOUT_108", "Resultado");
-define("LAN_MAILOUT_109", "Ver detalle");
-define("LAN_MAILOUT_110", "Enviar correo electrónico de prueba");
-define("LAN_MAILOUT_111", "Título de correo electrónico (no enviado)");
-define("LAN_MAILOUT_112", "Enviar correo electrónico de prueba a");
-define("LAN_MAILOUT_113", "Correo electrónico de prueba de");
-define("LAN_MAILOUT_114", "Este es un email de prueba, parece que la configuración de correo electrónico estén funcionando ok! [br] [br] Saludos [br] desde el sistema web de e107.");
-define("LAN_MAILOUT_115", "Método de correo electrónico");
-define("LAN_MAILOUT_116", "Si no está seguro, deje como php");
-define("LAN_MAILOUT_117", "completa");
-define("LAN_MAILOUT_118", "Haga clic en proceder ' para empezar a enviar mensajes de correo electrónico. Haga clic en 'Cancelar' para detener el funcionamiento. Una vez completado, seleccione otra página. Correos electrónicos no enviados cal ver a través de la pantalla de estado de envío");
-define("LAN_MAILOUT_119", "Registro sólo, con errores");
-define("LAN_MAILOUT_120", "Tipo de cuenta");
-define("LAN_MAILOUT_121", "Estándar POP3");
-define("LAN_MAILOUT_122", "POP3, TLS desactivado");
-define("LAN_MAILOUT_123", "POP3 con TLS");
-define("LAN_MAILOUT_124", "IMAP");
-define("LAN_MAILOUT_125", "Sólo texto");
-define("LAN_MAILOUT_126", "Texto y HTML");
-define("LAN_MAILOUT_127", "Incluir el tema");
-define("LAN_MAILOUT_128", "Enviar Error");
-define("LAN_MAILOUT_129", "Fecha de caducidad");
-define("LAN_MAILOUT_130", "Fecha de creación");
-define("LAN_MAILOUT_131", "Envío iniciado");
-define("LAN_MAILOUT_132", "Envío completo");
-define("LAN_MAILOUT_134", "Prioridad");
-define("LAN_MAILOUT_136", "Estado salgan");
-define("LAN_MAILOUT_137", "Ref correo");
-define("LAN_MAILOUT_138", "Estado de correo electrónico");
-define("LAN_MAILOUT_139", "Fecha activo");
-define("LAN_MAILOUT_140", "Correo electrónico destinatario");
-define("LAN_MAILOUT_141", "Nombre del destinatario");
-define("LAN_MAILOUT_142", "ID de usuario destinatario");
-define("LAN_MAILOUT_143", "Recipiente ref.");
-define("LAN_MAILOUT_144", "Reboto");
-define("LAN_MAILOUT_145", "Nuevo correo electrónico guardado");
-define("LAN_MAILOUT_146", "Error al guardar correo electrónico");
-define("LAN_MAILOUT_147", "Correo electrónico actualizado");
-define("LAN_MAILOUT_148", "Valores de usuario");
-define("LAN_MAILOUT_149", "Correo electrónico del remitente");
-define("LAN_MAILOUT_150", "Nombre del remitente");
-define("LAN_MAILOUT_151", "Copiar a");
-define("LAN_MAILOUT_152", "Copia oculta a");
-define("LAN_MAILOUT_153", "Archivos adjuntos");
-define("LAN_MAILOUT_154", "Enviar formato de");
-define("LAN_MAILOUT_155", "Selectores de");
-define("LAN_MAILOUT_156", "Número máximo de correos electrónicos para enviar por garrapata scheduler");
-define("LAN_MAILOUT_157", "Valor dependerá de una serie de factores, incluyendo la frecuencia con su trabajo de programador de cola de correo se activa y la tasa a la que su ISP aceptará correo saliente. Cero para despejar la cola cada hora");
-define("LAN_MAILOUT_158", "Enviar ahora");
-define("LAN_MAILOUT_159", "Mantenga el correo electrónico");
-define("LAN_MAILOUT_160", "Cancelar enviar");
-define("LAN_MAILOUT_161", "¡ IMPORTANTE! Este archivo parece no existir");
-define("LAN_MAILOUT_162", "¡ IMPORTANTE! Usted necesita para hacer este archivo ejecutable");
-define("LAN_MAILOUT_163", "Editar/enviar correo");
-define("LAN_MAILOUT_164", "Información de correo electrónico no se encuentra");
-define("LAN_MAILOUT_165", "Confirmar borrar el siguiente correo electrónico almacenado, incluyendo los registros de beneficiarios");
-define("LAN_MAILOUT_166", "Ref de correo borrado general error:  [x]");
-define("LAN_MAILOUT_167", "Ref de contenido mail eliminar error:  [x]");
-define("LAN_MAILOUT_168", "Ref contenido correo eliminado: [x]");
-define("LAN_MAILOUT_169", "Ref de destinatarios de correo eliminar error:  [x]");
-define("LAN_MAILOUT_170", "Eliminados--NUM--recipientes para ref correo: [x]");
-define("LAN_MAILOUT_171", "Confirmar correo electrónico eliminar");
-define("LAN_MAILOUT_172", "Correo tipo estado");
-define("LAN_MAILOUT_173", "Receptores de");
-define("LAN_MAILOUT_174", "Error de comprobación de seguridad: [x] [z]");
-define("LAN_MAILOUT_175", "Antes de");
-define("LAN_MAILOUT_176", "Igual a");
-define("LAN_MAILOUT_177", "Después de la");
-define("LAN_MAILOUT_178", "Última visita");
-define("LAN_MAILOUT_179", "Confirmar correo electrónico enviar");
-define("LAN_MAILOUT_180", "Criterios de selección:");
-define("LAN_MAILOUT_181", "Mostrar los destinatarios");
-define("LAN_MAILOUT_182", "Tablas de base de datos ordenada");
-define("LAN_MAILOUT_183", "Base de datos de error linéa");
-define("LAN_MAILOUT_184", "Arreglado la base de datos");
-define("LAN_MAILOUT_185", "Mensajes de correo electrónico a enviar cola");
-define("LAN_MAILOUT_186", "Ref de correo pone error general: [x] en espera");
-define("LAN_MAILOUT_187", "Correo electrónico [x] puesto en espera");
-define("LAN_MAILOUT_188", "Error general al enviar ref correo: [x]");
-define("LAN_MAILOUT_189", "Dirección de prueba");
-define("LAN_MAILOUT_190", "Crear/Enviar correo");
-define("LAN_MAILOUT_191", "Correos guardados");
-define("LAN_MAILOUT_192", "Correo terminado");
-define("LAN_MAILOUT_193", "Correo pendiente");
-define("LAN_MAILOUT_194", "Correo llevado a cabo");
-define("LAN_MAILOUT_200", "No tema especificado");
-define("LAN_MAILOUT_201", "No hay datos significativos para el correo electrónico");
-define("LAN_MAILOUT_202", "No hay texto en cuerpo del correo electrónico");
-define("LAN_MAILOUT_203", "Ningún nombre de remitente especificado");
-define("LAN_MAILOUT_204", "Ninguna dirección de correo electrónico de remitente especificada");
-define("LAN_MAILOUT_205", "Error de formato de envío de correo electrónico");
-define("LAN_MAILOUT_206", "Inválido correo ID ([x]) especificado");
-define("LAN_MAILOUT_207", "Error de carga de la plantilla");
-define("LAN_MAILOUT_208", "Error de conversión de la plantilla");
-define("LAN_MAILOUT_211", "Enviado");
-define("LAN_MAILOUT_212", "No se pudo");
-define("LAN_MAILOUT_213", "Reboto");
-define("LAN_MAILOUT_214", "Para enviar");
-define("LAN_MAILOUT_215", "Guardado");
-define("LAN_MAILOUT_216", "Código de error");
-define("LAN_MAILOUT_217", "Llevó a cabo");
-define("LAN_MAILOUT_218", "Cancelado");
-define("LAN_MAILOUT_219", "Parcial");
-define("LAN_MAILOUT_220", "ID [x]  de correo electrónico--cancelado");
-define("LAN_MAILOUT_221", "Correo electrónico cancelación de error con ID [x]");
-define("LAN_MAILOUT_222", "Formato de correo electrónico predeterminado");
-define("LAN_MAILOUT_223", "(Utilizado por algunos mensajes de correo electrónico generados por el sistema)");
-define("LAN_MAILOUT_224", "Imágenes Inc.");
-define("LAN_MAILOUT_225", "Incluir imágenes en correo electrónico");
-define("LAN_MAILOUT_226", " [x] huérfanos beneficiarios registros quitados");
-define("LAN_MAILOUT_227", "Se borraron [x] registros de [y]");
-define("LAN_MAILOUT_228", "[x] anomalías en mail_content corregidas; registros: [y]");
-define("LAN_MAILOUT_229", "ID de correo electrónico [x] puesto en espera");
-define("LAN_MAILOUT_230", "Error al mantener el correo electrónico con ID [x]");
-define("LAN_MAILOUT_231", "Correos electrónicos devueltos - método de procesamiento");
-define("LAN_MAILOUT_232", "Ninguno");
-define("LAN_MAILOUT_233", "Script de proceso de auto");
-define("LAN_MAILOUT_234", "Cuenta de correo");
-define("LAN_MAILOUT_235", "(Tu servidor debe reenviar o pipa de la dirección de correo arriba a la ruta del script anterior).");
-define("LAN_MAILOUT_236", "Última despedida procesada");
-define("LAN_MAILOUT_237", "Contadores de resumen actualizados en [x] correos electrónicos");
-define("LAN_MAILOUT_238", "Tiempo más temprano para enviar");
-define("LAN_MAILOUT_239", "Último momento para enviar");
-define("LAN_MAILOUT_240", "Notificarme cuando se ejecuta completa");
-define("LAN_MAILOUT_241", "(Esto es además de la norma e107 notificar a opciones)");
-define("LAN_MAILOUT_242", "Opciones adicionales (sólo cuando el envío)");
-define("LAN_MAILOUT_243", "Notificar a");
-define("LAN_MAILOUT_244", "Correo electrónico:");
-define("LAN_MAILOUT_245", "Busque automáticamente rebotes");
-define("LAN_MAILOUT_246", "Si está marcada, tendrá que activar la tarea en el programador");
-define("LAN_MAILOUT_247", "Información de correo electrónico:");
-define("LAN_MAILOUT_248", "Estado de finalización:");
-define("LAN_MAILOUT_249", "Enviar los resultados:");
-define("LAN_MAILOUT_250", "--- Final de notificación ---");
-define("LAN_MAILOUT_251", "Copiar y editar");
-define("LAN_MAILOUT_252", "Hace varias comprobaciones de consistencia en los datos, corrige cuenta, borra los datos temporales");
-define("LAN_MAILOUT_253", "No receptores encontrados - Compruebe la base de datos");
-define("LAN_MAILOUT_254", "Correo electrónico con plantillas de vista");
-define("LAN_MAILOUT_255", "Plantilla correo electrónico, ID:");
-define("LAN_MAILOUT_256", "Volver");
-define("LAN_MAILOUT_257", "Plantilla generada");
-define("LAN_MAILOUT_259", "No hay 'fuentes de direcciones de correo electrónico' seleccionadas en Preferencias");
-define("LAN_SEND", "Enviar");
-define("LAN_HOLD", "Mantenga");
-define("LAN_MAILOUT_260", "Tipo de usuario");
-define("LAN_MAILOUT_261", "Puerta SMTP");
-define("LAN_MAILOUT_262", "Previsualización de plantillas");
-define("LAN_MAILOUT_263", "Total de beneficiarios");
-define("LAN_MAILOUT_264", "Insertar medios");
-define("LAN_MAILOUT_265", "Pendiente");
-define("LAN_MAILOUT_266", "Activo máximo");
-define("LAN_MAILOUT_267", "Generar claves públicas/privadas");
-define("LAN_MAILOUT_268", "Modo de desarrollador solamente");
-define("LAN_MAILOUT_269", "Envíar después");
-define("LAN_MAILOUT_270", "Prueba de conexión SMTP");
-define("LAN_MAILOUT_271", "Autenticación fallida con nombre de usuario ([x]) y contraseña ([y]):");
+
+// TODO - LANS - MAJOR LAN REWRITE NEEDED 
+
+return [
+	'CORE_DATE_ORDER' => "dmy",                                                   
+	'LAN_MAILOUT_01' => "Nombre del remitente",
+	'LAN_MAILOUT_02' => "Correo del remitente",
+	'LAN_MAILOUT_03' => "Para",
+	'LAN_MAILOUT_04' => "Cc",
+	'LAN_MAILOUT_05' => "Bcc",
+	'LAN_MAILOUT_06' => "Asunto",
+	'LAN_MAILOUT_07' => "Adjunto",
+	'LAN_MAILOUT_08' => "Enviar correo",
+	'LAN_MAILOUT_09' => "Formato de envío",
+	'LAN_MAILOUT_10' => "Usuario suscrito",
+	'LAN_MAILOUT_11' => "Insertar variables",
+	'LAN_MAILOUT_12' => "Todos los usuarios",
+	'LAN_MAILOUT_13' => "Todos los usuarios no verificados",
+	'LAN_MAILOUT_14' => "Nombre mostrado",
+	'LAN_MAILOUT_15' => "Envío masivo",
+	'LAN_MAILOUT_16' => "Nombre de usuario",
+	'LAN_MAILOUT_17' => "Enlace de registro",
+	'LAN_MAILOUT_18' => "ID de usuario",
+	'LAN_MAILOUT_19' => "No se especificó dirección de correo destino",
+	'LAN_MAILOUT_20' => "Ruta de Sendmail",
+	'LAN_MAILOUT_21' => "Entradas de envío masivo",
+	'LAN_MAILOUT_22' => "Actualmente no hay entradas guardadas",
+	'LAN_MAILOUT_23' => "clase de usuario: ",
+	'LAN_MAILOUT_24' => "correo(s) listo(s) para enviar",
+	'LAN_MAILOUT_25' => "Controles de envío masivo",
+	'LAN_MAILOUT_26' => "Pausar el envío masivo cada",
+	'LAN_MAILOUT_27' => "correos durante ",
+	'LAN_MAILOUT_28' => "Guardar cambios",
+	'LAN_MAILOUT_29' => "segundos",
+	'LAN_MAILOUT_30' => "Usado principalmente con SMTP keepalive. Una pausa mayor a 30 segundos puede hacer que el navegador expire.",
+	'LAN_MAILOUT_31' => "Procesamiento de correos rebotados",
+	'LAN_MAILOUT_33' => "Servidor de correo entrante",
+	'LAN_MAILOUT_34' => "Nombre de cuenta (usuario)",
+	'LAN_MAILOUT_36' => "Eliminar correos rebotados tras comprobar",
+	'LAN_MAILOUT_37' => "Continuar",
+	'LAN_MAILOUT_38' => "Cancelar",
+	'LAN_MAILOUT_39' => "Enviando correos",
+	'LAN_MAILOUT_41' => "antes de enviar correos desde esta página.",
+	'LAN_MAILOUT_43' => "Nombre de usuario",
+	'LAN_MAILOUT_44' => "Inicio de sesión del usuario",
+	'LAN_MAILOUT_45' => "Correo del usuario",
+	'LAN_MAILOUT_46' => "Coincidencia de usuario",
+	'LAN_MAILOUT_47' => "contiene",
+	'LAN_MAILOUT_48' => "igual a",
+	'LAN_MAILOUT_51' => "Asunto",
+	'LAN_MAILOUT_52' => "Última modificación",
+	'LAN_MAILOUT_53' => "Administradores",
+	'LAN_MAILOUT_54' => "Propio",
+	'LAN_MAILOUT_55' => "Clase de usuario",
+	'LAN_MAILOUT_56' => "Última visita",
+	'LAN_MAILOUT_57' => "Enviar correos SMTP masivos en bloques",            
+	'LAN_MAILOUT_67' => "No se pudo enviar el correo. Revisa tu configuración SMTP o selecciona otro método de envío e inténtalo de nuevo.",
+	'LAN_MAILOUT_68' => "Usuarios registrados",
+	'LAN_MAILOUT_69' => "coincidencias, tras ",
+	'LAN_MAILOUT_70' => " duplicados eliminados.",
+	'LAN_MAILOUT_71' => "Total de correos a enviar",
+	'LAN_MAILOUT_72' => "Registro de envíos",
+	'LAN_MAILOUT_73' => "Sin registro",
+	'LAN_MAILOUT_74' => "Solo registro (sin enviar)",
+	'LAN_MAILOUT_75' => "Registrar y enviar",
+	'LAN_MAILOUT_76' => "Incluir info de correo en registro",
+	'LAN_MAILOUT_77' => "Fuentes de direcciones de correo",
+	'LAN_MAILOUT_78' => "Estado del envío",
+	'LAN_MAILOUT_79' => "No hay envíos para mostrar",
+	'LAN_MAILOUT_81' => "El correo se envió correctamente, revisa tu bandeja.",
+	'LAN_MAILOUT_82' => "Correos enviados",
+	'LAN_MAILOUT_83' => "Correos pendientes",
+	'LAN_MAILOUT_84' => "ID de correo",
+	'LAN_MAILOUT_85' => "Originador",
+	'LAN_MAILOUT_86' => "Reenviar",
+	'LAN_MAILOUT_87' => "Servidor SMTP",
+	'LAN_MAILOUT_88' => "Usuario SMTP",
+	'LAN_MAILOUT_89' => "Contraseña SMTP",
+	'LAN_MAILOUT_90' => "Características SMTP",
+	'LAN_MAILOUT_91' => "POP antes de SMTP",
+	'LAN_MAILOUT_92' => "SSL",
+	'LAN_MAILOUT_93' => "TLS",
+	'LAN_MAILOUT_94' => "(Usa SSL para gmail/googlemail)",
+	'LAN_MAILOUT_95' => "Usar VERP para envíos masivos",
+	'LAN_MAILOUT_97' => "Resultados del envío",
+	'LAN_MAILOUT_98' => "Entradas huérfanas",
+	'LAN_MAILOUT_99' => "Confirmar reintentar envío",
+	'LAN_MAILOUT_100' => "Mensaje",
+	'LAN_MAILOUT_101' => "Detalle del correo",
+	'LAN_MAILOUT_102' => "Detalle del envío",
+	'LAN_MAILOUT_103' => "Resultados de intentos de envío",
+	'LAN_MAILOUT_104' => "Sin intento de envío o error guardando resultado",
+	'LAN_MAILOUT_105' => "Detalles de hasta 10 fallos",
+	'LAN_MAILOUT_106' => "No se pudo enviar el correo. Parece que tu servidor no está configurado correctamente. Intenta usar SMTP o contacta a tu proveedor.",
+	'LAN_MAILOUT_107' => "en",
+	'LAN_MAILOUT_108' => "Resultado",
+	'LAN_MAILOUT_109' => "Mostrar detalle",
+	'LAN_MAILOUT_110' => "Enviar correo de prueba",
+	'LAN_MAILOUT_111' => "Título del correo (no enviado)",
+	'LAN_MAILOUT_112' => "Enviar prueba a",
+	'LAN_MAILOUT_113' => "Correo de prueba desde",
+	'LAN_MAILOUT_114' => "¡Este es un correo de prueba, tu configuración funciona correctamente! [br][br] Saludos, [br] el sistema e107.",
+	'LAN_MAILOUT_115' => "Método de envío masivo",
+	'LAN_MAILOUT_116' => "Si no estás seguro, déjalo como php",
+	'LAN_MAILOUT_117' => "completado",
+	'LAN_MAILOUT_118' => "Haz clic en 'Continuar' para empezar. Usa 'Cancelar' para detener. Al terminar, selecciona otra página. Los correos no enviados se ven en 'Estado de envíos'.",
+	'LAN_MAILOUT_119' => "Solo registro con errores",
+	'LAN_MAILOUT_120' => "Tipo de cuenta",
+	'LAN_MAILOUT_121' => "POP3 estándar",
+	'LAN_MAILOUT_122' => "POP3, TLS desactivado",
+	'LAN_MAILOUT_123' => "POP3 con TLS",
+	'LAN_MAILOUT_124' => "IMAP",
+	'LAN_MAILOUT_125' => "Solo texto",
+	'LAN_MAILOUT_126' => "Texto y HTML",
+	'LAN_MAILOUT_127' => "Incluir tema",
+	'LAN_MAILOUT_128' => "Error de envío",
+	'LAN_MAILOUT_129' => "Fecha de expiración",
+	'LAN_MAILOUT_130' => "Fecha de creación",
+	'LAN_MAILOUT_131' => "Envío iniciado",
+	'LAN_MAILOUT_132' => "Envío completado",
+	'LAN_MAILOUT_134' => "Prioridad",
+	'LAN_MAILOUT_136' => "Estado del envío",
+	'LAN_MAILOUT_137' => "Ref. de correo",
+	'LAN_MAILOUT_138' => "Estado del correo",
+	'LAN_MAILOUT_139' => "Fecha activa",
+	'LAN_MAILOUT_140' => "Correo del destinatario",
+	'LAN_MAILOUT_141' => "Nombre del destinatario",
+	'LAN_MAILOUT_142' => "ID del destinatario",
+	'LAN_MAILOUT_143' => "Ref. del destinatario",
+	'LAN_MAILOUT_144' => "Rebotado",
+	'LAN_MAILOUT_145' => "Nuevo correo guardado",
+	'LAN_MAILOUT_146' => "Error guardando correo",
+	'LAN_MAILOUT_147' => "Correo actualizado",
+	'LAN_MAILOUT_148' => "Valores de usuario",
+	'LAN_MAILOUT_149' => "Correo del remitente",
+	'LAN_MAILOUT_150' => "Nombre del remitente",
+	'LAN_MAILOUT_151' => "Copiar a",
+	'LAN_MAILOUT_152' => "Copia oculta a",
+	'LAN_MAILOUT_153' => "Adjuntos",
+	'LAN_MAILOUT_154' => "Formato de envío",
+	'LAN_MAILOUT_155' => "Selectores",
+	'LAN_MAILOUT_156' => "Máximo de correos por ejecución del planificador",
+	'LAN_MAILOUT_157' => "Depende de factores como frecuencia del planificador y límites de tu ISP. Cero para vaciar cola cada vez",
+	'LAN_MAILOUT_158' => "Enviar ahora",
+	'LAN_MAILOUT_159' => "Pausar correo",
+	'LAN_MAILOUT_160' => "Cancelar envío",
+	'LAN_MAILOUT_161' => "¡IMPORTANTE! Este archivo parece no existir",
+	'LAN_MAILOUT_162' => "¡IMPORTANTE! Necesitas hacer este archivo ejecutable",
+	'LAN_MAILOUT_163' => "Editar/Enviar correo",
+	'LAN_MAILOUT_164' => "Información del correo no encontrada",
+	'LAN_MAILOUT_165' => "Confirmar eliminar este correo y sus registros asociados",
+	'LAN_MAILOUT_166' => "Error eliminando ref. de correo [x]",
+	'LAN_MAILOUT_167' => "Error eliminando contenido ref. [x]",
+	'LAN_MAILOUT_168' => "Contenido eliminado ref. [x]",
+	'LAN_MAILOUT_169' => "Error eliminando destinatarios ref. [x]",
+	'LAN_MAILOUT_170' => "Eliminados [y] destinatarios para ref. [x]",
+	'LAN_MAILOUT_171' => "Confirmar eliminación de correo",
+	'LAN_MAILOUT_172' => "Tipo/Estado de correo",
+	'LAN_MAILOUT_173' => "Destinatarios",
+	'LAN_MAILOUT_174' => "Fallo de seguridad: [x] [z]",
+	'LAN_MAILOUT_175' => "Antes de",
+	'LAN_MAILOUT_176' => "Igual a",
+	'LAN_MAILOUT_177' => "Después de",
+	'LAN_MAILOUT_178' => "Última visita al sitio",
+	'LAN_MAILOUT_179' => "Confirmar envío de correo",
+	'LAN_MAILOUT_180' => "Criterios de selección:",
+	'LAN_MAILOUT_181' => "Mostrar destinatarios",
+	'LAN_MAILOUT_182' => "Optimizar tablas",
+	'LAN_MAILOUT_183' => "Error optimizando BD",
+	'LAN_MAILOUT_184' => "BD optimizada",
+	'LAN_MAILOUT_185' => "Correos añadidos a la cola",
+	'LAN_MAILOUT_186' => "Error pausando ref. [x]",
+	'LAN_MAILOUT_187' => "Correo [x] pausado",
+	'LAN_MAILOUT_188' => "Error enviando ref. [x]",
+	'LAN_MAILOUT_189' => "Dirección de prueba",
+	'LAN_MAILOUT_190' => "Crear/Enviar correo",
+	'LAN_MAILOUT_191' => "Correos guardados",
+	'LAN_MAILOUT_192' => "Envíos completados",
+	'LAN_MAILOUT_193' => "Envíos pendientes",
+	'LAN_MAILOUT_194' => "Envíos pausados",
+	'LAN_MAILOUT_200' => "No se especificó asunto",
+	'LAN_MAILOUT_201' => "Sin datos válidos para el correo",
+	'LAN_MAILOUT_202' => "Sin texto en el cuerpo",
+	'LAN_MAILOUT_203' => "No se especificó nombre de remitente",
+	'LAN_MAILOUT_204' => "No se especificó correo de remitente",
+	'LAN_MAILOUT_205' => "Error en formato de envío",
+	'LAN_MAILOUT_206' => "ID de correo inválido ([x])",
+	'LAN_MAILOUT_207' => "Error cargando plantilla",
+	'LAN_MAILOUT_208' => "Error convirtiendo plantilla",
+	'LAN_MAILOUT_211' => "Enviado",
+	'LAN_MAILOUT_212' => "Fallido",
+	'LAN_MAILOUT_213' => "Rebotado",
+	'LAN_MAILOUT_214' => "Pendiente",
+	'LAN_MAILOUT_215' => "Guardado",
+	'LAN_MAILOUT_216' => "Error de código",
+	'LAN_MAILOUT_217' => "Pausado",
+	'LAN_MAILOUT_218' => "Cancelado",
+	'LAN_MAILOUT_219' => "Parcial",
+	'LAN_MAILOUT_220' => "Correo ID [x] cancelado",
+	'LAN_MAILOUT_221' => "Error cancelando ID [x]",
+	'LAN_MAILOUT_222' => "Formato de correo predeterminado",
+	'LAN_MAILOUT_223' => "(Usado para correos del sistema)",
+	'LAN_MAILOUT_224' => "Inc. imágenes",
+	'LAN_MAILOUT_225' => "Incluir imágenes en el correo",
+	'LAN_MAILOUT_226' => "[x] registros huérfanos eliminados",
+	'LAN_MAILOUT_227' => "Eliminados [x] registros de [y]",
+	'LAN_MAILOUT_228' => "[x] anomalías corregidas; registros: [y]",
+	'LAN_MAILOUT_229' => "Correo ID [x] pausado",
+	'LAN_MAILOUT_230' => "Error pausando ID [x]",
+	'LAN_MAILOUT_231' => "Procesamiento de rebotes",
+	'LAN_MAILOUT_232' => "Ninguno",
+	'LAN_MAILOUT_233' => "Script automático",
+	'LAN_MAILOUT_234' => "Cuenta de correo",
+	'LAN_MAILOUT_235' => "(Tu servidor debe redirigir desde esta dirección al script anterior.)",
+	'LAN_MAILOUT_236' => "Último rebote procesado",
+	'LAN_MAILOUT_237' => "Contadores actualizados en [x] correos",
+	'LAN_MAILOUT_238' => "Hora más temprana para enviar",
+	'LAN_MAILOUT_239' => "Hora más tardía para enviar",
+	'LAN_MAILOUT_240' => "Notificarme al completar",
+	'LAN_MAILOUT_241' => " (Adicional a las notificaciones estándar)",
+	'LAN_MAILOUT_242' => "Opciones adicionales (solo al enviar)",
+	'LAN_MAILOUT_243' => "Notificar",
+	'LAN_MAILOUT_244' => "Correo enviado: ",
+	'LAN_MAILOUT_245' => "Comprobar rebotes automáticamente",
+	'LAN_MAILOUT_246' => "Activa esta tarea en el planificador",
+	'LAN_MAILOUT_247' => "Información del correo:",
+	'LAN_MAILOUT_248' => "Estado de finalización: ",
+	'LAN_MAILOUT_249' => "Resultados del envío:",
+	'LAN_MAILOUT_250' => "--- Fin de la notificación ---",
+	'LAN_MAILOUT_251' => "Copiar y editar",
+	'LAN_MAILOUT_252' => "Realiza verificaciones de datos, corrige contadores y elimina temporales",
+	'LAN_MAILOUT_253' => "No se encontraron destinatarios - verifica la BD",
+	'LAN_MAILOUT_254' => "Ver plantilla del correo",
+	'LAN_MAILOUT_255' => "Plantilla de correo ID: ",
+	'LAN_MAILOUT_256' => "Volver",
+	'LAN_MAILOUT_257' => "Plantilla generada",
+	'LAN_MAILOUT_259' => "No se seleccionaron fuentes en preferencias", 
+	'LAN_SEND' => "Enviar",
+	'LAN_HOLD' => "Pausar",
+	'LAN_MAILOUT_260' => "Tipo de usuario",
+	'LAN_MAILOUT_261' => "Puerto SMTP",
+	'LAN_MAILOUT_262' => "Vista previa de plantilla",
+	'LAN_MAILOUT_263' => "Total de destinatarios",
+	'LAN_MAILOUT_264' => "Incrustar medios",
+	'LAN_MAILOUT_265' => "Pendiente",
+	'LAN_MAILOUT_266' => "Máx. activos",
+	'LAN_MAILOUT_267' => "Generar claves pública/privada",
+	'LAN_MAILOUT_268' => "Solo modo desarrollo",
+	'LAN_MAILOUT_269' => "Enviar más tarde",
+	'LAN_MAILOUT_270' => "Probar conexión SMTP",
+	'LAN_MAILOUT_271' => "Falló autenticación con usuario [x] y contraseña [y]:", 
+];

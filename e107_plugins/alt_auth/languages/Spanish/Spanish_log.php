@@ -1,9 +1,24 @@
 <?php
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
+/*
+ * e107 website system
+ *
+ * Copyright (C) 2008-2009 e107 Inc (e107.org)
+ * Released under the terms and conditions of the
+ * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
 
-define("LAN_AL_AUTH_01", "Auth Alt ajustes cambiados");
-define("LAN_AL_AUTH_02", "Auth Alt extendido cambiadas las clases de usuario");
-define("LAN_AL_AUTH_03", "Configuración de método de Alt auth cambiada");
+ */
+
+/**
+ *	e107 Alternate authorisation plugin
+ *
+ *	@package	e107_plugins
+ *	@subpackage	alt_auth
+ */
+
+
+return [
+    'LAN_AL_AUTH_01' => "Ajustes de Alt auth modificados",
+    'LAN_AL_AUTH_02' => "Clases de usuario extendidas de Alt auth modificadas",
+    'LAN_AL_AUTH_03' => "Ajustes del método de Alt auth modificados",
+];

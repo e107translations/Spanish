@@ -1,29 +1,31 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 17:35:44
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("NT_LAN_US_1", "Registro de usuario");
-define("NT_LAN_UV_1", "Registro de usuario verificado");
-define("NT_LAN_UV_2", "ID de Usuario:");
-define("NT_LAN_UV_3", "Nombre de inicio de sesión de usuario:");
-define("NT_LAN_UV_4", "Usuario IP:");
-define("NT_LAN_LI_1", "Usuario logueado");
-define("NT_LAN_LO_1", "Usuario registrado hacia fuera");
-define("NT_LAN_LO_2", "sesión fuera de sitio");
-define("NT_LAN_FL_1", "Prohibición de inundación");
-define("NT_LAN_FL_2", "Dirección IP prohibida por inundaciones");
-define("NT_LAN_SN_1", "Noticias artículo enviados");
-define("NT_LAN_ML_1", "Correo electrónico a granel enviar completo");
-define("NT_LAN_NU_1", "Actualizado");
-define("NT_LAN_ND_1", "Noticias artículo borrados");
-define("NT_LAN_ND_2", "Id de artículo de noticias eliminados");
-
-
+return [
+	'NT_LAN_US_1' => "Registro de usuario",
+	'NT_LAN_UV_1' => "Registro de usuario verificado",
+	'NT_LAN_UV_2' => "ID de usuario: ",
+	'NT_LAN_UV_3' => "Nombre de usuario: ",
+	'NT_LAN_UV_4' => "IP del usuario: ",
+	'NT_LAN_LI_1' => "Usuario conectado",
+	'NT_LAN_LO_1' => "Usuario desconectado",
+	'NT_LAN_LO_2' => " se desconectó del sitio",
+	'NT_LAN_FL_1' => "Bloqueo por inundación",
+	'NT_LAN_FL_2' => "IP bloqueada por actividad sospechosa",
+	'NT_LAN_SN_1' => "Noticia enviada",
+	'NT_LAN_ML_1' => "Envío masivo de correos completado",
+	'NT_LAN_NU_1' => "Actualizado",
+	'NT_LAN_ND_1' => "Noticia eliminada",
+	'NT_LAN_ND_2' => "ID de noticia eliminada: ",
+];

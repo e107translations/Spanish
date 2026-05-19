@@ -1,19 +1,24 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2017/03/13 23:18:19
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Norwayman $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("PHP_LAN_1", "Si tienes activado Curl, deberías considerar inhabilitar esta función.");
-define("PHP_LAN_2", "Este es un riesgo de seguridad y no es necesario por e107.");
-define("PHP_LAN_3", "En un servidor de producción, es mejor desactivar la visualización de errores en el navegador.");
-define("PHP_LAN_4", "Al deshabilitar esto, se oculta la versión de PHP de los navegadores.");
-define("PHP_LAN_5", "Este es un riesgo de seguridad y debe estar deshabilitado.");
-define("PHP_LAN_6", "[b]session.save_path[/b] no se puede escribir! Eso puede causar problemas importantes con su sitio.");
-define("PHP_LAN_7", "Problemas de configuración de PHP encontrados:");
-define("PHP_LAN_8", "[x] ha desaparecido y necesita ser instalado.");
+
+return [
+	'PHP_LAN_1' => "Si tienes Curl habilitado, deberías considerar desactivar esta función.",
+	'PHP_LAN_2' => "Esto representa un riesgo de seguridad y no es necesario para e107.",
+	'PHP_LAN_3' => "En un servidor de producción, es mejor desactivar la visualización de errores en el navegador.",
+	'PHP_LAN_4' => "Desactivar esto ocultará tu versión de PHP en los navegadores.",
+	'PHP_LAN_5' => "Esto es un riesgo de seguridad y debería estar desactivado.",
+	'PHP_LAN_6' => "[b]session.save_path[/b] ¡no tiene permisos de escritura! Esto puede causar problemas graves en tu sitio.",
+	'PHP_LAN_7' => "¡Se encontraron problema(s) de configuración PHP:",
+	'PHP_LAN_8' => "[x] no está instalado y debe ser instalado.",
+];

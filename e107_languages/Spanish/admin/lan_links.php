@@ -1,40 +1,57 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2017/03/22 13:40:17
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Norwayman $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("LCLAN_19", "Enlace de tipo abierto");
-define("LCLAN_20", "Se abre en la misma ventana");
-define("LCLAN_23", "Se abre en nueva ventana");
-define("LCLAN_24", "Se abrirá una mini ventana de 600 x 400");
-define("LCLAN_78", "Descripción de la Mostrar como pantalla-punta");
-define("LCLAN_79", "Descripción se mostrará cuando el ratón se desplaza sobre el enlace");
-define("LCLAN_80", "Activar submenús expansión");
-define("LCLAN_81", "Los submenús se mostrarán solamente después de hacer clic en sus padres. (Padres de enlace está desactivado)");
-define("LCLAN_105", "Función");
-define("LCLAN_106", "Propiedad de");
-define("LCLAN_107", "Permiten para anular enlace con una URL de búsqueda motor de ambiente creados de forma dinámica");
-define("LCLAN_108", "Algunas selecciones que se omite - se puede establecer el enlace como un Sublink de su Sublink.");
-define("LCLAN_109", "Por favor, elija uno de los padres");
-define("LCLAN_110", "Por favor, elija un módulo generador");
-define("LCLAN_111", "Datos del módulo generador no válido");
-define("LCLAN_112", "1 - Principal");
-define("LCLAN_113", "2 - Barra lateral");
-define("LCLAN_114", "3 - Pie de página");
-define("LCLAN_115", "Alt");
-define("LCLAN_116", "(No asignado)");
-define("LINKLAN_1", "Se abrirá una ventana de 800 x 600");
-define("LINKLAN_4", "Sublink generador");
-define("LINKLAN_5", "Generar Sublinks");
-define("LINKLAN_6", "Crear sublinks de");
-define("LINKLAN_7", "¿Crear sublinks bajo que link?");
-define("LINKLAN_8", "Categorías de noticias");
-define("LINKLAN_9", "Descargar categorías");
-define("LINKLAN_10", "Shortcodes del tema");
+// define("LCLAN_1", "Options Saved");
+// define("LCLAN_2", "Saving link to database.");
+// define("LCLAN_3", "Updating link in database.");
+// define("LCLAN_4", "Link deleted.");
+// define("LCLAN_6", "Order updated.");
+// define("LCLAN_8", "Site Navigation Links");
+// define("LCLAN_12", "Link Rendertype");
+// define("LCLAN_13", "Render");
+//define("LCLAN_15", "Link Name");//LAN_NAME
+// define("LCLAN_16", "Link URL");
+// define("LCLAN_17", "Link Description");
+// define("LCLAN_18", "Link Button / Icon");
+
+return [
+	'LCLAN_19' => "Tipo de apertura del enlace",
+	'LCLAN_20' => "Se abre en la misma ventana",
+	'LCLAN_23' => "Se abre en ventana nueva",
+	'LCLAN_24' => "Se abre en miniventana 600x400",
+	'LCLAN_78' => "Descripción en botón de navegación",
+	'LCLAN_79' => "La descripción (tooltip) se mostrará al pasar el ratón sobre el botón de navegación.",
+	'LCLAN_80' => "Activar submenús desplegables",
+	'LCLAN_81' => "Los submenús se mostrarán solo al hacer clic en su elemento padre (el enlace padre se desactiva)",
+	'LCLAN_105' => "Función",
+	'LCLAN_106' => "Propiedad de",
+	'LCLAN_107' => "Habilitar para reemplazar la URL con una dinámica amigable para motores de búsqueda",
+	'LCLAN_108' => "Algunas opciones omitidas: no puedes establecer un enlace como subenlace de su propio subenlace.",
+	'LCLAN_109' => "Selecciona un elemento padre",
+	'LCLAN_110' => "Selecciona un módulo generador",
+	'LCLAN_111' => "Datos del módulo generador no válidos",
+	'LCLAN_112' => "1 - Principal",
+	'LCLAN_113' => "2 - Barra lateral",
+	'LCLAN_114' => "3 - Pie de página",
+	'LCLAN_115' => "Alt",
+	'LCLAN_116' => "(Sin asignar)",
+	'LINKLAN_1' => "Se abre en ventana 800x600",
+	'LINKLAN_4' => "Generador de subenlaces",
+	'LINKLAN_5' => "Generar subenlaces",
+	'LINKLAN_6' => "Crear subenlaces desde",
+	'LINKLAN_7' => "¿Bajo qué enlace crear subenlaces?",
+	'LINKLAN_8' => "Categorías de noticias",
+	'LINKLAN_9' => "Categorías de descargas",
+	'LINKLAN_10' => "Shortcodes del tema",
+];

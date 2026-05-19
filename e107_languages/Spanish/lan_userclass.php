@@ -1,24 +1,29 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 17:54:36
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("UC_LAN_0", "Todo el mundo (público)");
-define("UC_LAN_1", "Huéspedes");
-define("UC_LAN_2", "Nadie (inactivo)");
-define("UC_LAN_3", "Miembros de");
-define("UC_LAN_4", "De sólo lectura");
-define("UC_LAN_5", "Administrador");
-define("UC_LAN_6", "Administrador principal");
-define("UC_LAN_7", "Moderadores del Foro");
-define("UC_LAN_8", "Administradores y Moderadores");
-define("UC_LAN_9", "Nuevos usuarios");
-define("UC_LAN_10", "Robots de búsqueda");
-define("UC_LAN_INVERT", "No [x]");
-define("UC_LAN_INVERTLABEL", "Todo el mundo pero...");
+
+return [
+	'UC_LAN_0' => "Todos (público)",
+	'UC_LAN_1' => "Invitados",
+	'UC_LAN_2' => "Nadie (inactivo)",
+	'UC_LAN_3' => "Miembros",
+	'UC_LAN_4' => "Solo lectura",
+	'UC_LAN_5' => "Administrador",
+	'UC_LAN_6' => "Administrador principal",
+	'UC_LAN_7' => "Moderadores del foro",
+	'UC_LAN_8' => "Administradores y Moderadores",
+	'UC_LAN_9' => "Usuarios nuevos",
+	'UC_LAN_10' => "Motores de búsqueda",
+	'UC_LAN_INVERT' => "No [x]",
+	'UC_LAN_INVERTLABEL' => "Todos excepto...",
+];

@@ -1,21 +1,31 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2017/01/08 18:30:06
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Norwayman $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("WMLAN_00", "Mensajes de bienvenida");
-define("WMLAN_05", "Adjuntar");
-define("WMLAN_06", "Cuando está activado, se mostrará el mensaje dentro de una caja");
-define("WMLAN_07", "Reemplazar el sistema estándar para utilizar código de {WMESSAGE}:");
-define("WMLAN_11", "Incluido con carrusel");
-define("WMLAN_12", "Ayuda del mensaje de bienvenida");
-define("WMLAN_13", "Esta página le permite configurar un mensaje que aparecerá en la parte superior de su página principal todo el tiempo que esté activado. Puede configurar un mensaje diferente para los invitados, miembros registrados y registrados y administradores.");
+// 'WMGLAN_1' => "Message for Guests",
+// 'WMGLAN_2' => "Message for Members",
+// 'WMGLAN_3' => "Message for Administrators",
+// 'WMGLAN_4' => "Submit",
+// 'WMGLAN_5' => "Set Welcome Message",
+// 'WMGLAN_6' => "Activate?",
+// 'WMGLAN_7' => "Welcome message settings updated.",
 
-
+return [
+	'WMLAN_00' => "Mensajes de Bienvenida",
+	'WMLAN_05' => "Enmarcado",
+	'WMLAN_06' => "Cuando está activado, el mensaje se mostrará dentro de un recuadro",
+	'WMLAN_07' => "Invalidar el sistema estándar para usar el shortcode {WMESSAGE}:",
+	'WMLAN_11' => "Incluido en Carrusel",
+	'WMLAN_12' => "Ayuda sobre Mensajes de Bienvenida",
+	'WMLAN_13' => "Esta página permite configurar mensajes que aparecerán en la parte superior de tu portada mientras estén activos. Puedes establecer mensajes diferentes para invitados, miembros registrados y administradores.",
+];

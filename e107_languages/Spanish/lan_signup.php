@@ -1,121 +1,125 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 17:48:54
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-if(!defined('PAGE_NAME'))
-{
-	define("PAGE_NAME", "Registro");
-}
 
-define("LAN_EMAIL_01", "Estimado");
-define("LAN_EMAIL_04", "Guarde este correo electrónico para su propia información.");
-define("LAN_EMAIL_05", "Su contraseña ha sido cifrada y no puede ser obtenido si usted pierde u olvida. Sin embargo usted puede solicitar una nueva contraseña si esto sucede.");
-define("LAN_EMAIL_06", "Gracias por tu registro.");
-define("LAN_SIGNUP_1", "Minimo");
-define("LAN_SIGNUP_2", "characteres");
-define("LAN_SIGNUP_3", "El código de verificación error.");
-define("LAN_SIGNUP_4", "Su contraseña debe ser al menos");
-define("LAN_SIGNUP_5", "caracteres de largo.");
-define("LAN_SIGNUP_8", "¡Gracias!");
-define("LAN_SIGNUP_9", "No puede continuar.");
-define("LAN_SIGNUP_11", ".");
-define("LAN_SIGNUP_12", "por favor tenga su usuario y contraseña escritas en un lugar seguro como si perdido no se puede recuperar.");
-define("LAN_SIGNUP_13", "Ahora puede acceder desde el cuadro de inicio de sesión o desde [aquí].");
-define("LAN_SIGNUP_14", "aquí");
-define("LAN_SIGNUP_15", "Por favor, póngase en contacto con el administrador del sitio web principal");
-define("LAN_SIGNUP_16", "Si necesita asistencia.");
-define("LAN_SIGNUP_17", "Por favor certifique que es 13 o más años de edad de 13.");
-define("LAN_SIGNUP_18", "Su registro ha sido recibido y creado con la siguiente información de inicio de sesión:");
-define("LAN_SIGNUP_21", "Su cuenta actualmente está marcada como inactiva. Para activar tu cuenta por favor vaya al siguiente enlace:");
-define("LAN_SIGNUP_22", "Haga clic aquí");
-define("LAN_SIGNUP_23", "para iniciar sesión.");
-define("LAN_SIGNUP_24", "Gracias por registrarse en el");
-define("LAN_SIGNUP_25", "Subir tu avatar");
-define("LAN_SIGNUP_26", "Subir tu fotografía");
-define("LAN_SIGNUP_30", "Si no desea mostrar su dirección de correo electrónico en este sitio, por favor, seleccione 'Sí' para la opción 'Ocultar dirección de correo electrónico?'.");
-define("LAN_SIGNUP_34", "Nota: cualquier imagen subido a este servidor que se considera inadecuado por los administradores será borrado inmediatamente.");
-define("LAN_SIGNUP_36", "Ha ocurrido un error crear su información de usuario, póngase en contacto con el administrador del sitio");
-define("LAN_SIGNUP_37", "Esta etapa del registro es completa. El administrador del sitio deberá aprobar su afiliación.  Una vez hecho esto usted recibirá un email de confirmación alerta que ha sido aprobada su afiliación.");
-define("LAN_SIGNUP_38", "Escribiste dos direcciones de correo electrónico diferente. Introduzca una dirección válida de correo electrónico en los dos campos siempre");
-define("LAN_SIGNUP_39", "Vuelva a escribir la dirección de correo electrónico:");
-define("LAN_SIGNUP_40", "No es necesario la activación");
-define("LAN_SIGNUP_41", "Tu cuenta ya está activada.");
-define("LAN_SIGNUP_42", "Hubo un problema, no fue enviado el mail de registro, póngase en contacto con el administrador del sitio Web.");
-define("LAN_SIGNUP_43", "Correo electrónico enviado");
-define("LAN_SIGNUP_44", "Correo electrónico de activación enviado a:");
-define("LAN_SIGNUP_45", "Por favor revise su bandeja de entrada.");
-define("LAN_SIGNUP_47", "Reenviar Email de activación");
-define("LAN_SIGNUP_48", "Nombre de usuario o correo electrónico");
-define("LAN_SIGNUP_49", "Si estás registrado con el mal dirección de correo electrónico, así como de relleno en el cuadro anterior, escriba una nueva dirección de correo electrónico y su contraseña aquí:");
-define("LAN_SIGNUP_50", "Nuevo correo electrónico");
-define("LAN_SIGNUP_51", "Contraseña antigua");
-define("LAN_SIGNUP_53", "campo no prueba de validación");
-define("LAN_SIGNUP_54", "Haga clic aquí para rellenar sus datos de registro");
-define("LAN_SIGNUP_58", "Vista previa de alta");
-define("LAN_SIGNUP_59", "Si el enlace no funciona, por favor comprueba que parte de ella no ha desbordado a la línea siguiente. ****");
-define("LAN_SIGNUP_60", "Reenviar correo electrónico de registro solicitada");
-define("LAN_SIGNUP_61", "Envía éxito");
-define("LAN_SIGNUP_62", "No se pudo enviar");
-define("LAN_SIGNUP_63", "Reset de contraseña reenviar correo electrónico solicitado");
-define("LAN_SIGNUP_64", "No aparece información de usuario válido");
-define("LAN_SIGNUP_65", "Se le ha asignado el siguiente nombre de usuario");
-define("LAN_SIGNUP_66", "Por favor tome nota de él.");
-define("LAN_SIGNUP_67", "Este será asignado por el sistema después de la inscripción");
-define("LAN_SIGNUP_71", "Has alcanzado el límite de sitio para los registros de la cuenta. Por favor, usando una de tus otras cuentas.");
-define("LAN_SIGNUP_72", "Gracias por registrarte en [nombre]! Sólo te enviamos un email de confirmación a [email]. Haga clic en el enlace de confirmación en el correo electrónico para completar tu signo encima y activar su cuenta.");
-define("LAN_SIGNUP_73", "¡Gracias!");
-define("LAN_SIGNUP_74", "Tu cuenta ya está activada, por favor");
-define("LAN_SIGNUP_75", "Registro activado");
-define("LAN_SIGNUP_76", "¡Gracias! Ahora eres un miembro registrado de");
-define("LAN_SIGNUP_77", "Este sitio cumple con la Online Privacy Protection Act de los niños de 1998 (COPPA) y como tal no puede aceptar los registros de usuarios menores de 13 sin un documento de autorización por escrito de sus padres o tutores. Para más información puede leer la legislación");
-define("LAN_SIGNUP_78", "Registro");
-define("LAN_SIGNUP_79", "Registro");
-define("LAN_SIGNUP_80", "Por favor ingrese sus datos abajo.");
-define("LAN_SIGNUP_81", "Nombre de usuario:");
-define("LAN_SIGNUP_82", "el nombre que utilizas para iniciar sesión");
-define("LAN_SIGNUP_83", "Contraseña:");
-define("LAN_SIGNUP_84", "Vuelva a escribir contraseña:");
-define("LAN_SIGNUP_85", "Nombres de usuario y contraseñas distinguen mayúsculas de minúsculas.");
-define("LAN_SIGNUP_89", "Nombre para mostrar:");
-define("LAN_SIGNUP_90", "el nombre que se mostrará en el sitio");
-define("LAN_SIGNUP_91", "Nombre real:");
-define("LAN_SIGNUP_93", "Firma:");
-define("LAN_SIGNUP_94", "Avatar:");
-define("LAN_SIGNUP_95", "Ingrese código visible en la imagen");
-define("LAN_SIGNUP_96", "Datos de registro de");
-define("LAN_SIGNUP_97", "Bienvenido a");
-define("LAN_SIGNUP_98", "Confirme su dirección de correo electrónico");
-define("LAN_SIGNUP_99", "Problema encontrado");
-define("LAN_SIGNUP_100", "Admin pendiente de aprobación");
-define("LAN_SIGNUP_101", "Actualización de los registros de error - por favor, póngase en contacto con el administrador del sitio");
-define("LAN_SIGNUP_103", "Muchos usuarios ya utilizan dirección IP:");
-define("LAN_SIGNUP_105", "Incapaz de acción su solicitud - por favor, póngase en contacto con el administrador del sitio");
-define("LAN_SIGNUP_106", "Incapaz de acción su petición - ¿ya tienes una cuenta aquí?");
-define("LAN_LOGINNAME", "Nombre de usuario");
-define("LAN_USERNAME", "Nombre para mostrar");
-define("LAN_SIGNUP_107", "Contraseña debe tener un mínimo de [x] personajes e incluyen al menos una letra mayúscula y un dígito");
-define("LAN_SIGNUP_108", "Debe ser una dirección válida de correo electrónico");
-define("LAN_SIGNUP_109", "Es caso sensible y no debe contener espacios.");
-define("LAN_SIGNUP_110", "Su nombre completo");
-define("LAN_SIGNUP_111", "Introduzca una URL de tu imagen o elige un avatar existente.");
-define("LAN_SIGNUP_112", "Actualmente está logueado como administrador principal.");
-define("LAN_SIGNUP_113", "Suscripción (es)");
-define("LAN_SIGNUP_114", "El registro de usuario está actualmente deshabilitado.");
-define("LAN_SIGNUP_115", "Previsualizar correo electrónico de activación");
-define("LAN_SIGNUP_116", "Vista previa después de enviar el formulario");
-define("LAN_SIGNUP_117", "Enviar una prueba de activación");
-define("LAN_SIGNUP_118", "A [x]");
-define("LAN_SIGNUP_119", "No envíe correo electrónico");
-define("LAN_SIGNUP_120", "O");
-define("LAN_SIGNUP_121", "Usa una dirección de correo electrónico diferente");
-define("LAN_SIGNUP_122", "Política de privacidad");
-define("LAN_SIGNUP_123", "Términos y condiciones");
-define("LAN_SIGNUP_124", "Al inscribirse usted está de acuerdo con nuestra [x] y nuestra [y].");
-define("LAN_SIGNUP_125", "Min. [x] caracteres");
+return [
+	'PAGE_NAME' => "Registro de nuevo miembro",
+    'LAN_108' => "Registro completado",
+    'LAN_185' => "Has dejado campos obligatorios en blanco",
+    'LAN_407' => "Guarda este correo para tu información. Tu contraseña ha sido cifrada y no puede recuperarse si la pierdes u olvidas. No obstante, puedes solicitar una nueva contraseña si esto ocurre.\\n\\nGracias por registrarte.\\n\\nDe",
+	'LAN_EMAIL_01' => "Estimado/a",
+	'LAN_EMAIL_04' => "Guarda este correo para tus registros.",
+	'LAN_EMAIL_05' => "Tu contraseña está cifrada y no se puede recuperar si la pierdes u olvidas. Sin embargo, puedes solicitar una nueva contraseña si esto ocurre.",
+	'LAN_EMAIL_06' => "Gracias por registrarte.",
+	'LAN_SIGNUP_1' => "Mín.",
+	'LAN_SIGNUP_2' => "caracteres",
+	'LAN_SIGNUP_3' => "Falló la verificación del código.",
+	'LAN_SIGNUP_4' => "Tu contraseña debe tener al menos ",
+	'LAN_SIGNUP_5' => " caracteres de longitud.",
+	'LAN_SIGNUP_8' => "¡Gracias!",
+	'LAN_SIGNUP_9' => "No se puede continuar.",
+	'LAN_SIGNUP_11' => ".",
+	'LAN_SIGNUP_12' => "guarda tu nombre de usuario y contraseña en un lugar seguro, ya que no se pueden recuperar si los pierdes.",
+	'LAN_SIGNUP_13' => "Ahora puedes iniciar sesión desde el cuadro de Login o desde [aquí].",
+	'LAN_SIGNUP_14' => "aquí",
+	'LAN_SIGNUP_15' => "Por favor, contacta con el administrador del sitio",
+	'LAN_SIGNUP_16' => "si necesitas ayuda.",
+	'LAN_SIGNUP_17' => "Confirma que tienes 13 años o más.",
+	'LAN_SIGNUP_18' => "Tu registro ha sido recibido y se ha creado con la siguiente información de acceso:",
+	'LAN_SIGNUP_21' => "Tu cuenta está actualmente marcada como inactiva. Para activarla, visita el siguiente enlace:",
+	'LAN_SIGNUP_22' => "haz clic aquí",
+	'LAN_SIGNUP_23' => "para iniciar sesión.",
+	'LAN_SIGNUP_24' => "Gracias por registrarte en",
+	'LAN_SIGNUP_25' => "Sube tu avatar",
+	'LAN_SIGNUP_26' => "Sube tu fotografía",
+    'LAN_SIGNUP_30' => "Si no deseas mostrar tu dirección de correo electrónico en este sitio, selecciona 'Sí' en la opción '¿Ocultar dirección de correo?'.",
+	'LAN_SIGNUP_34' => "Nota: Cualquier imagen subida a este servidor que los administradores consideren inapropiada será eliminada inmediatamente.",
+	'LAN_SIGNUP_36' => "Error al crear tu información de usuario - contacta con el administrador",
+	'LAN_SIGNUP_37' => "Esta fase del registro está completada. El administrador debe aprobar tu membresía. Recibirás un correo de confirmación cuando sea aprobada.",
+	'LAN_SIGNUP_38' => "Has introducido dos emails diferentes. Por favor, escribe un email válido en ambos campos",
+	'LAN_SIGNUP_39' => "Vuelve a escribir el email:",
+	'LAN_SIGNUP_40' => "Activación no necesaria",
+	'LAN_SIGNUP_41' => "Tu cuenta ya está activada.",
+	'LAN_SIGNUP_42' => "Hubo un problema al enviar el correo de registro - contacta con el administrador",
+	'LAN_SIGNUP_43' => "Email enviado",
+	'LAN_SIGNUP_44' => "Correo de activación enviado a:",
+	'LAN_SIGNUP_45' => "Revisa tu bandeja de entrada.",
+	'LAN_SIGNUP_47' => "Reenviar correo de activación",
+	'LAN_SIGNUP_48' => "Usuario o Email",
+	'LAN_SIGNUP_49' => "Si te registraste con un email incorrecto, además de rellenar el campo anterior, escribe un nuevo email y tu contraseña aquí:",
+	'LAN_SIGNUP_50' => "Nuevo Email",
+	'LAN_SIGNUP_51' => "Contraseña anterior",
+	'LAN_SIGNUP_53' => "el campo no superó la validación",
+	'LAN_SIGNUP_54' => "Haz clic aquí para rellenar tus datos y registrarte",
+	'LAN_SIGNUP_58' => "Vista previa del registro",
+	'LAN_SIGNUP_59' => "**** Si el enlace no funciona, verifica que parte de él no se haya cortado en la siguiente línea. ****",
+	'LAN_SIGNUP_60' => "Solicitado reenvío de email de registro",
+	'LAN_SIGNUP_61' => "Envío exitoso",
+	'LAN_SIGNUP_62' => "Error en el envío",
+	'LAN_SIGNUP_63' => "Solicitado reenvío de email para restablecer contraseña",
+	'LAN_SIGNUP_64' => "La información de usuario no parece válida",
+	'LAN_SIGNUP_65' => "Se te ha asignado el siguiente nombre de usuario",
+	'LAN_SIGNUP_66' => "Por favor, anótalo.",
+	'LAN_SIGNUP_67' => "Esto será asignado por el sistema tras el registro",
+	'LAN_SIGNUP_71' => "Has alcanzado el límite de registros permitidos. Inicia sesión con otra de tus cuentas.",
+	'LAN_SIGNUP_72' => "¡Gracias por registrarte en [sitename]! Te hemos enviado un correo de confirmación a [email]. Haz clic en el enlace del correo para completar tu registro y activar tu cuenta.",
+	'LAN_SIGNUP_73' => "¡Gracias!",
+	'LAN_SIGNUP_74' => "Tu cuenta ya está activada, por favor",
+	'LAN_SIGNUP_75' => "Registro activado",
+	'LAN_SIGNUP_76' => "¡Gracias! Ahora eres miembro registrado de",
+	'LAN_SIGNUP_77' => "Este sitio cumple con COPPA (Ley de Protección de la Privacidad Infantil en Internet de 1998) y no puede aceptar registros de menores de 13 años sin permiso escrito de sus padres/tutores. Para más información, consulta la legislación",
+	'LAN_SIGNUP_78' => "Registro",
+	'LAN_SIGNUP_79' => "Registrarse",
+	'LAN_SIGNUP_80' => "Por favor, introduce tus datos a continuación.",
+	'LAN_SIGNUP_81' => "Usuario: ",
+	'LAN_SIGNUP_82' => "nombre que usarás para iniciar sesión",
+	'LAN_SIGNUP_83' => "Contraseña: ",
+	'LAN_SIGNUP_84' => "Repite contraseña: ",
+	'LAN_SIGNUP_85' => "Usuarios y contraseñas distinguen mayúsculas/minúsculas.",
+	'LAN_SIGNUP_89' => "Nombre público: ",
+	'LAN_SIGNUP_90' => "nombre que se mostrará en el sitio",
+	'LAN_SIGNUP_91' => "Nombre real: ",
+	'LAN_SIGNUP_93' => "Firma: ",
+	'LAN_SIGNUP_94' => "Avatar: ",
+	'LAN_SIGNUP_95' => "Introduce el código visible en la imagen",
+	'LAN_SIGNUP_96' => "Datos de registro para",
+	'LAN_SIGNUP_97' => "Bienvenido/a a",
+	'LAN_SIGNUP_98' => "Confirma tu dirección de email",
+	'LAN_SIGNUP_99' => "Problema detectado",
+	'LAN_SIGNUP_100' => "Aprobación del administrador pendiente",
+	'LAN_SIGNUP_101' => "Error al actualizar registros - contacta con el administrador",
+	'LAN_SIGNUP_103' => "Demasiados usuarios usando la dirección IP: ",
+	'LAN_SIGNUP_105' => "No se puede procesar tu solicitud - contacta con el administrador",
+	'LAN_SIGNUP_106' => "No se puede procesar tu solicitud - ¿ya tienes una cuenta aquí?",
+	'LAN_LOGINNAME' => "Nombre de usuario",
+	'LAN_USERNAME' => "Nombre público",
+	'LAN_SIGNUP_107' => "La contraseña debe tener mínimo [x] caracteres e incluir al menos una MAYÚSCULA y un número",
+	'LAN_SIGNUP_108' => "Debe ser una dirección de email válida",
+	'LAN_SIGNUP_109' => "Distingue mayúsculas y no debe contener espacios.",
+	'LAN_SIGNUP_110' => "Tu nombre completo",
+	'LAN_SIGNUP_111' => "Introduce una URL a tu imagen o elige un avatar existente.",
+	'LAN_SIGNUP_112' => "Actualmente estás conectado como Administrador Principal.",
+	'LAN_SIGNUP_113' => "Suscripción(es)",
+	'LAN_SIGNUP_114' => "El registro de usuarios está actualmente desactivado.",
+	'LAN_SIGNUP_115' => "Vista previa del correo de activación",
+	'LAN_SIGNUP_116' => "Vista previa tras enviar formulario",
+	'LAN_SIGNUP_117' => "Enviar prueba de activación",
+	'LAN_SIGNUP_118' => "A [x]",
+	'LAN_SIGNUP_119' => "No enviar email",
+	'LAN_SIGNUP_120' => "O",
+	'LAN_SIGNUP_121' => "Usar otra dirección de email",
+	'LAN_SIGNUP_122' => "Política de privacidad",
+	'LAN_SIGNUP_123' => "Términos y condiciones",
+	'LAN_SIGNUP_124' => "Al registrarte aceptas nuestra [x] y nuestros [y].",
+	'LAN_SIGNUP_125' => "Mín. [x] caracteres.",
+];

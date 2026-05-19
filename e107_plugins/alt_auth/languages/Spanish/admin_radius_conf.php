@@ -1,13 +1,35 @@
 <?php
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
+/*
+ * e107 website system
+ *
+ * Copyright (C) 2008-2012 e107 Inc (e107.org)
+ * Released under the terms and conditions of the
+ * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
+ *
+ * Language file
+ *
+ * $URL$
+ * $Id$
+ * 
+ */
 
-define("LAN_RADIUS_01", "Dirección del servidor");
-define("LAN_RADIUS_02", "Secreto compartido");
-define("LAN_RADIUS_03", "Usuario de servidor");
-define("LAN_RADIUS_04", "Contraseña del servidor");
-define("LAN_RADIUS_06", "Configurar la autenticación RADIUS");
-define("LAN_RADIUS_11", "ADVERTENCIA: Aparece que el módulo de radio no está disponible actualmente; establecer el método de autenticación en RADIUS probablemente no funcionará.");
-define("LAN_AUTHENTICATE_HELP", "Se utiliza este método de autenticación con un servidor RADIUS externo. Lo que está habilitada la extensión de radio de PHP\ requres.<br>Tenga en cuenta que el servidor RADIUS puede sólo permiten el acceso de un determinado rango de direcciones IP");
+/**
+ *	e107 Alternate authorisation plugin
+ *
+ *	@package	e107_plugins
+ *	@subpackage	alt_auth
+ *	@version 	$Id$;
+ */
+
+
+return [
+    'LAN_RADIUS_01' => "Dirección del servidor",
+    'LAN_RADIUS_02' => "Secreto compartido",
+    'LAN_RADIUS_03' => "Usuario del servidor",
+    'LAN_RADIUS_04' => "Contraseña del servidor",
+    'LAN_RADIUS_06' => "Configurar autenticación RADIUS",
+    'LAN_RADIUS_11' => "AVISO: parece que el módulo RADIUS no está disponible actualmente; configurar tu método de autenticación como RADIUS probablemente no funcione.",
+    'LAN_AUTHENTICATE_HELP' => "Este método de autenticación se usa con un servidor RADIUS externo. Requiere que la extensión RADIUS de PHP esté activada. <br />
+Ten en cuenta que el servidor RADIUS puede permitir solo el acceso desde un rango específico de direcciones IP.",
+];

@@ -1,11 +1,17 @@
 <?php
+/*
+* Copyright (c) e107 Inc 2008-2025 - e107.org, 
+* Licensed under GNU GPL (http://www.gnu.org/licenses/gpl.txt)
+*
+* 'FAQ plugin' global language definitions
+*/
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
 
-define("LAN_PLUGIN_FAQS_NAME", "Preguntas frecuentes");
-define("LAN_PLUGIN_FAQS_DESCRIPTION", "Un plugin simple para añadir preguntas frecuentes a su sitio Web.");
-define("LAN_PLUGIN_FAQS_FUNCTIONNAME", "Categorías de FAQ");
-define("LAN_PLUGIN_FAQS_FRONT_NAME", "FAQ (preguntas frecuentes)");
-define("LAN_PLUGIN_FAQS_SEARCH", "Búsqueda de preguntas frecuentes");
+return [
+    'LAN_PLUGIN_FAQS_NAME' => "FAQs",
+    'LAN_PLUGIN_FAQS_DESCRIPTION' => "Un plugin sencillo para añadir Preguntas Frecuentes a tu sitio.",
+    'LAN_PLUGIN_FAQS_FUNCTIONNAME' => "Categorías de FAQ",
+    'LAN_PLUGIN_FAQS_FRONT_NAME' => "FAQ (Preguntas Frecuentes)",
+    'LAN_PLUGIN_FAQS_SEARCH' => "Búsqueda en FAQ",
+    'LAN_FAQS_ASK_A_QUESTION' => "Hacer una pregunta",
+];

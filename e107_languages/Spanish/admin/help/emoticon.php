@@ -1,22 +1,21 @@
 <?php
 /*
- * e107 website system
- *
- * Copyright (C) 2008-2009 e107 Inc (e107.org)
- * Released under the terms and conditions of the
- * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
- *
- *
- *
- * $Source: /cvs_backup/e107_0.8/e107_languages/English/admin/help/emoticon.php,v $
- * $Revision$
- * $Date$
- * $Author$
- */
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
 if (!defined('e107_INIT')) { exit; }
 
-$text = "With emoticons activated, standard smiley text strings will be replaced by their 
-respective emoticon images throughout the content in your site.";
+$caption = "Ayuda:<br />
+			# Iconos de Emoticones";
+$text = "Activar los emoticones, los símbolos de texto serán reemplazados por los emoticones dentro del contenidos de su sitio.";
 
-$ns -> tablerender("Emoticon Help", $text);
+$ns -> tablerender($caption, $text);

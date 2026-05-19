@@ -1,25 +1,28 @@
 <?php
 /*
-+---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2020/11/17 20:15:46
-|
-|        $Author: tgtje $
-+---------------------------------------------------------------+
+ * e107 website system
+ *
+ * Copyright (C) 2008-2016 e107 Inc (e107.org)
+ * Released under the terms and conditions of the
+ * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
+ *
+ * Plugin - newsletter
+ *
 */
 
-define("NLLAN_MENU_CAPTION", "Boletín de noticias");
-define("NLLAN_48", "Está suscrito a este boletín. Si desea cancelar su suscripción, haga clic en el botón siguiente.");
-define("NLLAN_49", "¿Está seguro de que quiere darse de baja de este boletín?");
-define("NLLAN_50", "Haga clic en el botón para suscribirse (tu dirección de suscripción es");
-define("NLLAN_51", "Darse de baja");
-define("NLLAN_52", "Suscribirse");
-define("NLLAN_53", "¿Está seguro que desea suscribirse a este boletín?");
-define("NLLAN_67", "Archivo Resumen");
-define("NLLAN_68", "Parámetro no válido definido");
-define("NLLAN_69", "No envía boletines informativos disponibles.");
-define("NLLAN_70", "Boletín seleccionado no existe");
-define("NLLAN_72", "Ver archivo");
-define("NLLAN_73", "Ingrese su correo electrónico");
+
+return [
+    'NLLAN_MENU_CAPTION' => "Boletín",
+    'NLLAN_48' => "Estás suscrito a este boletín. Si deseas darte de baja, haz clic en el botón siguiente.",
+    'NLLAN_49' => "¿Seguro que quieres darte de baja de este boletín?",
+    'NLLAN_50' => "Haz clic en el botón para suscribirte (tu dirección de suscripción es",
+    'NLLAN_51' => "Darse de baja",
+    'NLLAN_52' => "Suscribirse",
+    'NLLAN_53' => "¿Seguro que quieres suscribirte a este boletín?",
+    'NLLAN_67' => "Resumen del archivo",
+    'NLLAN_68' => "Parámetro no válido",
+    'NLLAN_69' => "No hay boletines enviados disponibles.",
+    'NLLAN_70' => "El boletín seleccionado no existe",
+    'NLLAN_72' => "Ver archivo",
+    'NLLAN_73' => "Introduce tu correo electrónico",
+];

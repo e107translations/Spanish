@@ -1,12 +1,24 @@
 <?php
+/*
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
+//'UGFLAN_1' => "Maintenance settings updated",
 
-define("UGFLAN_2", "Activar el indicador de mantenimiento");
-define("UGFLAN_4", "Ajuste de mantenimiento");
-define("UGFLAN_5", "Texto que se muestra al sitio abajo");
-define("UGFLAN_6", "Deje en blanco para mostrar un mensaje por defecto");
-define("UGFLAN_8", "Límite de acceso a los administradores solamente");
-define("UGFLAN_9", "Limitar el acceso sólo a los administradores de la principal");
+return [
+	'UGFLAN_2' => "Activar indicador de mantenimiento",
+	'UGFLAN_4' => "Configuración de mantenimiento",
+	'UGFLAN_5' => "Texto a mostrar cuando el sitio está inactivo",
+	'UGFLAN_6' => "Dejar en blanco para mensaje predeterminado",
+	'UGFLAN_8' => "Limitar acceso solo a Administradores",
+	'UGFLAN_9' => "Limitar acceso solo a Superadministradores",
+];

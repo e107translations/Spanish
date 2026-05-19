@@ -1,54 +1,65 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/04/04 19:55:53
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Norwayman $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("CUSLAN_1", "Visión de conjunto");
-define("CUSLAN_2", "Título de la página");
-define("CUSLAN_3", "Artículos por página");
-define("CUSLAN_4", "Campos Personalizados");
-define("CUSLAN_5", "(Nuevo libro)");
-define("CUSLAN_9", "Texto");
-define("CUSLAN_11", "Descripción de la meta");
-define("CUSLAN_12", "Página de menú");
-define("CUSLAN_29", "Lista de páginas si no página seleccionada");
-define("CUSLAN_30", "Tiempo de expiracion de cookie (en segundos)");
-define("CUSLAN_31", "Crear menú");
-define("CUSLAN_48", "Lista de la página");
-define("CUSLAN_49", "Lista del menú");
-define("CUSLAN_50", "Lista libros/capítulos");
-define("CUSLAN_51", "Añadir capítulo libro");
-define("CUSLAN_52", "Libro");
-define("CUSLAN_53", "Título de capítulo o libro");
-define("CUSLAN_55", "Puede ser editado por");
-define("CUSLAN_56", "Padres");
-define("CUSLAN_57", "Por favor, elija cadena SEF URL única para esta entrada.");
-define("CUSLAN_58", "Páginas vistas en este capítulo");
-define("CUSLAN_59", "Página");
-define("CUSLAN_60", "Opciones de página");
-define("CUSLAN_61", "Menú");
-define("CUSLAN_62", "Opciones de menú");
-define("CUSLAN_63", "Capítulo de libro");
-define("CUSLAN_64", "Nombre del menú");
-define("CUSLAN_65", "Título del menú");
-define("CUSLAN_66", "Cuerpo de menú");
-define("CUSLAN_67", "Plantilla de menú");
-define("CUSLAN_68", "Texto del botón personalizado");
-define("CUSLAN_69", "URL del botón personalizado");
-define("CUSLAN_70", "Icono de menú/glifo");
-define("CUSLAN_71", "Menú imagen/Video");
-define("CUSLAN_72", "Plantilla de lista de libros o capítulos");
-define("CUSLAN_73", "Menú creado");
-define("CUSLAN_74", "Menú actualizado");
-define("CUSLAN_75", "Falta menú-id detectado:");
-define("CUSLAN_76", "Menú con la ruta de acceso #");
-define("CUSLAN_77", "elimina");
-define("CUSLAN_78", "No podía eliminar el menú con la ruta");
-define("CUSLAN_79", "Debe introducir ya sea un título de página o un nombre de menú.");
-define("CUSLAN_80", "Subtítulo");
+
+return [
+	'CUSLAN_1' => "Resumen",
+	'CUSLAN_2' => "Título de la página",
+	'CUSLAN_3' => "Itens por página",
+	'CUSLAN_4' => "Campos personalizados",
+	'CUSLAN_5' => "Nuevo libro",
+	'CUSLAN_9' => "Texto",
+	'CUSLAN_12' => "Crear página/menú",
+	'CUSLAN_29' => "Listar páginas si no hay selección",
+	'CUSLAN_30' => "Caducidad de cookies (en segundos)",
+	'CUSLAN_31' => "Crear menú",
+	'CUSLAN_48' => "Lista de páginas",
+	'CUSLAN_49' => "Lista de menús",
+	'CUSLAN_50' => "Listar libros / capítulos",
+	'CUSLAN_51' => "Añadir libro / capítulo",
+	'CUSLAN_52' => "Libro",
+	'CUSLAN_53' => "Título de libro o capítulo",
+	'CUSLAN_55' => "Editable por",
+	'CUSLAN_56' => "Padre",
+	'CUSLAN_57' => "Elige una URL SEF única para esta entrada",
+	'CUSLAN_58' => "Ver páginas en este capítulo",
+	'CUSLAN_59' => "Página",
+	'CUSLAN_60' => "Opciones de página",
+	'CUSLAN_61' => "Menú",
+	'CUSLAN_62' => "Opciones de menú",
+	'CUSLAN_63' => "Libro / Capítulo",
+	'CUSLAN_64' => "Nombre del menú",
+	'CUSLAN_65' => "Título del menú",
+	'CUSLAN_66' => "Cuerpo del menú",
+	'CUSLAN_67' => "Plantilla del menú",
+	'CUSLAN_68' => "Texto personalizado del botón",
+	'CUSLAN_69' => "URL personalizada del botón",
+	'CUSLAN_70' => "Icono / Glyph del menú",
+	'CUSLAN_71' => "Imagen / Vídeo del menú",
+	'CUSLAN_72' => "Plantilla para listar libros / capítulos",
+	'CUSLAN_73' => "Menú creado",
+	'CUSLAN_74' => "Menú actualizado",
+	'CUSLAN_75' => "Falta el ID de menú:",
+	'CUSLAN_76' => "Menú con ruta #",
+	'CUSLAN_77' => "eliminado",
+	'CUSLAN_78' => "No se pudo eliminar el menú con ruta ",
+	'CUSLAN_79' => "Debes introducir un título de página o nombre de menú.",
+	'CUSLAN_80' => "Subtítulo",
+	'CUSLAN_81' => "Imagen meta",
+	'CUSLAN_82' => "Opcional. Usada por redes sociales al compartir esta página.",
+	'CUSLAN_83' => "Aparecerá en el Gestor de Menús con este nombre o puede invocarse usando {CMENU=nombre} en tu plantilla. Debe usar solo caracteres ASCII y estar en minúsculas.",
+	'CUSLAN_84' => "Texto mostrado en el elemento del menú.",
+	'CUSLAN_85' => "Dejar vacío para usar el valor por defecto",
+	'CUSLAN_86' => "Dejar vacío para usar la página correspondiente",
+	'CUSLAN_87' => "Recuento de Páginas",
+];

@@ -1,80 +1,80 @@
 <?php
 /*
- * e107 website system
- *
- * Copyright (C) 2008-2009 e107 Inc (e107.org)
- * Released under the terms and conditions of the
- * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
- *
- *
- *
- * $Source: /cvs_backup/e107_0.8/e107_languages/English/admin/help/users.php,v $
- * $Revision$
- * $Date$
- * $Author$
- */
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
 if (!defined('e107_INIT')) { exit; }
 
-$caption = "User Management";
+$caption = "Ayuda:<br />
+			# Gestión de Usuarios";
 if (e_QUERY) list($action,$junk) = explode('.',e_QUERY); else $action = 'list';
 
 switch ($action)
 {
   case 'create' :
-    $text = "This page allows you to create a user, who is immediately a normal member of the site, with whatever class memberships you assign.<br /><br />
-	If you check the 'Send confirmation email with password to new user' box, the login name and password are sent <b>in clear</b>, so the user must change
-	their password on receipt.
-	";
+    $text = "Esta página te permite crear un usuario, que será automáticamente un miembro normal del sitio, con las clases de usuario que le asignes.<br /><br />
+	Si marcas la casilla 'Enviar correo de confirmación con la contraseña al nuevo usuario', el nombre de usuario y la contraseña se enviarán <b>en texto plano</b>,
+	por lo que el usuario debe cambiar su contraseña al recibir el correo.";
     break;
 
   case 'prune' :
-	$text = "Bulk deletes unwanted users from the database. These may be either those who failed to complete the registration process, or 
-	those whose email addresses bounced. Any forum posts, comments etc remain, and are flagged as from a 'Deleted User'.
-	";
+	$text = "Elimina en masa usuarios no deseados de la base de datos. Pueden ser aquellos que no completaron el proceso de registro, o
+	aquellos cuyos correos electrónicos fueron devueltos. Cualquier mensaje en foros, comentarios, etc., se mantiene y se marca como publicado por un 'Usuario Eliminado'.";
 	break;
 
   case 'unverified' :
-	$text = "Shows those members who have failed to complete their registration. Options generally as for the complete members list.";
+	$text = "Muestra los miembros que no completaron su registro. Las opciones son, en general, las mismas que en la lista completa de miembros.";
     break;
 
   case 'options' :
-	$text = "Sets various options affecting all users.<br /><br />
-	<b>Allow Avatar Upload</b><br />
-	If enabled, users may upload an avatar of their choice, which is stored on your server. This can have security implications.<br /><br />
-	<b>Allow Photo Upload</b><br />
-	If enabled, users may upload a photo of their choice, which is stored on your server. This can have security implications.<br /><br />
-	<b>Online User Tracking</b><br />
-	This must be enabled to keep track of most user activity, including counts of online members. It does increase database activity significantly.<br /><br />
-	<b>Member Information</b><br />
-	Determines which class of members can view the member list.
-	";
+	$text = "Establece varias opciones que afectan a todos los usuarios.<br /><br />
+	<b>Permitir subida de avatar</b><br />
+	Si está activado, los usuarios podrán subir un avatar propio, que se almacenará en tu servidor. Esto puede tener implicaciones de seguridad.<br /><br />
+	<b>Permitir subida de foto</b><br />
+	Si está activado, los usuarios podrán subir una foto propia, que se almacenará en tu servidor. Esto también puede tener implicaciones de seguridad.<br /><br />
+	<b>Seguimiento de usuarios en línea</b><br />
+	Debe estar activado para hacer seguimiento de la mayoría de la actividad de los usuarios, incluyendo el recuento de miembros en línea. Aumenta considerablemente la actividad en la base de datos.<br /><br />
+	<b>Información de los miembros</b><br />
+	Determina qué clase de usuarios puede ver la lista de miembros.";
     break;
 
   default :
-	$text = "This page shows a list of your registered members. You can update their settings, give them administrator status and set their user class 
-	among other things.<br /><br />
-	The sort order can be changed by clicking on the column heading.<br />
-	The displayed columns can be changed by clicking on 'Edit Display Options', selecting the required columns, then clicking on 'Search/Refresh'<br /><br />
-	<b>Info</b><br />
-	Show this user's profile (can also click on their display name)<br /><br />
-	<b>Edit</b><br />
-	Edit the settings for this user. <br /><br />
-	<b>Ban/Unban</b><br />
-	Determine whether the user can access the site. <br /><br />
-	<b>Activate</b><br />
-	This activates a user who would normally have replied to the activation email.<br /><br />
-	<b>Resend Email</b><br />
-	Resends the activation email to the user.<br /><br />
-	<b>Test email</b><br />
-	Check user's email address for validity (doesn't send an email)<br /><br />
-	<b>Set Class</b><br />
-	Set class membership for a user<br /><br />
-	<b>Delete</b><br />
-	Totally removes the user from membership of the site (any forum posts, comments etc remain, and are flagged as from a 'Deleted User')
-	";
-}
+	$text = "Esta página muestra una lista de los miembros registrados en tu sitio. Puedes actualizar su configuración, darles permisos de administrador y asignarles clases de usuario,
+	entre otras cosas.<br /><br />
 
+	El orden de clasificación se puede cambiar haciendo clic en el encabezado de cada columna.<br /><br />
+
+	<b>Clases de usuario</b><br />
+	Las clases de usuario se pueden asignar de dos maneras: directamente haciendo clic en la columna 'clase de usuario', o seleccionando uno o varios usuarios y usando las opciones en lote
+	al final de la tabla.<br /><br />
+
+	<b>Editar</b><br />
+	Ver y editar toda la configuración de este usuario.<br /><br />
+
+	<b>Bloquear/Desbloquear</b><br />
+	Determina si el usuario puede acceder al sitio.<br /><br />
+
+	<b>Activar</b><br />
+	Activa a un usuario que normalmente habría respondido al correo de activación.<br /><br />
+
+	<b>Reenviar correo</b><br />
+	Reenvía el correo de activación al usuario.<br /><br />
+
+	<b>Probar correo</b><br />
+	Comprueba la validez de la dirección de correo del usuario (no envía ningún mensaje).<br /><br />
+
+	<b>Eliminar</b><br />
+	Elimina completamente al usuario del sitio (cualquier mensaje en foros, comentarios, etc., se mantiene y se marca como de un 'Usuario Eliminado')";
+}
 
 $ns -> tablerender($caption, $text);
 unset($text);

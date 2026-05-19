@@ -1,63 +1,67 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 17:44:27
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("ONLINE_EL1", "Invitados:");
-define("ONLINE_EL2", "Miembros:");
-define("ONLINE_EL3", "En esta página:");
-define("ONLINE_EL4", "En línea");
-define("ONLINE_EL5", "Miembros de");
-define("ONLINE_EL6", "Miembro más reciente");
-define("ONLINE_EL7", "ver");
-define("ONLINE_EL8", "más siempre en línea:");
-define("ONLINE_EL9", "en");
-define("ONLINE_EL10", "Nombre de usuario");
-define("ONLINE_EL11", "Ver página");
-define("ONLINE_EL12", "Respondiendo a las");
-define("ONLINE_EL13", "Foro");
-define("ONLINE_EL14", "Hilo de rosca");
-define("ONLINE_EL15", "Página");
-define("ONLINE_EL16", "Información no disponible");
-define("CLASSRESTRICTED", "Página restringida clase");
-define("CHAT", "Chatear");
-define("DOWNLOAD", "Descargas");
-define("EMAIL", "email.php");
-define("FORUM", "Índice del foro principal");
-define("LINKS", "Enlaces");
-define("NEWS", "Noticias");
-define("OLDPOLLS", "Encuestas antiguas");
-define("POLLCOMMENT", "Encuesta");
-define("PRINTPAGE", "Imprimir");
-define("LOGIN", "Tala de árboles en");
-define("SEARCH", "Busca");
-define("STATS", "Estadísticas de sitio");
-define("SUBMITNEWS", "Enviar noticias");
-define("UPLOAD", "Carga de fotos");
-define("USERPAGE", "Perfiles de usuario");
-define("USERSETTINGS", "Configuración de usuario");
-define("ONLINE", "Usuarios en línea");
-define("LISTNEW", "Lista de nuevos artículos");
-define("USERPOSTS", "Usuario mensajes");
-define("SUBCONTENT", "Enviar contenido");
-define("TOP", "Hilos de carteles/más activos superiores");
-define("ADMINAREA", "Área de administración");
-define("BUGTRACKER", "Rastreador de errores");
-define("EVENT", "Lista de eventos");
-define("CALENDAR", "Calendario de eventos");
-define("FAQ", "Preguntas más frecuentes");
-define("PM", "Mensajes privados");
-define("SURVEY", "Encuesta");
-define("ARTICLE", "Artículo");
-define("CONTENT", "Página de contenido");
-define("REVIEW", "Revisión");
-define("OTHER", "Otra página:");
+//v.616
 
-
+return [
+	'ONLINE_EL1' => "Invitados: ",
+	'ONLINE_EL2' => "Miembros: ",
+	'ONLINE_EL3' => "En esta página: ",
+	'ONLINE_EL4' => "En línea",
+	'ONLINE_EL5' => "Miembros",
+	'ONLINE_EL6' => "Último miembro",
+	'ONLINE_EL7' => "viendo",
+	'ONLINE_EL8' => "máximo de conexiones: ",
+	'ONLINE_EL9' => "el",
+	'ONLINE_EL10' => "Nombre de usuario",
+	'ONLINE_EL11' => "Viendo página",
+	'ONLINE_EL12' => "Respondiendo a",
+	'ONLINE_EL13' => "Foro",
+	'ONLINE_EL14' => "Tema",
+	'ONLINE_EL15' => "Página",
+	'ONLINE_EL16' => "Información no disponible",
+	'CLASSRESTRICTED' => "Página restringida por clase",
+	'CHAT' => "Chat",
+	'DOWNLOAD' => "Descargas",
+	'EMAIL' => "email.php",
+	'FORUM' => "Índice principal del foro",
+	'LINKS' => "Enlaces",
+	'NEWS' => "Noticias",
+	'OLDPOLLS' => "Encuestas antiguas",
+	'POLLCOMMENT' => "Encuesta",
+	'PRINTPAGE' => "Imprimir",
+	'LOGIN' => "Iniciando sesión",
+	'SEARCH' => "Buscando",
+	'STATS' => "Estadísticas del sitio",
+	'SUBMITNEWS' => "Enviar noticias",
+	'UPLOAD' => "Subidas",
+	'USERPAGE' => "Perfiles de usuario",
+	'USERSETTINGS' => "Configuración de usuario",
+	'ONLINE' => "Usuarios en línea",
+	'LISTNEW' => "Listar nuevos elementos",
+	'USERPOSTS' => "Publicaciones del usuario",
+	'SUBCONTENT' => "Enviar contenido",
+	'TOP' => "Publicaciones destacadas / Temas más activos",
+	'ADMINAREA' => "Área de administración",
+	'BUGTRACKER' => "Bugtracker",
+	'EVENT' => "Lista de eventos",
+	'CALENDAR' => "Calendario de eventos",
+	'FAQ' => "Preguntas frecuentes",
+	'PM' => "Mensajería privada",
+	'SURVEY' => "Encuesta",
+	'ARTICLE' => "Artículo",
+	'CONTENT' => "Página de contenido",
+	'REVIEW' => "Reseña",
+	'OTHER' => "Otra página: ",
+];

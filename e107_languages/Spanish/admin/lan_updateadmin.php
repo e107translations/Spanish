@@ -1,13 +1,23 @@
 <?php
+/*
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
-
-define("UDALAN_1", "Error - por favor, vuelva a enviarlo.");
-define("UDALAN_2", "Administración configuración actualizada");
-define("UDALAN_3", "Configuración actualizada para");
-define("UDALAN_4", "Nombre");
-define("UDALAN_6", "Reingrese la contraseña");
-define("UDALAN_7", "Cambiar contraseña");
-define("UDALAN_8", "Contraseña actualizada para");
+return [
+	'UDALAN_1' => "Error - por favor enviar nuevamente",
+	'UDALAN_2' => "Configuración actualizada",
+	'UDALAN_3' => "Configuración actualizada para",
+	'UDALAN_4' => "Nombre",
+	'UDALAN_6' => "Re-escribir contraseña",
+	'UDALAN_7' => "Cambiar Contraseña",
+	'UDALAN_8' => "Actualizar contraseña de",
+];

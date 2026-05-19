@@ -1,31 +1,33 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2017/01/01 22:19:42
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Norwayman $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("RATELAN_0", "Voto");
-define("RATELAN_1", "Votos");
-define("RATELAN_2", "¿Cómo valora usted este tema?");
-define("RATELAN_3", "¡ Gracias por votar!");
-define("RATELAN_4", "No clasificado");
-define("RATELAN_5", "Esta tarifa:");
-define("RATELAN_6", "Por favor ingresa para valorar esto.");
-define("RATELAN_7", "Gustar");
-define("RATELAN_8", "No gustar");
-define("RATELAN_9", "Ya votaste");
-define("RATELAN_10", "No hay ID de artículo en la calificación");
-define("RATELAN_11", "No se pudo calificar");
-define("RATELAN_POOR", "Pobre");
-define("RATELAN_FAIR", "Feria");
-define("RATELAN_GOOD", "Buena");
-define("RATELAN_VERYGOOD", "Muy bien");
-define("RATELAN_EXCELLENT", "Excelente");
-
-
+return [
+	'RATELAN_0' => "Voto",
+	'RATELAN_1' => "Votos",
+	'RATELAN_2' => "¿Cómo valoras este elemento?",
+	'RATELAN_3' => "¡Gracias por votar!",
+	'RATELAN_4' => "Sin valorar",
+	'RATELAN_5' => "Valora esto:",
+	'RATELAN_6' => "Inicia sesión para valorar.",
+	'RATELAN_7' => "Me gusta",
+	'RATELAN_8' => "No me gusta",
+	'RATELAN_9' => "Ya has votado",
+	'RATELAN_10' => "Falta el ID del elemento en la valoración",
+	'RATELAN_11' => "¡Error en la valoración!",
+	'RATELAN_POOR' => "Malo",
+	'RATELAN_FAIR' => "Regular",
+	'RATELAN_GOOD' => "Bueno",
+	'RATELAN_VERYGOOD' => "Muy bueno",
+	'RATELAN_EXCELLENT' => "Excelente",
+];

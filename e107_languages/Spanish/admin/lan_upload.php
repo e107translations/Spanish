@@ -1,53 +1,64 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/10/23 13:34:45
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Norwayman $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("UPLLAN_1", "Sube imágenes de quitado de la lista.");
-define("UPLLAN_2", "Ajustes guardados en la base de datos");
-define("UPLLAN_4", "Nada cambia - no actualizado");
-define("UPLLAN_5", "Cartel");
-define("UPLLAN_7", "Sitio web");
-define("UPLLAN_14", "Versión parcial de programa");
-define("UPLLAN_16", "copiar a newspost");
-define("UPLLAN_17", "eliminar carga de lista de");
-define("UPLLAN_18", "Ver más detalles");
-define("UPLLAN_19", "No hay no moderada carga pública");
-define("UPLLAN_20", "Allí");
-define("UPLLAN_21", "carga pública moderada");
-define("UPLLAN_24", "Tipo de archivo");
-define("UPLLAN_25", "¿Carga habilitado?");
-define("UPLLAN_26", "No hay cargas públicas se permitirá si");
-define("UPLLAN_27", "cargas públicas no moderados");
-define("UPLLAN_33", "Tamaño máximo de archivo");
-define("UPLLAN_34", "Carga máxima absoluta tamaño en bytes. Más limitado por la configuración de php.ini y por la configuración en filetypes.xml");
-define("UPLLAN_37", "Permiso");
-define("UPLLAN_38", "Seleccione esta opción para permitir sólo determinados usuarios a subir");
-define("UPLLAN_41", "Por favor Nota: carga de archivos se desactiva desde el php.ini, no será posible subir archivos hasta que se establece el.");
-define("UPLLAN_45", "Está seguro que desea eliminar el siguiente archivo...");
-define("UPLAN_COPYTODLM", "copia al gestor de descargas");
-define("UPLAN_IS", "es");
-define("UPLAN_ARE", "son");
-define("UPLAN_COPYTODLS", "Copiar a descargas");
-define("UPLLAN_51", "Lista de Uploads");
-define("UPLLAN_52", "Esta página le ayuda a crear un fichero para la gestión de permisos de upload de archivos. El archivo se guarda como [x] y debe ser copiado a [y] antes de que tome efecto.");
-define("UPLLAN_54", "Extensiones de archivo");
-define("UPLLAN_55", "Tamaño máximo de carga");
-define("UPLLAN_56", "Generar archivo");
-define("UPLLAN_57", "Fuente de valores:");
-define("UPLLAN_59", "Ajustes por escrito a");
-define("UPLLAN_60", "Ahora mover este archivo a");
-define("UPLLAN_61", "Error al escribir el archivo:");
-define("UPLLAN_62", "Descargar plugin no está instalado, no es posible la activación.");
-define("UPLLAN_63", "Registro movido a descargas. [x]");
-define("UPLLAN_64", "Gestionar descargas");
-define("UPLLAN_66", "Descargar error de ruta");
-define("UPLLAN_68", "Error SQL:");
-define("UPLLAN_69", "Importada");
-define("UPLLAN_70", "Enviar a [x]");
+
+return [
+	'UPLLAN_1' => "Subida eliminada de la lista.",
+	'UPLLAN_2' => "Configuración guardada en la base de datos",
+	'UPLLAN_4' => "Sin cambios - no actualizado",
+	'UPLLAN_5' => "Publicador",
+	'UPLLAN_7' => "Sitio web",
+	'UPLLAN_14' => "Demo",
+	'UPLLAN_16' => "copiar a noticia",
+	'UPLLAN_17' => "eliminar subida de la lista",
+	'UPLLAN_18' => "Ver detalles",
+	'UPLLAN_19' => "No hay subidas públicas sin moderar",
+	'UPLLAN_20' => "Hay",
+	'UPLLAN_21' => "subida pública sin moderar",
+	'UPLLAN_24' => "Tipo de archivo",
+	'UPLLAN_25' => "Permitir subidas de archivos",
+	'UPLLAN_26' => "No se permitirán subidas públicas si está desactivado",
+	'UPLLAN_27' => "subidas públicas sin moderar",
+	'UPLLAN_33' => "Tamaño máximo de archivo",
+	'UPLLAN_34' => "Tamaño máximo absoluto en bytes. Limitado por php.ini y filetypes.xml",
+	'UPLLAN_37' => "Permiso",
+	'UPLLAN_38' => "Seleccionar para permitir solo a ciertos usuarios subir",
+	'UPLLAN_41' => "Nota: las subidas están desactivadas en php.ini. No será posible subir archivos hasta que lo actives.",
+	'UPLLAN_45' => "¿Seguro que quieres eliminar este archivo...",
+	'UPLAN_COPYTODLM' => "copiar al gestor de descargas",
+	'UPLAN_IS' => "es ",
+	'UPLAN_ARE' => "son ",
+	'UPLAN_COPYTODLS' => "Copiar a Descargas",
+    'UPLLAN_48' => "Por motivos de seguridad, los tipos de archivo permitidos se han movido de la base de datos a un
+fichero plano ubicado en tu directorio de administración. Para usarlo, renombra el archivo e107_admin/filetypes_.php a e107_admin/filetypes.php 
+
+y añade una lista de extensiones de archivo separadas por comas. No deberías permitir la subida de .html, .txt, etc., ya que un atacante podría subir un archivo de este tipo con javascript malicioso. Tampoco deberías, por supuesto, 
+
+permitir la subida de archivos .php ni de ningún otro tipo de script ejecutable.",
+	'UPLLAN_51' => "Listar subidas",
+	'UPLLAN_52' => "Esta página ayuda a crear un archivo para gestionar permisos de subida. El archivo se guarda como [x], debes copiarlo a [y] para que surta efecto.",
+	'UPLLAN_54' => "Extensiones permitidas",
+	'UPLLAN_55' => "Tamaño máximo de subida",
+	'UPLLAN_56' => "Generar archivo",
+	'UPLLAN_57' => "Fuente de los valores: ",
+	'UPLLAN_59' => "Configuración guardada en ",
+	'UPLLAN_60' => "Ahora mueve este archivo a ",
+	'UPLLAN_61' => "Error al escribir archivo: ",
+	'UPLLAN_62' => "El plugin de descargas no está instalado - activación imposible.",
+	'UPLLAN_63' => "Registro movido a Descargas. [x]",
+	'UPLLAN_64' => "Gestionar descarga",
+	'UPLLAN_66' => "Error en ruta de descarga",
+	'UPLLAN_68' => "Error SQL:",
+	'UPLLAN_69' => "Importado",
+	'UPLLAN_70' => "Enviar a [x]",
+];

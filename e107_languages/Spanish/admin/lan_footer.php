@@ -1,34 +1,36 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 18:13:42
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("FOOTLAN_1", "Sitio");
-define("FOOTLAN_2", "Jefe administración");
-define("FOOTLAN_3", "Versión");
-define("FOOTLAN_4", "construir");
-define("FOOTLAN_5", "Tema de administración");
-define("FOOTLAN_6", "por");
-define("FOOTLAN_7", "Información");
-define("FOOTLAN_8", "Instalar fecha");
-define("FOOTLAN_9", "Servidor");
-define("FOOTLAN_10", "anfitrión");
-define("FOOTLAN_11", "Versión de PHP");
-define("FOOTLAN_12", "MySQL");
-define("FOOTLAN_13", "Información del sitio");
-define("FOOTLAN_14", "Mostrar documentos");
-define("FOOTLAN_15", "Documentación");
-define("FOOTLAN_16", "Base de datos");
-define("FOOTLAN_17", "Conjunto de caracteres");
-define("FOOTLAN_18", "Tema del sitio");
-define("FOOTLAN_19", "Hora del servidor");
-define("FOOTLAN_20", "Nivel de seguridad");
-
-
+return [
+	'FOOTLAN_1' => "Sitio",
+	'FOOTLAN_2' => "Admin. Principal",
+	'FOOTLAN_3' => "Versión",
+	'FOOTLAN_4' => "Revisión",
+	'FOOTLAN_5' => "Tema de Admin",
+	'FOOTLAN_6' => "Por",
+	'FOOTLAN_7' => "Info.",
+	'FOOTLAN_8' => "Fecha de Instalación",
+	'FOOTLAN_9' => "Servidor",
+	'FOOTLAN_10' => "Host",
+	'FOOTLAN_11' => "Versión PHP",
+	'FOOTLAN_12' => "mySQL",
+	'FOOTLAN_13' => "Información",
+	'FOOTLAN_14' => "Ver Documentos",
+	'FOOTLAN_15' => "Documentación",
+	'FOOTLAN_16' => "Base de Datos",
+	'FOOTLAN_17' => "Juego de Caracteres",
+	'FOOTLAN_18' => "Tema del Sitio",
+	'FOOTLAN_19' => "Hora de servidor",
+	'FOOTLAN_20' => "Nivel de seguridad",
+];

@@ -1,43 +1,45 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 17:40:44
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("LAN_NEWS_1", "Noticias específicos solo para miembros");
-define("LAN_NEWS_2", "No se permite ver esta noticia");
-define("LAN_NEWS_9", "Título sólo ocupa - <b>se mostrará sólo el título de noticias</b><br>");
-define("LAN_NEWS_10", "Este post de noticias está <b>inactivo</b> (no aparecerá en la portada).");
-define("LAN_NEWS_11", "Este post de noticias es <b>activo</b> (aparecerá en la portada).");
-define("LAN_NEWS_12", "Comentarios se convierten <b>en</b>.");
-define("LAN_NEWS_13", "Comentarios se dan vuelta <b>apagado</b>.");
-define("LAN_NEWS_14", "<br>Período de activación:");
-define("LAN_NEWS_15", "Longitud del cuerpo:");
-define("LAN_NEWS_16", "b. largo:");
-define("LAN_NEWS_17", "b.");
-define("LAN_NEWS_18", "Información:");
-define("LAN_NEWS_19", "Ahora");
-define("LAN_NEWS_23", "Categorías de noticias");
-define("LAN_NEWS_24", "crear pdf de esta noticia");
-define("LAN_NEWS_25", "Edit");
-define("LAN_NEWS_31", "Noticia pegajoso");
-define("LAN_NEWS_82", "Noticias - Categoría");
-define("LAN_NEWS_83", "No hay noticias en este momento - Compruebe por favor detrás pronto.");
-define("LAN_NEWS_84", "A Resumen de noticias");
-define("LAN_NEWS_85", "Volver a Descripción de la categoría");
-define("LAN_NEWS_86", "Noticias más antiguas");
-define("LAN_NEWS_87", "Noticias más recientes");
-define("LAN_NEWS_462", "No hay noticias para el mes especificado");
-define("LAN_NEWS_463", "No hay noticias para la categoría especificada - por favor vuelva pronto.");
-define("LAN_NEWS_464", "No hay noticias para el día especificado");
-//define("LAN_NEWS_100", "En");
-define("LAN_NEWS_300", "En"); //cambiado de LAN_100 en la versión 2.3.1
-define("LAN_NEWS_307", "Total entradas en esta categoría:");
-define("LAN_NEWS_308", "Tal vez usted está buscando una de las noticias a continuación?");
-define("LAN_NEWS_309", "Etiqueta");
+return [
+	'LAN_NEWS_1' => "Noticias solo para miembros específicos",
+	'LAN_NEWS_2' => "No tienes permiso para ver esta noticia",
+	'LAN_NEWS_9' => "Solo se estableció el título - <b>solo se mostrará el título de la noticia</b><br />",
+	'LAN_NEWS_10' => "Esta noticia está <b>inactiva</b> (no se mostrará en portada). ",
+	'LAN_NEWS_11' => "Esta noticia está <b>activa</b> (se mostrará en portada). ",
+	'LAN_NEWS_12' => "Los comentarios están <b>activados</b>. ",
+	'LAN_NEWS_13' => "Los comentarios están <b>desactivados</b>. ",
+	'LAN_NEWS_14' => "<br />Periodo de activación: ",
+	'LAN_NEWS_15' => "Longitud del cuerpo: ",
+	'LAN_NEWS_16' => "b. Longitud extendida: ",
+	'LAN_NEWS_17' => "b.",
+	'LAN_NEWS_18' => "Información:",
+	'LAN_NEWS_19' => "Ahora",
+	'LAN_NEWS_23' => "Categorías de noticias",
+	'LAN_NEWS_24' => "crear pdf de esta noticia",
+	'LAN_NEWS_31' => "Noticia fijada",
+	'LAN_NEWS_82' => "Noticias - Categoría",
+	'LAN_NEWS_83' => "No hay noticias por el momento - vuelve a consultar pronto.",
+	'LAN_NEWS_84' => "Volver al listado de noticias",
+	'LAN_NEWS_85' => "Volver al listado de categorías",
+	'LAN_NEWS_86' => "Noticias anteriores",
+	'LAN_NEWS_87' => "Noticias recientes",
+	'LAN_NEWS_462' => "No hay noticias para el mes especificado",
+	'LAN_NEWS_463' => "No hay noticias en esta categoría - vuelve a consultar pronto.",
+	'LAN_NEWS_464' => "No hay noticias para el día especificado",
+	'LAN_NEWS_300' => "Publicado el",
+	'LAN_NEWS_307' => "Total de publicaciones en esta categoría: ",
+	'LAN_NEWS_308' => "¿Quizás buscas alguna de estas noticias?",
+	'LAN_NEWS_309' => "Etiqueta",
+];

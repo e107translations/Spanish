@@ -1,26 +1,30 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2020/11/17 12:17:08
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: tgtje $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("LAN_PAGE_1", "Página está desactivada");
-define("LAN_PAGE_2", "No hay páginas de");
-define("LAN_PAGE_3", "Página solicitada no existe");
-define("LAN_PAGE_4", "Esta página la tarifa");
-define("LAN_PAGE_5", "Gracias por valorar esta página");
-define("LAN_PAGE_6", "No tienes permiso para ver esta página");
-define("LAN_PAGE_8", "Página protegido por contraseña");
-define("LAN_PAGE_11", "Lista de la página");
-define("LAN_PAGE_12", "Página no válida");
-define("LAN_PAGE_13", "Página");
-define("LAN_PAGE_14", "Otros artículos");
-define("LAN_PAGE_15", "Artículos");
-define("LAN_PAGE_16", "Hay no hay capitulos de este libro");
-define("LAN_PAGE_17", "Los comentarios de esta página están bloqueados.");
+return [
+	'LAN_PAGE_1' => "Listado de páginas desactivado",
+	'LAN_PAGE_2' => "No hay páginas",
+	'LAN_PAGE_3' => "La página solicitada no existe",
+	'LAN_PAGE_4' => "Valorar esta página",
+	'LAN_PAGE_5' => "Gracias por valorar esta página",
+	'LAN_PAGE_6' => "No tiene permisos para ver esta página",
+	'LAN_PAGE_8' => "Página con contraseña protegida",
+	'LAN_PAGE_11' => "Lista de página",
+	'LAN_PAGE_12' => "Página inválida",
+	'LAN_PAGE_13' => "Página",
+	'LAN_PAGE_14' => "Otros artículos",
+	'LAN_PAGE_15' => "Artículos",
+	'LAN_PAGE_16' => "No hay capítulos en este libro",
+	'LAN_PAGE_17' => "Los comentarios en esta página están bloqueados.",
+];

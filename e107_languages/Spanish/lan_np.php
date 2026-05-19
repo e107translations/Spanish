@@ -1,19 +1,29 @@
 <?php
+/*
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
-
-define("NP_1", "Página anterior");
-define("NP_2", "Página siguiente");
-define("LAN_NP_FIRST", "primera");
-define("LAN_NP_URLFIRST", "Ir a la primera página");
-define("LAN_NP_PREVIOUS", "anterior");
-define("LAN_NP_URLPREVIOUS", "Ir a la página anterior");
-define("LAN_NP_NEXT", "siguiente");
-define("LAN_NP_URLNEXT", "Ir a la página siguiente");
-define("LAN_NP_LAST", "pasado");
-define("LAN_NP_URLLAST", "Ir a la última página");
-define("LAN_NP_GOTO", "Ir a página [x]");
-define("LAN_NP_URLCURRENT", "En la actualidad han consultado");
-define("NP_CAPTION", "Página [x] [y]");
+return [
+	'NP_1' => "Página anterior",
+	'NP_2' => "Página siguiente",
+	'LAN_NP_FIRST' => "primera",
+	'LAN_NP_URLFIRST' => "Ir a la primera página",
+	'LAN_NP_PREVIOUS' => "anterior",
+	'LAN_NP_URLPREVIOUS' => "Ir a la página anterior",
+	'LAN_NP_NEXT' => "siguiente",
+	'LAN_NP_URLNEXT' => "Ir a la página siguiente",
+	'LAN_NP_LAST' => "última",
+	'LAN_NP_URLLAST' => "Ir a la última página",
+	'LAN_NP_GOTO' => "Ir a la página [x]",
+	'LAN_NP_URLCURRENT' => "Página actual",
+	'NP_CAPTION' => "Página [x] de [y]",
+];

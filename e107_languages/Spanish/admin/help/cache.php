@@ -1,21 +1,20 @@
 <?php
 /*
- * e107 website system
- *
- * Copyright (C) 2008-2009 e107 Inc (e107.org)
- * Released under the terms and conditions of the
- * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
- *
- *
- *
- * $Source: /cvs_backup/e107_0.8/e107_languages/English/admin/help/cache.php,v $
- * $Revision$
- * $Date$
- * $Author$
- */
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
 if (!defined('e107_INIT')) { exit; }
 
-$caption = "Caching";
-$text = "If you have caching turned on it will vastly improve speed on your site and minimise the number of calls to the sql database.<br /><br /><b>IMPORTANT! If you are making your own theme turn caching off otherwise any changes you make will not be reflected immediately.</b>";
+$caption = "Ayuda:<br /># Sistema de Cache";
+$text = "Si tiene el sistema de cache encendido, éste dará velocidad a su sitio y minimizará la cantidad de llamadas a la base de datos sql.<br /><br />
+		<b>¡IMPORTANTE! Si está haciendo su propio tema, desactive el sistema de cache, porque cualquier cambio que realice no será reflejado.</b>";
 $ns -> tablerender($caption, $text);

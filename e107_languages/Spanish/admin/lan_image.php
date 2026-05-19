@@ -1,188 +1,199 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/11/29 09:46:39
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Norwayman $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("LAN_IMA_M_01", "Biblioteca de medios");
-define("LAN_IMA_M_02", "Media carga/importación");
-define("LAN_IMA_M_03", "Categorías de medios");
-define("LAN_IMA_M_04", "Crear categoría");
-define("LAN_IMA_M_05", "Avatares de");
-define("LAN_IMA_001", "Modificación no está permitida.");
-define("LAN_IMA_002", "No hay suficiente memoria disponible para girar");
-define("LAN_IMA_003", "Gira");
-define("LAN_IMA_004", "Cambio de tamaño");
-define("IMALAN_1", "Visualizador de imagen");
-define("IMALAN_2", "Mostrar las imágenes, este aplican en todo el sitio (comentarios, chat etc.) a imágenes usando el bbcode [img]");
-define("IMALAN_3", "Cambiar el tamaño de método");
-define("IMALAN_4", "Método utilizado para redimensionar imágenes, GD1/2 biblioteca o ImageMagick");
-define("IMALAN_5", "Camino a ImageMagick (si está seleccionado)");
-define("IMALAN_6", "Ruta de acceso completa a la utilidad ImageMagick Convert");
-define("IMALAN_7", "Ajustes de imagen");
-define("IMALAN_8", "Ajustes de imagen de actualización");
-define("IMALAN_9", "Ajustes de imagen de actualización");
-define("IMALAN_10", "Clase de exhibición de imagen");
-define("IMALAN_11", "Restringir a los usuarios que pueden ver las imágenes (si habilitada por encima)");
-define("IMALAN_12", "Método de imagen con discapacidad");
-define("IMALAN_13", "Qué hacer con las imágenes si se desactiva la visualización de imágenes");
-define("IMALAN_14", "Mostrar URL de imagen");
-define("IMALAN_15", "Mostrar nada");
-define("IMALAN_18", "Imágenes de Avatar subido");
-define("IMALAN_20", "Nada cambió");
-define("IMALAN_21", "Utilizado por");
-define("IMALAN_22", "Imagen no está en uso");
-define("IMALAN_23", "Avatares de");
-define("IMALAN_24", "Fotografía");
-define("IMALAN_25", "Haga clic aquí para borrar todas las imágenes sin usar");
-define("IMALAN_26", "borrado de imágenes");
-define("IMALAN_28", "elimina");
-define("IMALAN_29", "No hay imágenes");
-define("IMALAN_36", "Validar acceso y tamaño de avatar");
-define("IMALAN_37", "Validación de Avatar");
-define("IMALAN_38", "Anchura máxima admisible");
-define("IMALAN_39", "Altura máxima permisible");
-define("IMALAN_40", "Demasiado ancho");
-define("IMALAN_41", "Demasiado alto");
-define("IMALAN_42", "No se encontró");
-define("IMALAN_45", "No se encontró");
-define("IMALAN_46", "Demasiado grande");
-define("IMALAN_47", "Avatares totales subidos");
-define("IMALAN_48", "Avatares externos totales");
-define("IMALAN_49", "Usuarios con avatars");
-define("IMALAN_50", "Total");
-define("IMALAN_51", "Avatar para");
-define("IMALAN_52", "Camino a ImageMagick parece ser incorrecta");
-define("IMALAN_53", "Camino a ImageMagick parece ser correcta, pero convertir archivo puede no ser válida");
-define("IMALAN_54", "Versión de GD instalada:");
-define("IMALAN_55", "No instalado");
-define("IMALAN_56", "Haga clic para seleccionar");
-define("IMALAN_57", "Imagen demasiado grande - click para agrandar");
-define("IMALAN_62", "Razón");
-define("IMALAN_65", "Nada encontrado");
-define("IMALAN_66", "Nombre de archivo");
-define("IMALAN_68", "Cerrar");
-define("IMALAN_69", "Carpeta de");
-define("IMALAN_70", "Carpeta de sistema no se encuentra!");
-define("IMALAN_72", "Iconos");
-define("IMALAN_73", "Calidad miniatura");
-define("IMALAN_74", "Establecer esto tan bajo como sea posible antes de la pérdida de calidad es evidente. Max. 100");
-define("IMALAN_75", "Anchura de Avatar");
-define("IMALAN_76", "Imágenes de Avatar se le obliga a estas dimensiones (en píxeles)");
-define("IMALAN_77", "Altura de Avatar");
-define("IMALAN_78", "General");
-define("IMALAN_79", "Dimensiones tamaño de la imagen");
-define("IMALAN_80", "Activación de marca de agua");
-define("IMALAN_81", "Todas las imágenes con un ancho o altura superior a este valor le dará una marca de agua durante la redimensión.");
-define("IMALAN_82", "Texto de la filigrana");
-define("IMALAN_83", "Texto de la filigrana opcional");
-define("IMALAN_84", "Fuente de marca de agua");
-define("IMALAN_85", "Fuente de agua opcional. Cargar más fuentes .ttf en la carpeta /fonts en el directorio de tu tema.");
-define("IMALAN_86", "Tamaño de la marca de agua");
-define("IMALAN_87", "Tamaño de la fuente en pts");
-define("IMALAN_88", "Posición de marca de agua");
-define("IMALAN_89", "Marca de agua");
-define("IMALAN_90", "Margen de la marca de agua");
-define("IMALAN_91", "La distancia que marca de agua aparecerá desde el borde de la imagen.");
-define("IMALAN_92", "Color de marca de agua");
-define("IMALAN_93", "Color de la marca de agua, por ejemplo. 000000");
-define("IMALAN_94", "Marca de agua Color de sombra");
-define("IMALAN_95", "Sombra Color de la marca de agua, por ejemplo. FFFFFF");
-define("IMALAN_96", "Opacidad de la marca de agua");
-define("IMALAN_97", "Introduzca un número entre 1 y 100");
-define("IMALAN_98", "Por defecto la cuenta de YouTube");
-define("IMALAN_99", "Utilizado por el navegador de Youtube de Media Manager. Introduzca el nombre de la cuenta. por ejemplo. e107inc");
-define("IMALAN_100", "Mostrar vídeos relacionados");
-define("IMALAN_101", "Mostrar información del Video");
-define("IMALAN_102", "Closed-Captions se muestran por defecto");
-define("IMALAN_103", "Usar el modesto Branding");
-define("IMALAN_104", "Hacer sensible el bbcode de YouTube");
-define("IMALAN_105", "Redimensionar imágenes durante la importación de medios de comunicación");
-define("IMALAN_106", "Deje en blanco para desactivar");
-define("IMALAN_107", "No genera camino de subir datos");
-define("IMALAN_108", "No podía mover el fichero de [x] [y]");
-define("IMALAN_109", "No se pudo obtener ruta");
-define("IMALAN_110", "Pista");
-define("IMALAN_111", "No podía detectar mime-type([x]). No se pudo cargar.");
-define("IMALAN_112", "No se pudo crear la carpeta ([x]).");
-define("IMALAN_113", "Exploración de nuevos medios (imágenes, vídeos, archivos) en la carpeta:");
-define("IMALAN_114", "No media Found! Por favor subir algunos archivos.");
-define("IMALAN_115", "Título (uso interno)");
-define("IMALAN_116", "Caption (visto por el público)");
-define("IMALAN_118", "Tipo MIME");
-define("IMALAN_119", "Tamaño del archivo");
-define("IMALAN_120", "Dimensiones");
-define("IMALAN_121", "Vista previa");
-define("IMALAN_122", "[x] no podía cambiarse. Compruebe el archivo perms.");
-define("IMALAN_123", "Importación en la categoría:");
-define("IMALAN_124", "Importación de archivos seleccionados");
-define("IMALAN_125", "Eliminar los archivos seleccionados");
-define("IMALAN_126", "Por favor compruebe al menos un archivo.");
-define("IMALAN_127", "No se pudo obtener información de archivo de:");
-define("IMALAN_128", "Importación de medios de comunicación:");
-define("IMALAN_129", "Estás a punto de eliminar [x] registros y <strong> TODOS LOS ARCHIVOS CORRESPONDIENTES </strong>! Por favor confirme para continuar!");
-define("IMALAN_130", "Pagina anterior");
-define("IMALAN_131", "Siguiente página");
-define("IMALAN_132", "Etiquetas/Palabras claves");
-define("IMALAN_133", "Abajo a la derecha");
-define("IMALAN_134", "Abajo a la izquierda");
-define("IMALAN_135", "Parte superior a la derecha");
-define("IMALAN_136", "Parte superior a la izquierda");
-define("IMALAN_137", "Centrar");
-define("IMALAN_138", "Derecha");
-define("IMALAN_139", "Izquierda");
-define("IMALAN_140", "Parte superior");
-define("IMALAN_141", "Fondo");
-define("IMALAN_142", "Azulejo");
-define("IMALAN_143", "Imagen");
-define("IMALAN_144", "Archivo");
-define("IMALAN_145", "Desde tu computadora");
-define("IMALAN_146", "No hay compatibilidad con HTML5.");
-define("IMALAN_147", "Desde una ubicación remota");
-define("IMALAN_148", "Imagen / URL del archivo");
-define("IMALAN_149", "Iniciar la subida");
-define("IMALAN_150", "Subir un archivo");
-define("IMALAN_151", "Elige de la biblioteca");
-define("IMALAN_152", "Apariencia");
-define("IMALAN_153", "Imagen en uso");
-define("IMALAN_154", "No esta en uso");
-define("IMALAN_155", "Carpeta de preselección de Avatar");
-define("IMALAN_156", "Eliminar todas las imágenes no utilizadas");
-define("IMALAN_157", "Flujo de texto");
-define("IMALAN_158", "Margen izquierda");
-define("IMALAN_159", "Margen derecho");
-define("IMALAN_160", "Margen superior");
-define("IMALAN_161", "Margen inferior");
-define("IMALAN_162", "Visualización de [x] - [y] de [z] imágenes.");
-define("IMALAN_163", "Video");
-define("IMALAN_164", "Iconos eliminados de Media-Manager");
-define("IMALAN_165", "No hay imágenes");
-define("IMALAN_166", "Subir imágenes o archivo");
-define("IMALAN_167", "Ningún archivo");
-define("IMALAN_168", "Haga clic en el avatar para cambiarlo");
-define("IMALAN_169", "No hay avatares disponibles");
-define("IMALAN_170", "Elige este avatar");
-define("IMALAN_171", "Aviso a administrador-sólo: La carpeta");
-define("IMALAN_172", "esta vacio. Cargue algunas imágenes predeterminadas de avatares en esta carpeta para que los usuarios puedan elegir avatares.");
-define("IMALAN_173", "No se encontró ningún propietario de medios.");
-define("IMALAN_174", "La búsqueda de YouTube requiere una clave api de YouTube v3. [br] Esta clave no se requiere a menos que desee realizar una búsqueda de palabra clave, lista de reproducción o canal. [br] La introducción de una URL de video de Youtube directamente en el cuadro anterior seguirá funcionando sin Tener una clave api. [br] [x]");
-define("IMALAN_175", "Buscar en Youtube. Pega cualquier URL de YouTube aquí para un video/lista de reproducción/canal específico");
-define("IMALAN_176", "Se ha producido un problema al cargar el archivo");
-define("IMALAN_177", "Haga clic aquí para obtener más información y para ingresar su clave de api");
-define("IMALAN_178", "Carpeta Avatars (seleccionable por el usuario)");
-define("IMALAN_179", "Carpeta Avatars (privado)");
-define("IMALAN_180", "0 archivo de byte encontrado en:");
-define("IMALAN_181", "Quite antes de continuar.");
-define("IMALAN_182", "Convierte a jpeg durante la importación");
-define("IMALAN_183", "Los archivos PNG y GIF se convertirán automáticamente a formato jpeg. (iconos excluidos)");
-define("IMALAN_184", "Tamaños de imagen por defecto");
-define("IMALAN_185", "Altura máxima en píxeles");
-define("IMALAN_186", "Introduce algún texto para filtrar los resultados");
-define("IMALAN_187", "Convertir a webp durante la importación");
-define("IMALAN_188", "Convertir a webp mientras se procesa");
-define("IMALAN_189", "Los archivos JPEG, PNG y GIF se convertirán automáticamente al formato webp. (iconos excluidos por la presente)");
+
+// Menu
+
+return [
+	'LAN_IMA_M_01' => "Biblioteca Multimedia", 
+	'LAN_IMA_M_02' => "Subir/Importar multimedia", 
+	'LAN_IMA_M_03' => "Categorías multimedia", 
+	'LAN_IMA_M_04' => "Crear categoría", 
+	'LAN_IMA_M_05' => "Avatares", 
+	'LAN_IMA_001' => "La modificación no está permitida.",
+	'LAN_IMA_002' => "No hay suficiente memoria disponible para rotar",
+	'LAN_IMA_003' => "Rotada",
+	'LAN_IMA_004' => "Redimensionando",
+	'IMALAN_1' => "Habilitar visualización de imágenes",
+	'IMALAN_2' => "Mostrar imágenes en todo el sitio (comentarios, chat, etc.) para imágenes publicadas con el BBCode [img]",
+	'IMALAN_3' => "Método de redimensionado",
+	'IMALAN_4' => "Método para redimensionar imágenes: biblioteca GD1/2 o ImageMagick",
+	'IMALAN_5' => "Ruta a ImageMagick (si se selecciona)",
+	'IMALAN_6' => "Ruta completa a la utilidad Convert de ImageMagick",
+	'IMALAN_7' => "Configuración de imágenes",
+	'IMALAN_8' => "Actualizar configuración de imágenes",
+	'IMALAN_9' => "Configuración de imágenes actualizada",
+	'IMALAN_10' => "Clase de visualización de imágenes",
+	'IMALAN_11' => "Restringir usuarios que pueden ver imágenes (si está habilitado)",
+	'IMALAN_12' => "Método para imágenes deshabilitadas",
+	'IMALAN_13' => "Qué hacer con las imágenes si la visualización está deshabilitada",
+	'IMALAN_14' => "Mostrar URL de la imagen",
+	'IMALAN_15' => "No mostrar nada",
+	'IMALAN_18' => "Avatares subidos",
+	'IMALAN_20' => "Nada cambiado",
+	'IMALAN_21' => "Usado por",
+	'IMALAN_22' => "Imagen no en uso",
+	'IMALAN_23' => "Avatares",
+	'IMALAN_24' => "Fotografía",
+	'IMALAN_25' => "Haz clic para eliminar imágenes no usadas",
+	'IMALAN_26' => "imagen(es) eliminada(s)",
+	'IMALAN_28' => "eliminado",
+	'IMALAN_29' => "Sin imágenes",
+	'IMALAN_36' => "Validar tamaño y acceso de avatares",
+	'IMALAN_37' => "Validación de avatares",
+	'IMALAN_38' => "Ancho máximo permitido",
+	'IMALAN_39' => "Altura máxima permitida",
+	'IMALAN_40' => "Demasiado ancho",
+	'IMALAN_41' => "Demasiado alto",
+	'IMALAN_42' => "No encontrado",
+	'IMALAN_45' => "No encontrado",
+	'IMALAN_46' => "Demasiado grande",
+	'IMALAN_47' => "Avatares subidos totales",
+	'IMALAN_48' => "Avatares externos totales",
+	'IMALAN_49' => "Usuarios con avatares",
+	'IMALAN_50' => "Total",
+	'IMALAN_51' => "Avatar para ",
+	'IMALAN_52' => "La ruta a ImageMagick parece incorrecta",
+	'IMALAN_53' => "Ruta a ImageMagick correcta, pero el archivo convert no válido",
+	'IMALAN_54' => "Versión GD instalada:",
+	'IMALAN_55' => "No instalado",
+	'IMALAN_56' => "Haz clic para seleccionar",
+	'IMALAN_57' => "Imagen demasiado grande - haz clic para ampliar",
+	'IMALAN_62' => "Razón",
+	'IMALAN_65' => "Nada encontrado",
+	'IMALAN_66' => "Nombre del archivo",
+	'IMALAN_68' => "Cerrar",
+	'IMALAN_69' => "Carpeta",
+	'IMALAN_70' => "¡Carpeta no del sistema encontrada!",
+	'IMALAN_72' => "Iconos",
+	'IMALAN_73' => "Calidad de miniaturas",
+	'IMALAN_74' => "Ajusta lo más bajo posible sin perder calidad. Máx. 100",
+	'IMALAN_75' => "Ancho de avatar",
+	'IMALAN_76' => "Los avatares se limitarán a estas dimensiones (píxeles)",
+	'IMALAN_77' => "Altura de avatar",
+	'IMALAN_78' => "General",
+	'IMALAN_79' => "Dimensiones de redimensionado",
+	'IMALAN_80' => "Activación de marca de agua",
+	'IMALAN_81' => "Imágenes mayores a este tamaño recibirán marca de agua al redimensionar",
+	'IMALAN_82' => "Texto de marca de agua",
+	'IMALAN_83' => "Texto opcional para marca de agua",
+	'IMALAN_84' => "Fuente de marca de agua",
+	'IMALAN_85' => "Sube fuentes .ttf a /fonts en tu tema",
+	'IMALAN_86' => "Tamaño de marca de agua",
+	'IMALAN_87' => "Tamaño de fuente en puntos",
+	'IMALAN_88' => "Posición de marca de agua",
+	'IMALAN_89' => "Marca de agua",
+	'IMALAN_90' => "Margen de marca de agua",
+	'IMALAN_91' => "Distancia desde el borde para marca de agua",
+	'IMALAN_92' => "Color de marca de agua",
+	'IMALAN_93' => "Ej. 000000",
+	'IMALAN_94' => "Color de sombra",
+	'IMALAN_95' => "Ej. ffffff",
+	'IMALAN_96' => "Opacidad de marca de agua",
+	'IMALAN_97' => "Número entre 1 y 100",
+	'IMALAN_98' => "Cuenta YouTube predeterminada",
+	'IMALAN_99' => "Ej. e107inc",
+	'IMALAN_100' => "Mostrar videos relacionados",
+	'IMALAN_101' => "Mostrar información del video",
+	'IMALAN_102' => "Mostrar subtítulos por defecto",
+	'IMALAN_103' => "Usar branding discreto",
+	'IMALAN_104' => "Hacer BBCode YouTube responsivo",
+	'IMALAN_105' => "Redimensionar imágenes al importar",
+	'IMALAN_106' => "Vacío para desactivar",
+	'IMALAN_107' => "Error generando ruta desde datos",
+	'IMALAN_108' => "Error moviendo archivo de [x] a [y]",
+	'IMALAN_109' => "Error obteniendo ruta",
+	'IMALAN_110' => "Ruta",
+	'IMALAN_111' => "Tipo MIME ([x]) no detectado. Subida fallida.",
+	'IMALAN_112' => "Error creando carpeta ([x])",
+	'IMALAN_113' => "Escaneando multimedia en carpeta:",
+	'IMALAN_114' => "¡Multimedia no encontrada! Sube archivos.",
+	'IMALAN_115' => "Título (interno)",
+	'IMALAN_116' => "Leyenda (pública)",
+	'IMALAN_118' => "Tipo MIME",
+	'IMALAN_119' => "Tamaño de archivo",
+	'IMALAN_120' => "Dimensiones",
+	'IMALAN_121' => "Vista previa",
+	'IMALAN_122' => "[x] no renombrado. Verifica permisos.",
+	'IMALAN_123' => "Importar en categoría:",
+	'IMALAN_124' => "Importar archivos seleccionados",
+	'IMALAN_125' => "Eliminar archivos seleccionados",
+	'IMALAN_126' => "Selecciona al menos un archivo",
+	'IMALAN_127' => "Error obteniendo info de archivo:",
+	'IMALAN_128' => "Importando multimedia:",
+	'IMALAN_129' => "¡Eliminarás [x] registros y <strong>TODOS SUS ARCHIVOS</strong>! ¡Confirma!",
+	'IMALAN_130' => "Página anterior",
+	'IMALAN_131' => "Página siguiente",
+	'IMALAN_132' => "Etiquetas/Palabras clave",
+	'IMALAN_133' => "Inferior derecha",
+	'IMALAN_134' => "Inferior izquierda",
+	'IMALAN_135' => "Superior derecha",
+	'IMALAN_136' => "Superior izquierda",
+	'IMALAN_137' => "Centro",
+	'IMALAN_138' => "Derecha",
+	'IMALAN_139' => "Izquierda",
+	'IMALAN_140' => "Superior",
+	'IMALAN_141' => "Inferior",
+	'IMALAN_142' => "Mosaico",
+	'IMALAN_143' => "Imagen",
+	'IMALAN_144' => "Archivo",
+	'IMALAN_145' => "Desde tu ordenador",
+	'IMALAN_146' => "Sin soporte HTML5",
+	'IMALAN_147' => "Desde ubicación remota",
+	'IMALAN_148' => "URL de imagen/archivo",
+	'IMALAN_149' => "Iniciar subida",
+	'IMALAN_150' => "Subir archivo",
+	'IMALAN_151' => "Elegir de biblioteca",
+	'IMALAN_152' => "Apariencia",
+	'IMALAN_153' => "Imagen en uso",
+	'IMALAN_154' => "No usada",
+	'IMALAN_155' => "Carpeta de preselección de avatares",
+	'IMALAN_156' => "Eliminar imágenes no usadas",
+	'IMALAN_157' => "Flujo de texto",
+	'IMALAN_158' => "Margen izquierdo",
+	'IMALAN_159' => "Margen derecho",
+	'IMALAN_160' => "Margen superior",
+	'IMALAN_161' => "Margen inferior",
+	'IMALAN_162' => "Mostrando [x]-[y] de [z] imágenes",
+	'IMALAN_163' => "Vídeo",
+	'IMALAN_164' => "Iconos eliminados del Media-Manager",
+	'IMALAN_165' => "Sin imágenes",
+	'IMALAN_166' => "Subir imágenes/archivos",
+	'IMALAN_167' => "Sin archivo",
+	'IMALAN_168' => "Haz clic para cambiar avatar",
+	'IMALAN_169' => "No hay avatares disponibles",
+	'IMALAN_170' => "Elige este avatar",
+	'IMALAN_171' => "AVISO ADMIN: La carpeta",
+	'IMALAN_172' => "está vacía. Sube avatares predeterminados.",
+	'IMALAN_173' => "Propietario no encontrado",
+	'IMALAN_174' => "Búsqueda YouTube requiere clave API v3[br][x]",
+	'IMALAN_175' => "Buscar en YouTube. Pega URL específica",
+	'IMALAN_176' => "Error obteniendo archivo",
+	'IMALAN_177' => "Haz clic para info y clave API",
+	'IMALAN_178' => "Carpeta avatares (pública)",
+	'IMALAN_179' => "Carpeta avatares (privada)",
+	'IMALAN_180' => "Archivo 0 bytes encontrado en:",
+	'IMALAN_181' => "Elimínalo antes de continuar",
+	'IMALAN_182' => "Convertir a JPEG al importar",
+	'IMALAN_183' => "PNG/GIF convertidos a JPEG (excluidos iconos)",
+	'IMALAN_184' => "Tamaños predeterminados",
+	'IMALAN_185' => "Altura máxima (píxeles)",
+	'IMALAN_186' => "Filtrar resultados con texto",
+	'IMALAN_187' => "Convertir a WebP al importar",
+	'IMALAN_188' => "Convertir a WebP al renderizar",
+	'IMALAN_189' => "JPEG/PNG/GIF a WebP (excluidos iconos)",
+	'IMALAN_190' => "Tipo de archivo no permitido",
+    'IMALAN_191' => "Texto alternativo de imagen",
+    'IMALAN_192' => "Créditos",
+    'IMALAN_193' => "Fecha de caducidad",
+];

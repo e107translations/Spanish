@@ -1,98 +1,90 @@
 <?php
 /*
- * e107 website system
- *
- * Copyright (C) 2008-2009 e107 Inc (e107.org)
- * Released under the terms and conditions of the
- * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
- *
- *
- *
- * $Source: /cvs_backup/e107_0.8/e107_languages/English/admin/help/banlist.php,v $
- * $Revision$
- * $Date$
- * $Author$
- */
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
 if (!defined('e107_INIT')) { exit; }
 
-$caption = "Banning users from your site";
-if (e_QUERY) list($action,$junk) = explode('-',e_QUERY.'-'); else $action = 'list';		// Non-standard separator in query
+$caption = "Ayuda:<br /># Bloquear Usuarios";
+if (e_QUERY) list($action,$junk) = explode('-',e_QUERY.'-'); else $action = 'list';		// Separador no estándar en la consulta
 
 switch ($action)
 {
 case 'transfer' :
-  $text = 'This page allows you to transfer banlist data to and from this site as CSV (Comma Separated Variable) files.<br /><br />';
-  $text .= "<b>Data Export</b><br />
-  Select the types of ban to export. The fields will be delimited by the chosen separator, and optionally included within the selected quotation marks.<br /><br />";
-  $text .= "<b>Data Import</b><br />
-  You can choose whether the imported bans replace existing imported bans, or whether they add to the list. If the imported data includes an expiry date/time, you
-  can select whether this is used, or whether the value for this site is used.<br /><br />";
-  $text .= "<b>CSV Format</b><br />
-  The format of each line in the file is: IP/email, date, expiry, type, reason, notes.<br />
-  Date and expiry are in the format YYYYMMDD_HHMMDD, except that a zero value indicates 'unknown' or 'indefinite'<br />
-  Only the IP or email address is essential; the other fields are imported if present.<br /><br />
-  <b>Note:</b> You will need to modify filetypes.xml to allow admins to upload the 'CSV' file type.";
+  $text = 'Esta página te permite transferir datos de la lista de bloqueos desde/hacia este sitio usando archivos CSV (valores separados por comas).<br /><br />';
+  $text .= "<b>Exportación de datos</b><br />
+  Selecciona los tipos de bloqueo a exportar. Los campos estarán delimitados por el separador elegido y opcionalmente entrecomillados.<br /><br />";
+  $text .= "<b>Importación de datos</b><br />
+  Puedes elegir si los bloqueos importados reemplazan los existentes o se añaden a la lista. Si los datos incluyen fecha/hora de expiración, 
+  puedes seleccionar si se usa este valor o el definido en el sitio.<br /><br />";
+  $text .= "<b>Formato CSV</b><br />
+  El formato de cada línea del archivo es: IP/correo, fecha, expiración, tipo, motivo, notas.<br />
+  Fecha y expiración usan el formato AAAAMMDD_HHMMSS, excepto que un valor cero indica 'desconocido' o 'indefinido'.<br />
+  Solo la IP o correo son obligatorios; otros campos se importan si están presentes.<br /><br />
+  <b>Nota:</b> Deberás modificar filetypes.xml para permitir subir archivos 'CSV' a los administradores.";
   break;
 case 'times' :
-  $text = 'This page sets the default behaviour for various types of ban.<br />
-  If a message is specified, this will be shown to the user (where appropriate). If the message starts with \'http://\' or \'https://\' control is 
-  passed to the specified URL. Otherwise the user will most likely get a blank screen.<br />
-  The ban will be in force for the time specified; after which it will be cleared next time they access the site.';
+  $text = 'Esta página define el comportamiento predeterminado para varios tipos de bloqueos.<br />
+  Si se especifica un mensaje, se mostrará al usuario (cuando corresponda). Si el mensaje empieza con \'http://\' o \'https://\', 
+  se redirigirá a la URL especificada. De lo contrario, el usuario probablemente verá una pantalla en blanco.<br />
+  El bloqueo estará activo durante el tiempo especificado; después se eliminará en su próximo acceso al sitio.';
   break;
 case 'options' :
-  $text = '<b>Reverse DNS</b><br />
-    If enabled, the user\'s IP address is looked up to obtain the associated domain name. This accesses an external server, so there may
-	be a delay before the information is available - and if the server is off-line, there may be a very long delay.<br /><br />
-	You can choose to look up server names on all site accesses, or only when adding a new ban.<br /><br />
-	<b>Maximum Access Rate</b><br />
-	This sets the maximum number of site accesses permitted from a single user or IP address in any five-minute period, and is intended
-	to detect denial of service attacks. At 90% of the selected limit, the user receives a warning; on reaching the limit they are banned.
-	Different thresholds may be set for guests and logged-in users.<br /><br />
-	<b>Retrigger Ban Period</b><br />
-	This option is only relevant if the option to ban users for a specified time, rather than indefinitely, has been used. If enabled, and
-	the user attempts to access the site, the ban period is extended (as if the ban had just started).
-	';
+  $text = '<b>DNS inverso</b><br />
+    Si está activado, se busca el nombre de dominio asociado a la IP del usuario. Esto accede a un servidor externo, pudiendo haber
+	retrasos si el servidor está saturado o fuera de línea.<br /><br />
+	Puedes elegir buscar nombres de dominio en todos los accesos o solo al añadir nuevos bloqueos.<br /><br />
+	<b>Tasa máxima de acceso</b><br />
+	Establece el número máximo de accesos permitidos desde una misma IP/usuario en 5 minutos, para detectar ataques de denegación de servicio.
+	Al alcanzar el 90% del límite, el usuario recibe una advertencia; al superarlo, se bloquea. Umbrales diferentes para invitados y usuarios registrados.<br /><br />
+	<b>Período de reactivación de bloqueos</b><br />
+	Esta opción solo aplica si usas bloqueos temporales (no indefinidos). Si está activa y el usuario intenta acceder, 
+	el período de bloqueo se extiende (como si empezara en ese momento).';
   break;
 case 'edit' :
 case 'add' :
-$text = "You can ban users from your site at this screen.<br />
-Either enter their full IP address or use a wildcard to ban a range of IP addresses. You can also enter an email address to stop a user registering as a member on your site.<br /><br />
-<b>Banning by IP address:</b><br />
-Entering the IP address 123.123.123.123 will stop the user with that address visiting your site.<br />
-Entering an IP address with one or more wildcards in the end blocks, such as 123.123.123.* or 214.098.*.*, will stop anyone in that IP range from visiting your 
-site. (Note that there must be exactly four groups of digits or asterisks)<br /><br />
-IPV6 format addresses are also supported, including '::' to represent a block of zero values. Each pair of digits in the end fields may be a separate wildcard<br /><br />
-<b>Banning by email address</b><br />
-Entering the email address foo@bar.com will stop anyone using that email address from registering as a member on your site.<br />
-Entering the email address *@bar.com will stop anyone using that email domain from registering as a member on your site.<br /><br />
-<b>Banning by user name</b><br />
-This is done from the user administration page.<br /><br />";
+$text = "Desde esta pantalla puedes bloquear usuarios de tu sitio.<br />
+Introduce una IP completa o usa comodines para rangos de IPs. También puedes bloquear correos electrónicos para impedir registros.<br /><br />
+<b>Bloqueo por IP:</b><br />
+Usar 123.123.123.123 bloquea ese usuario específico.<br />
+Usar comodines como 123.123.123.* o 214.098.*.* bloquea rangos completos. (Debe haber exactamente 4 grupos de dígitos/asteriscos)<br /><br />
+Se soportan direcciones IPv6, incluyendo '::' para bloques de ceros. Cada par de dígitos final puede ser un comodín.<br /><br />
+<b>Bloqueo por correo</b><br />
+Usar foo@bar.com bloquea ese correo para registros.<br />
+Usar *@bar.com bloquea todo el dominio.<br /><br />
+<b>Bloqueo por nombre de usuario</b><br />
+Se realiza desde la página de administración de usuarios.<br /><br />";
   break;
 case 'whadd' :
 case 'whedit' :
-  $text = "You can specify IP addresses which you know to be 'friendly' here - generally those for the main site admins, to guarantee that they can
-  always gain access to the site.<br />
-  You are advised to keep the number of addresses in this list to an absolute minimum; both for security, and to minimise the impact on site performance.";
+  $text = "Aquí puedes especificar IPs 'amigas' (generalmente de administradores) para garantizar su acceso permanente.<br />
+  Se recomienda mantener esta lista mínima por seguridad y rendimiento.";
   break;
 case 'banlog' :
-  $text = 'This shows a list of all site accesses involving an address which is in the ban list or the white list. The \'reason\' column shows the outcome.';
+  $text = 'Muestra todos los accesos desde direcciones en listas de bloqueo/blanca. La columna "razón" muestra el resultado.';
   break;
 case 'white' :
-  $text = "This page shows a list of all IP addresses and email addresses which are explicitly permitted.<br />
-    This list takes priority over the ban list - it should not be possible for an address from this list to be banned.<br />
-	All addresses must be manually entered.";
+  $text = "Esta página muestra todas las IPs y correos permitidos explícitamente.<br />
+    Esta lista prioriza sobre la de bloqueos. Todas las entradas deben añadirse manualmente.";
   break;
 case 'list' :
 default :
-$text = 'This page shows a list of all IP addresses, hostnames and email addresses which are banned. 
-(Banned users are shown on the user administration page)<br /><br />
-<b>Automatic Bans</b><br />
-e107 automatically bans individual IP addresses if they attempt to flood the site, as well as addresses with failed logins.<br />
-These bans also appear in this list. You can select (on the options page) what to do for each type of ban.<br /><br />
-<b>Removing a ban</b><br />
-You can set an expiry period for each type of ban, in which case the entry is removed once the ban period expires. Otherwise the
- ban remains until you remove it.<br />
-You can modify the ban period from this page - times are calculated from now.';
+$text = 'Esta página muestra todas las IPs, nombres de host y correos bloqueados. 
+(Los usuarios bloqueados se muestran en la página de administración de usuarios)<br /><br />
+<b>Bloqueos automáticos</b><br />
+e107 bloquea automáticamente IPs por intentos de inundación o logins fallidos.<br />
+Estos bloqueos aparecen aquí. Puedes configurar acciones para cada tipo en la página de opciones.<br /><br />
+<b>Eliminar bloqueos</b><br />
+Si estableces fecha de expiración, el bloqueo se elimina automáticamente. De lo contrario, permanece hasta eliminarlo manualmente.<br />
+Puedes modificar el período de bloqueo aquí (los tiempos se calculan desde ahora).';
 }
-$ns -> tablerender($caption, $text);
+e107::getRender()->tablerender($caption, $text);

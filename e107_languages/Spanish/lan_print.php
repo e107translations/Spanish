@@ -1,15 +1,20 @@
 <?php
+/*
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
-
-define("LAN_PRINT_86", "Categoría:");
-define("LAN_PRINT_87", "por");
-define("LAN_PRINT_94", "Publicado por");
-define("LAN_PRINT_135", "Noticia:");
-define("LAN_PRINT_303", "Esta noticia es de");
-define("LAN_PRINT_305", "Subpartida:");
-define("LAN_PRINT_306", "Se trata de:");
-define("LAN_PRINT_307", "Imprimir esta página");
-define("LAN_PRINT_1", "impresora amistosa");
+return [
+	'LAN_PRINT_303' => "Esta noticia proviene de ",
+	'LAN_PRINT_307' => "Imprimir esta página",
+	'LAN_PRINT_1' => "modo impresión",
+	'LAN_PRINT_PAGE_NAME' => "Versión para imprimir",
+];

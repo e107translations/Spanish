@@ -1,77 +1,85 @@
 <?php
+/*
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(ES) -> KANONimpresor
+|       (http://www.kanonimpresor.com), 2025
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
-define("LAN_GALLERY_ADMIN_01", "[x] está activo. Simplemente importa y asigna imágenes a las categorías de la galería usando la [y]");
-//define("LAN_GALLERY_ADMIN_02", "General");//LAN_GENERAL
-define ("LAN_GALLERY_ADMIN_03", "Menú de presentación de diapositivas");
-define ("LAN_GALLERY_ADMIN_04", "Ancho máximo de la imagen");
-define("LAN_GALLERY_ADMIN_05", "Las imágenes se redimensionarán automáticamente si son más grandes que el ancho dado aquí");
-define("LAN_GALLERY_ADMIN_06", "Altura máxima de la imagen");
-define("LAN_GALLERY_ADMIN_07", "Las imágenes se redimensionarán automáticamente si son mayores que la altura dada aquí");
-define("LAN_GALLERY_ADMIN_08", "Mostrar el enlace de descarga");
-define("LAN_GALLERY_ADMIN_09", "Se mostrará una opción de descarga junto a la leyenda emergente");
-define("LAN_GALLERY_ADMIN_10", "Categoría de presentación de diapositivas");
-define("LAN_GALLERY_ADMIN_11", "Las imágenes de esta categoría se utilizarán en el menú de presentación");
-define("LAN_GALLERY_ADMIN_12", "Duración de la diapositiva");
-define("LAN_GALLERY_ADMIN_13", "La duración (en segundos) de un salto completo");
-define("LAN_GALLERY_ADMIN_14", "Arranque automático de la diapositiva");
-define("LAN_GALLERY_ADMIN_15", "Cuando está activada, la rotación de la imagen comienza automáticamente cuando se carga la página");
-define("LAN_GALLERY_ADMIN_16", "Frecuencia de deslizamiento");
-define("LAN_GALLERY_ADMIN_17", "Cuando el auto-inicio está habilitado, esto dicta cuánto tiempo una diapositiva permanece en su sitio antes del siguiente salto");
-define("LAN_GALLERY_ADMIN_18", "Efecto diapositiva");
-define("LAN_GALLERY_ADMIN_19", "Tipo de efecto");
-define("LAN_GALLERY_ADMIN_20", "Imágenes por página");
-define("LAN_GALLERY_ADMIN_21", "Número de imágenes a mostrar por página");
-define("LAN_GALLERY_ADMIN_22", "Ordenar imágenes por");
-define("LAN_GALLERY_ADMIN_23", "Media ID ASC");
-define("LAN_GALLERY_ADMIN_24", "Media ID DESC");
-define("LAN_GALLERY_ADMIN_25", "Nombre del medio ASC");
-define("LAN_GALLERY_ADMIN_26", "Nombre del medio DESC");
-define("LAN_GALLERY_ADMIN_27", "Nombre del medio ASC");
-define("LAN_GALLERY_ADMIN_28", "Media Caption DESC");
-define("LAN_GALLERY_ADMIN_29", "Diapositiva izquierda");
-define("LAN_GALLERY_ADMIN_30", "deslizar hacia abajo");
-define("LAN_GALLERY_ADMIN_31", "desvanecer");
-
-define("LAN_GALLERY_ADMIN_32", "prettyPhoto settings");
-define("LAN_GALLERY_ADMIN_33", "Velocidad de animación");
-define("LAN_GALLERY_ADMIN_34", "Presentación de diapositivas: Tiempo de intervalo");
-define("LAN_GALLERY_ADMIN_35", "Presentación de diapositivas: Reproducción automática");
-define("LAN_GALLERY_ADMIN_36", "Opacidad");
-define("LAN_GALLERY_ADMIN_37", "Valor entre 0 y 1.");
-define("LAN_GALLERY_ADMIN_38", "Mostrar título");
-define("LAN_GALLERY_ADMIN_39", "Permitir redimensionamiento");
-define("LAN_GALLERY_ADMIN_40", "Redimensionar las fotos más grandes que la vista");
-define("LAN_GALLERY_ADMIN_41", "Anchura por defecto");
-define("LAN_GALLERY_ADMIN_42", "Altura por defecto");
-define("LAN_GALLERY_ADMIN_43", "Etiqueta de separador de contador");
-define("LAN_GALLERY_ADMIN_44", "El separador para el contador de la galería 1 \"de\" 2");
-//define("LAN_GALLERY_ADMIN_45", "Tema");//LAN_THEME
-define("LAN_GALLERY_ADMIN_46", "Acolchado horizontal");
-define("LAN_GALLERY_ADMIN_47", "El acolchado a cada lado del cuadro");
-define("LAN_GALLERY_ADMIN_48", "Ocultar el flash");
-define("LAN_GALLERY_ADMIN_49", "Oculta todo el objeto con flash en una página, ajustada a TRUE si el flash aparece sobre prettyPhoto");
-define("LAN_GALLERY_ADMIN_50", "Wmode");
-define("LAN_GALLERY_ADMIN_51", "Set the flash wmode attribute.");
-define("LAN_GALLERY_ADMIN_52", "Autoplay videos");
-define("LAN_GALLERY_ADMIN_53", "Cierre modal");
-define("LAN_GALLERY_ADMIN_54", "Si se establece en true, sólo el botón de cerrar cerrará la ventana");
-define("LAN_GALLERY_ADMIN_55", "Deep-linking");
-define("LAN_GALLERY_ADMIN_56", "Permitir que prettyPhoto actualice la url para habilitar el deep-linking");
-define("LAN_GALLERY_ADMIN_57", "Galería de superposiciones");
-define("LAN_GALLERY_ADMIN_58", "Si se establece en true, una galería se superpondrá a la imagen a pantalla completa al pasar el ratón por encima");
-define("LAN_GALLERY_ADMIN_59", "Atajos de teclado");
-define("LAN_GALLERY_ADMIN_60", "Establecido en falso si se abren formularios dentro de prettyPhoto");
-define("LAN_GALLERY_ADMIN_61", "IE6 fallback");
-
-define("LAN_GALLERY_ADMIN_62", "rápido");
-define("LAN_GALLERY_ADMIN_63", "lento");
-define("LAN_GALLERY_ADMIN_64", "normal");
-
-define("LAN_GALLERY_ADMIN_65", "ligero redondeado");
-define("LAN_GALLERY_ADMIN_66", "Oscuro redondeado");
-define("LAN_GALLERY_ADMIN_67", "Cuadrado claro");
-define("LAN_GALLERY_ADMIN_68", "Cuadrado oscuro");
-define("LAN_GALLERY_ADMIN_69", "Facebook");
-
-define("LAN_GALLERY_ADMIN_70", "Load prettyPhoto globally");
-define("LAN_GALLERY_ADMIN_71", "Atributo prettyPhoto (gancho)");
+return [
+	'LAN_GALLERY_ADMIN_01' => "[x] está activo. Simplemente importa y asigna imágenes a las categorías de la galería usando [y]",
+	'LAN_GALLERY_ADMIN_03' => "Menú de presentación",
+	'LAN_GALLERY_ADMIN_04' => "Anchura máxima de imagen",
+	'LAN_GALLERY_ADMIN_05' => "Las imágenes se redimensionarán automáticamente si superan esta anchura",
+	'LAN_GALLERY_ADMIN_06' => "Altura máxima de imagen",
+	'LAN_GALLERY_ADMIN_07' => "Las imágenes se redimensionarán automáticamente si superan esta altura",
+	'LAN_GALLERY_ADMIN_08' => "Mostrar enlace de descarga",
+	'LAN_GALLERY_ADMIN_09' => "Se mostrará una opción de descarga junto a la leyenda emergente",
+	'LAN_GALLERY_ADMIN_10' => "Categoría de presentación",
+	'LAN_GALLERY_ADMIN_11' => "Las imágenes de esta categoría se usarán en el menú deslizante",
+	'LAN_GALLERY_ADMIN_12' => "Duración de transición",
+	'LAN_GALLERY_ADMIN_13' => "Duración (en segundos) de cada transición completa",
+	'LAN_GALLERY_ADMIN_14' => "Inicio automático",
+	'LAN_GALLERY_ADMIN_15' => "Cuando está activado, la rotación de imágenes comienza al cargar la página",
+	'LAN_GALLERY_ADMIN_16' => "Frecuencia de transición",
+	'LAN_GALLERY_ADMIN_17' => "Con inicio automático, define el tiempo entre transiciones",
+	'LAN_GALLERY_ADMIN_18' => "Efecto de transición",
+	'LAN_GALLERY_ADMIN_19' => "Tipo de efecto",
+	'LAN_GALLERY_ADMIN_20' => "Imágenes por página",
+	'LAN_GALLERY_ADMIN_21' => "Número de imágenes a mostrar por página",
+	'LAN_GALLERY_ADMIN_22' => "Ordenar imágenes por",
+	'LAN_GALLERY_ADMIN_23' => "ID Multimedia ASC",
+	'LAN_GALLERY_ADMIN_24' => "ID Multimedia DESC",
+	'LAN_GALLERY_ADMIN_25' => "Nombre Multimedia ASC",
+	'LAN_GALLERY_ADMIN_26' => "Nombre Multimedia DESC",
+	'LAN_GALLERY_ADMIN_27' => "Leyenda Multimedia ASC",
+	'LAN_GALLERY_ADMIN_28' => "Leyenda Multimedia DESC",
+	'LAN_GALLERY_ADMIN_29' => "Deslizar izquierda",
+	'LAN_GALLERY_ADMIN_30' => "Deslizar abajo",
+	'LAN_GALLERY_ADMIN_31' => "Fundido",
+	'LAN_GALLERY_ADMIN_32' => "Configuración de prettyPhoto",
+	'LAN_GALLERY_ADMIN_33' => "Velocidad de animación",
+	'LAN_GALLERY_ADMIN_34' => "Presentación: Intervalo",
+	'LAN_GALLERY_ADMIN_35' => "Presentación: Auto-reproducción",
+	'LAN_GALLERY_ADMIN_36' => "Opacidad",
+	'LAN_GALLERY_ADMIN_37' => "Valor entre 0 y 1",
+	'LAN_GALLERY_ADMIN_38' => "Mostrar título",
+	'LAN_GALLERY_ADMIN_39' => "Permitir redimensionar",
+	'LAN_GALLERY_ADMIN_40' => "Redimensionar fotos más grandes que el viewport",
+	'LAN_GALLERY_ADMIN_41' => "Anchura predeterminada",
+	'LAN_GALLERY_ADMIN_42' => "Altura predeterminada",
+	'LAN_GALLERY_ADMIN_43' => "Separador de contador",
+	'LAN_GALLERY_ADMIN_44' => "Separador para el contador de galería 1 \"de\" 2",
+	'LAN_GALLERY_ADMIN_46' => "Relleno horizontal",
+	'LAN_GALLERY_ADMIN_47' => "Espaciado alrededor de la imagen",
+	'LAN_GALLERY_ADMIN_48' => "Ocultar Flash",
+	'LAN_GALLERY_ADMIN_49' => "Oculta objetos Flash que se superpongan a prettyPhoto",
+	'LAN_GALLERY_ADMIN_50' => "Modo W",
+	'LAN_GALLERY_ADMIN_51' => "Atributo wmode para Flash",
+	'LAN_GALLERY_ADMIN_52' => "Auto-reproducir videos",
+	'LAN_GALLERY_ADMIN_53' => "Cierre modal",
+	'LAN_GALLERY_ADMIN_54' => "Solo el botón de cerrar finaliza la ventana",
+	'LAN_GALLERY_ADMIN_55' => "Enlaces profundos",
+	'LAN_GALLERY_ADMIN_56' => "Permite actualización de URLs para deep-linking",
+	'LAN_GALLERY_ADMIN_57' => "Galería superpuesta",
+	'LAN_GALLERY_ADMIN_58' => "Muestra miniaturas al pasar el mouse en pantalla completa",
+	'LAN_GALLERY_ADMIN_59' => "Atajos de teclado",
+	'LAN_GALLERY_ADMIN_60' => "Desactivar si usa formularios dentro de prettyPhoto",
+	'LAN_GALLERY_ADMIN_61' => "Soporte para IE6",
+	'LAN_GALLERY_ADMIN_62' => "rápido",
+	'LAN_GALLERY_ADMIN_63' => "lento",
+	'LAN_GALLERY_ADMIN_64' => "normal",
+	'LAN_GALLERY_ADMIN_65' => "Claro redondeado",
+	'LAN_GALLERY_ADMIN_66' => "Oscuro redondeado",
+	'LAN_GALLERY_ADMIN_67' => "Claro cuadrado",
+	'LAN_GALLERY_ADMIN_68' => "Oscuro cuadrado",
+	'LAN_GALLERY_ADMIN_69' => "Facebook",
+	'LAN_GALLERY_ADMIN_70' => "Cargar prettyPhoto globalmente",
+	'LAN_GALLERY_ADMIN_71' => "Atributo prettyPhoto (hook)",
+];

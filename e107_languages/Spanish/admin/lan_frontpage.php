@@ -1,25 +1,28 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/01/31 21:59:15
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("FRTLAN_13", "Configuración de página actual");
-define("FRTLAN_30", "Pagina personalizada");
-define("FRTLAN_35", "Página de post-Inicio");
-define("FRTLAN_42", "Añade una nueva regla");
-define("FRTLAN_43", "Clase");
-define("FRTLAN_46", "Editar regla existente");
-define("FRTLAN_49", "Página de inicio");
-define("FRTLAN_51", "Otros");
-define("FRTLAN_PAGE_TITLE", "Portada");
-define("FRTLAN_56", "definición duplicada para clase:");
-define("FRTLAN_57", "Error de software");
-define("FRTLAN_61", "Seleción");
 
-
+return [
+	'FRTLAN_13' => "Configuración actual de la página principal",
+	'FRTLAN_30' => "Página personalizada",
+	'FRTLAN_35' => "Página Tras Inicio de Sesión",
+	'FRTLAN_42' => "Añadir nueva regla",
+	'FRTLAN_43' => "Clase",
+	'FRTLAN_46' => "Editar regla existente",
+	'FRTLAN_49' => "Principal",
+	'FRTLAN_51' => "Otros",
+	'FRTLAN_PAGE_TITLE' => "Página Principal",
+	'FRTLAN_56' => "definición duplicada para la clase:",
+	'FRTLAN_57' => "Error de software",
+	'FRTLAN_61' => "Selección",
+];

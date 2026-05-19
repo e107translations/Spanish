@@ -1,224 +1,228 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 18:26:53
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("USRLAN_1", "Opciones de guardado.");
-define("USRLAN_3", "ahora aparece un administrador - establecer permisos por favor van a la");
-define("USRLAN_4", "Página del administrador de");
-define("USRLAN_5", "No se puede quitar estado admin admin del sitio principal");
-define("USRLAN_6", "ha estado administrador removido.");
-define("USRLAN_7", "No se puede prohibir el administrador del sitio principal");
-define("USRLAN_8", "Usuario baneado.");
-define("USRLAN_9", "Usuario desbaneado.");
-define("USRLAN_10", "Usuario borrado.");
-define("USRLAN_11", "Eliminar cancelado.");
-define("USRLAN_12", "No se puede eliminar el administrador del sitio principal.");
-define("USRLAN_13", "Por favor confirme que desea eliminar este miembro");
-define("USRLAN_16", "Confirmar borrar");
-define("USRLAN_17", "Confirmar borrar usuario");
-define("USRLAN_30", "Prohibición de");
-define("USRLAN_32", "Activar");
-define("USRLAN_33", "Elimina la prohibición");
-define("USRLAN_34", "Eliminar estado de admin");
-define("USRLAN_35", "Hacer admin");
-define("USRLAN_36", "Set de clase");
-define("USRLAN_44", "¿Que los usuarios de subir un avatar?");
-define("USRLAN_47", "Ancho máximo del avatar (en píxeles)");
-define("USRLAN_48", "por defecto es 120");
-define("USRLAN_49", "Altura máxima de avatar (en píxeles)");
-define("USRLAN_50", "por defecto es 100");
-define("USRLAN_51", "Opciones de actualización");
-define("USRLAN_52", "Opciones de miembros");
-define("USRLAN_53", "¿Que los usuarios de subir una fotografía?");
-define("USRLAN_54", "Haga clic aquí para eliminar todos los usuarios inactivados");
-define("USRLAN_55", "Ciruela pasa");
-define("USRLAN_56", "Elimina");
-define("USRLAN_57", "Eliminar a miembros no activados...");
-define("USRLAN_58", "carga de archivos está desactivado en php.ini");
-define("USRLAN_59", "Rápido agregar usuario");
-define("USRLAN_60", "Agregar usuario");
-define("USRLAN_61", "Nombre para mostrar");
-define("USRLAN_63", "Reingrese la contraseña");
-define("USRLAN_64", "Dirección de correo electrónico");
-define("USRLAN_65", "Ese nombre de pantalla no puede ser aceptado como válido, por favor, elija un nombre para mostrar diferentes");
-define("USRLAN_66", "Ese nombre ya existe en la base de datos, por favor, elija un nombre para mostrar diferentes");
-define("USRLAN_67", "Las dos contraseñas no coinciden");
-define("USRLAN_68", "Te fuiste campos obligatorios en blanco");
-define("USRLAN_69", "No parece ser una dirección válida de correo electrónico");
-define("USRLAN_78", "Nombre de usuario");
-define("USRLAN_79", "Estado");
-define("USRLAN_80", "Información");
-define("USRLAN_84", "Hay");
-define("USRLAN_85", "los usuarios que no han activado su cuenta - haga clic para borrar.");
-define("USRLAN_86", "Usuario verificado");
-define("USRLAN_87", "Configuración de usuario actualizado");
-define("USRLAN_88", "Clases de usuario actualizadas");
-define("USRLAN_90", "Actualización de la búsqueda");
-define("USRLAN_91", "Clase");
-define("USRLAN_92", "Caracteres no válidos en nombre de usuario");
-define("USRLAN_93", "Eliminar los usuarios no verificados");
-define("USRLAN_94", "Borrar registros si verificar después de esta cantidad de tiempo - deje en blanco para no utilizar esta opción<br />Esta opción es ignorada si usuario inscripciones son admin moderado");
-define("USRLAN_95", "minutos");
-define("USRLAN_112", "Reenviar correo electrónico");
-define("USRLAN_113", "Datos de registro de");
-define("USRLAN_114", "Estimado");
-define("USRLAN_115", "Gracias por tu registro.");
-define("USRLAN_116", "Por favor confirme que usted desea enviar un correo electrónico de confirmación para:");
-define("USRLAN_117", "Haga clic en el botón de abajo para probar el siguiente email:");
-define("USRLAN_118", "Correo electrónico de prueba");
-define("USRLAN_119", "Prueba [x]");
-define("USRLAN_120", "Clases de conjunto");
-define("USRLAN_121", "Correo");
-define("USRLAN_122", "Bienvenido a");
-define("USRLAN_123", "Su registro ha sido recibido y creado.");
-define("USRLAN_124", "Su cuenta actualmente está marcada como inactiva, para activar tu cuenta por favor vaya al siguiente enlace");
-define("USRLAN_125", "De");
-define("USRLAN_126", "Permiten a los usuarios los usuarios de la tarifa");
-define("USRLAN_127", "Permitir comentarios en el perfil de usuario");
-define("USRLAN_128", "Username (nombre de usuario)");
-define("USRLAN_129", "Nombre real");
-define("USRLAN_130", "Activar el seguimiento de usuarios en línea");
-define("USRLAN_131", "Usted debe habilitar esta opción para usar opciones como online.php, foro en línea información y menús en línea de seguimiento de usuario en línea");
-//define("USRLAN_132", "Permiten");
-define("USRLAN_133", "Usuario de la fuerza para actualizar la configuración");
-define("USRLAN_134", "Habilitar esta opción enviará automáticamente al usuario a su configuración de usuario si no es un campo de usuario requerido.");
-define("USRLAN_135", "Ninguna dirección IP en la info del usuario; IP no prohibido");
-define("USRLAN_136", "Múltiples usuarios con dirección IP de {IP}; IP no prohibido.");
-define("USRLAN_137", "Usuarios la dirección IP de {IP} prohibida.");
-define("USRLAN_138", "Usuarios no verificados");
-define("USRLAN_139", "Tu cuenta ha sido activated.\n\nYou puede visitar {SITEURL} e iniciar sesión en el sitio usando las informaciones de inicio de sesión.");
-define("USRLAN_140", "Activación de correo vuelva a enviar a");
-define("USRLAN_141", "Se ha podido re-enviar email de activación a");
-define("USRLAN_142", "con el siguiente enlace de activación");
-define("USRLAN_143", "Control de devoluciones");
-define("USRLAN_144", "Reenviar Email de confirmación a todos los");
-define("USRLAN_145", "Usuarios rechazados");
-define("USRLAN_146", "Información de los miembros está disponible para");
-define("USRLAN_147", "Dirección de correo electrónico ya es utilizado por un usuario prohibido");
-define("USRLAN_148", "Dirección de correo electrónico está prohibida");
-define("USRLAN_149", "Eliminar correos electrónicos comprobados");
-define("USRLAN_150", "Eliminar todos los correos electrónicos");
-define("USRLAN_151", "Claro rebote, requieren activación");
-define("USRLAN_152", "Claro rebote y activar");
-define("USRLAN_153", "Eliminar correos electrónicos no rebote");
-define("USRLAN_154", "Claro email para comprobar");
-define("USRLAN_155", "Totales [w] mensajes encontrados. [x] se elimina a través de opciones.<br>Los usuarios [y] marcan como 'rebotó' (fuera de [z] correos electronicos)");
-define("USRLAN_156", "Dirección de correo electrónico ya está en uso");
-define("USRLAN_161", "Usuario ID [x] nombre [y] prohibido");
-define("USRLAN_162", "Usuario ID [x] nombre [y] desbaneado");
-define("USRLAN_164", "Usuario ID [x] nombre [x] ([z]) hecho admin");
-define("USRLAN_165", "Usuario ID [x] nombre [y] admin estado revocado");
-define("USRLAN_166", "Usuario ID [x] nombre [y] aprobado");
-define("USRLAN_167", "ID de correo electrónico de validación [x] reenviado a [y] en [z]");
-define("USRLAN_169", "Total [x] bounced emails borrados");
-define("USRLAN_170", "Nombre de usuario al azar");
-define("USRLAN_171", "Contraseña aleatoria");
-define("USRLAN_172", "Cuenta de usuario ha sido creada con los siguientes:");
-define("USRLAN_179", "Usuario baneado:");
-define("USRLAN_180", "Dirección IP de {IP} aparece en la lista blanca; IP no prohibido.");
-define("USRLAN_181", "Escoge la opción de estado del usuario y envío de correo electrónico de confirmación al usuario");
-define("USRLAN_182", "Caracteres no válidos en el nombre de inicio de sesión");
-define("USRLAN_183", "Ese nombre de usuario ya está en uso");
-define("USRLAN_184", "Longitud del nombre de inicio de sesión fuera de los límites del");
-define("USRLAN_185", "Una cuenta de usuario ha sido creada para usted en {SITEURL} con el siguiente inicio de sesión:<br><br><b>Nombre de usuario:</b> {LOGINNAME}<br><b>Contraseña:</b> {CONTRASEÑA}<br><b>Link de activación:</b> {ACTIVATION_LINK}<br><br>");
-define("USRLAN_186", "Por favor vaya al sitio tan pronto como sea posible iniciar sesión y cambiar tu contraseña usando el \'Settings\' opción.<br><br>También puede cambiar otros ajustes al mismo tiempo.<br><br>Tenga en cuenta que no se pueden recuperar su contraseña si la pierdes.");
-define("USRLAN_187", "Acceso a la web:");
-define("USRLAN_188", "Correo electrónico enviado con éxito");
-define("USRLAN_189", "Error al enviar correo electrónico");
-define("USRLAN_190", "Nuevo período de prueba de usuario (días)");
-define("USRLAN_191", "Administrador puede imponer restricciones durante este periodo en algunas áreas");
-define("USRLAN_193", "Nada cambia - no guarda");
-define("USRLAN_194", "Firma puede ser modificado por");
-define("USRLAN_195", "Ultima publicación");
-define("USRLAN_198", "Nombre del campo");
-define("USRLAN_199", "Operación");
-define("USRLAN_200", "Valor");
-define("USRLAN_201", "Número de comentarios");
-define("USRLAN_202", "Número de visitas");
-define("USRLAN_203", "Número de miembros de días");
-define("USRLAN_204", "Núcleo");
-define("USRLAN_206", "Cálculo actual");
-define("USRLAN_207", "Tipo");
-define("USRLAN_208", "Nombre de rango");
-define("USRLAN_209", "Umbral inferior");
-define("USRLAN_210", "Prefijo de Lang");
-define("USRLAN_211", "Imagen de rango");
-define("USRLAN_212", "Rango del usuario");
-define("USRLAN_214", "Añadir nuevo rango");
-define("USRLAN_216", "--Seleccione imagen--");
-define("USRLAN_219", "Más de 30 días");
-define("LAN_MAINADMIN", "Admin principal");
-define("LAN_NOTVERIFIED", "No verificado");
-define("LAN_BANNED", "Prohibido");
-define("LAN_BOUNCED", "Reboto");
-define("LAN_UI_1_HOUR", "1 hora");
-define("LAN_UI_3_HOURS", "3 horas");
-define("LAN_UI_6_HOURS", "6 horas");
-define("LAN_UI_12_HOURS", "12 horas");
-define("LAN_UI_24_HOURS", "24 horas");
-define("LAN_UI_48_HOURS", "48 horas");
-define("LAN_UI_3_DAYS", "3 dias");
-define("USRLAN_220", "Userclasses todos");
-define("USRLAN_221", "Editar permisos de administrador");
-define("USRLAN_222", "Estás a punto de borrar [x] ([y]) con el ID #[z]. ¿Estás seguro?");
-define("USRLAN_223", "Usuario no encontrado.");
-define("USRLAN_224", "Correo electrónico enviado a:");
-define("USRLAN_225", "Error al enviar correo electrónico a:");
-define("USRLAN_226", "No tienes suficientes permisos para hacerlo.");
-define("USRLAN_227", "Error desconocido. Error en la acción.");
-define("USRLAN_228", "Estás a punto de hacer que el usuario #[b][x][/b]: [b][y][/b] ([z]) un [b]administrador [/b].");
-define("USRLAN_229", "Establezca los permisos y haga clic en [b]Actualizar[/b] para continuar o [b]Atrás[/b] para cancelar.");
-define("USRLAN_230", "Administrador de actualización [x] ([y])");
-define("USRLAN_231", "Permisos insuficientes, operación abortan.");
-define("USRLAN_232", "Falta clave de activación.");
-define("USRLAN_233", "Válido");
-define("USRLAN_234", "No válido");
-define("USRLAN_235", "Ahora, el usuario debe verificar.");
-define("USRLAN_236", "Error en la acción.");
-define("USRLAN_237", "Nombre de usuario y nombre de pantalla no pueden ser diferentes (basado en la configuración del sitio). Mostrar nombre set [b][x][/b].");
-define("USRLAN_238", "Su estado actual es [b] activo [/b]");
-define("USRLAN_239", "Estado usuario y notificación");
-define("USRLAN_240", "Activar, no notificar");
-define("USRLAN_241", "Activar, notificar (contraseña)");
-define("USRLAN_242", "Requieren activación, notificar (link de contraseña y activación)");
-define("USRLAN_243", "Fije los permisos");
-define("USRLAN_244", "Infracción de seguridad (no hay suficientes permisos) - El administrador [x] ([y], [z]) intentó eliminar el estado de administrador de [u] ([v], [w])");
-define("USRLAN_245", "Violación de seguridad (no hay suficientes permisos) - El administrador [x] ([y], [z]) intentó hacer [u] ([v], [w]) administrador del sistema");
-define("USRLAN_246", "(No requerido)");
-define("USRLAN_247", "Nos");
-define("USRLAN_248", "Nos");
-define("USRLAN_249", "Nos");
-define("USRLAN_250", "Nos");
-define("USRLAN_251", "Dejar en blanco para no cambiar");
-define("USRLAN_252", "Reenviar el correo electrónico de activación de la cuenta a los usuarios inactivos.");
-define("USRLAN_253", "Mayor que");
-define("USRLAN_254", "Restablecer todas las contraseñas");
-define("USRLAN_255", "Notificar al Usuario");
-define("USRLAN_256", "Querido");
-define("USRLAN_257", "¿Permitir que los miembros eliminen su cuenta?");
-define("UCSLAN_1", "Envío de correo electrónico de notificación a");
-define("UCSLAN_2", "Privilegios actualizados");
-define("UCSLAN_4", "Sus privilegios han sido actualizados en el");
-define("UCSLAN_5", "Ahora tienes acceso a las siguientes áreas");
-define("UCSLAN_6", "Clase de sistema para usuario");
-define("UCSLAN_7", "Clases de conjunto");
-define("UCSLAN_9", "Clases de actualización.");
-define("UCSLAN_10", "Saludos,");
-define("UCSLAN_11", "La membresía de clase para el ID de usuario [x] cambió a [y]");
-define("UCSLAN_12", "Sólo privilegios de miembros");
-define("USFLAN_1", "Incapaz de encontrar el cartel dirección IP - ninguna información está disponible.");
-define("USFLAN_3", "Mensajes enviados desde la dirección IP");
-define("USFLAN_4", "Anfitrión");
-define("USFLAN_5", "Haga clic aquí para transferir la dirección IP en la página admin ban");
-define("USFLAN_6", "ID de usuario");
-define("USFLAN_7", "Información de usuario");
-define("USRLAN_AS_1", "Inicio de sesión como [x]");
-define("USRLAN_AS_2", "Cierre de sesión de cuenta [x]");
-define("USRLAN_AS_3", "Ya está logueado como otra cuenta de usuario. Por favor salir primero.");
+return [
+	'USRLAN_1' => "Opciones guardadas.",
+	'USRLAN_3' => "ahora es administrador. Para configurar permisos, visite la",
+	'USRLAN_4' => "página de administración",
+	'USRLAN_5' => "No puede quitar el estatus de admin al administrador principal",
+	'USRLAN_6' => "ha perdido el estatus de administrador.",
+	'USRLAN_7' => "No puede bloquear al administrador principal",
+	'USRLAN_8' => "Usuario bloqueado.",
+	'USRLAN_9' => "Usuario desbloqueado.",
+	'USRLAN_10' => "Usuario eliminado.",
+	'USRLAN_11' => "Eliminación cancelada.",
+	'USRLAN_12' => "No puede eliminar al administrador principal.",
+	'USRLAN_13' => "Confirme que desea eliminar este miembro",
+	'USRLAN_16' => "Confirmar eliminación",
+	'USRLAN_17' => "Confirmar eliminación de usuario",
+	'USRLAN_30' => "Bloquear",
+	'USRLAN_32' => "Activar",
+	'USRLAN_33' => "Desbloquear",
+	'USRLAN_34' => "Quitar estatus de admin",
+	'USRLAN_35' => "Hacer administrador",
+	'USRLAN_36' => "Establecer clase",
+	'USRLAN_44' => "¿Permitir avatares?",
+	'USRLAN_47' => "Ancho máximo (píxeles)",
+	'USRLAN_48' => "predeterminado 120",
+	'USRLAN_49' => "Altura máxima (píxeles)",
+	'USRLAN_50' => "predeterminado 100",
+	'USRLAN_51' => "Actualizar opciones",
+	'USRLAN_52' => "Opciones de miembros",
+	'USRLAN_53' => "¿Permitir subir fotos?",
+	'USRLAN_54' => "Haga clic para eliminar usuarios no activados",
+	'USRLAN_55' => "Depurar",
+	'USRLAN_56' => "Eliminado",
+	'USRLAN_57' => "Eliminando usuarios inactivos...",
+	'USRLAN_58' => "subida de archivos desactivada en php.ini",
+	'USRLAN_59' => "Añadir usuario rápido",
+	'USRLAN_60' => "Añadir usuario",
+	'USRLAN_61' => "Nombre visible",
+	'USRLAN_63' => "Confirmar contraseña",
+	'USRLAN_64' => "Correo electrónico",
+	'USRLAN_65' => "Nombre no válido, elija otro",
+	'USRLAN_66' => "Nombre ya existe, elija otro",
+	'USRLAN_67' => "Las contraseñas no coinciden",
+	'USRLAN_68' => "Campos obligatorios vacíos",
+	'USRLAN_69' => "Correo electrónico no válido",
+	'USRLAN_78' => "Nombre de usuario",
+	'USRLAN_79' => "Estado",
+	'USRLAN_80' => "Información",
+	'USRLAN_84' => "Hay",
+	'USRLAN_85' => "usuarios sin activar - haga clic para eliminar.",
+	'USRLAN_86' => "Usuario verificado",
+	'USRLAN_87' => "Configuración actualizada",
+	'USRLAN_88' => "Clases actualizadas",
+	'USRLAN_90' => "Buscar/Actualizar",
+	'USRLAN_91' => "Clase",
+	'USRLAN_92' => "Caracteres inválidos en nombre",
+	'USRLAN_93' => "Eliminar no verificados",
+	'USRLAN_94' => "Eliminar registros si no están verificados después de este período de tiempo: déjelo en blanco para no usar esta opción. <br />Esta opción se ignora si los registros de los usuarios están moderados por el administrador.",
+	'USRLAN_95' => "minutos",
+	'USRLAN_112' => "Reenviar correo",
+	'USRLAN_113' => "Detalles de registro para",
+	'USRLAN_114' => "Estimado/a",
+	'USRLAN_115' => "Gracias por registrarse.",
+	'USRLAN_116' => "Confirme reenviar correo de confirmación a:",
+	'USRLAN_117' => "Haga clic para probar el correo:",
+	'USRLAN_118' => "Probar correo",
+	'USRLAN_119' => "Probar [x]",
+	'USRLAN_120' => "Establecer clases",
+	'USRLAN_121' => "Envío masivo",
+	'USRLAN_122' => "Bienvenido a",
+	'USRLAN_123' => "Su registro ha sido recibido.",
+	'USRLAN_124' => "Para activar su cuenta, visite:",
+	'USRLAN_125' => "De",
+	'USRLAN_126' => "Permitir valoraciones de usuarios",
+	'USRLAN_127' => "Permitir comentarios en perfiles",
+	'USRLAN_128' => "Nombre de usuario (login)",
+	'USRLAN_129' => "Nombre real",
+	'USRLAN_130' => "Activar seguimiento en línea",
+	'USRLAN_131' => "Necesario para funciones como online.php",
+	'USRLAN_133' => "Forzar actualización de datos",
+	'USRLAN_134' => "Redirige a ajustes si faltan datos obligatorios",
+	'USRLAN_135' => "IP no encontrada - no bloqueada",
+	'USRLAN_136' => "Múltiples usuarios con IP {IP} - no bloqueada",
+	'USRLAN_137' => "IP {IP} bloqueada",
+	'USRLAN_138' => "Usuarios no verificados",
+	'USRLAN_139' => "Su cuenta ha sido activada.\\n\\nAcceda en {SITEURL}",
+	'USRLAN_140' => "Correo de activación reenviado a",
+	'USRLAN_141' => "Error al reenviar a",
+	'USRLAN_142' => "con enlace de activación",
+	'USRLAN_143' => "Verificar rebotes",
+	'USRLAN_144' => "Reenviar confirmación a todos",
+	'USRLAN_145' => "Usuarios con rebotes",
+	'USRLAN_146' => "Información visible para",
+	'USRLAN_147' => "Correo usado por usuario bloqueado",
+	'USRLAN_148' => "Correo bloqueado",
+	'USRLAN_149' => "Eliminar correos seleccionados",
+	'USRLAN_150' => "Eliminar todos los correos",
+	'USRLAN_151' => "Limpiar rebotes, requerir activación",
+	'USRLAN_152' => "Limpiar y activar",
+	'USRLAN_153' => "Eliminar correos sin rebote",
+	'USRLAN_154' => "Limpiar seleccionados",
+	'USRLAN_155' => "Total [w] correos. [x] eliminados.[br][y] marcados como rebote",
+	'USRLAN_156' => "Correo ya en uso",
+	'USRLAN_161' => "Usuario ID [x] [y] bloqueado",
+	'USRLAN_162' => "Usuario ID [x] [y] desbloqueado",
+	'USRLAN_164' => "Usuario ID [x] [y] hecho admin",
+	'USRLAN_165' => "Usuario ID [x] [y] quitado de admin",
+	'USRLAN_166' => "Usuario ID [x] [y] aprobado",
+	'USRLAN_167' => "Correo de validación reenviado a [y]",
+	'USRLAN_169' => "[x] rebotes eliminados",
+	'USRLAN_170' => "Nombre aleatorio",
+	'USRLAN_171' => "Contraseña aleatoria",
+	'USRLAN_172' => "Cuenta creada con:",
+	'USRLAN_179' => "Usuario bloqueado: ",
+	'USRLAN_180' => "IP {IP} en lista blanca - no bloqueada",
+	'USRLAN_181' => "Elija opción de estado y notificación",
+	'USRLAN_182' => "Caracteres inválidos en nombre de usuario",
+	'USRLAN_183' => "Nombre de usuario ya existe",
+	'USRLAN_184' => "Longitud de nombre inválida",
+	'USRLAN_185' => "Se ha creado su cuenta en {SITEURL}:<br /><br /><b>Usuario:</b> {LOGINNAME}<br /><b>Contraseña:</b> {PASSWORD}<br/><b>Activación:</b> {ACTIVATION_LINK}<br /><br />",
+	'USRLAN_186' => "Cambie su contraseña al acceder.<br /><br />Nota: No podemos recuperar contraseñas perdidas.",
+	'USRLAN_187' => "Acceso al sitio: ",
+	'USRLAN_188' => "Correo enviado",
+	'USRLAN_189' => "Error enviando correo",
+	'USRLAN_190' => "Período de prueba (días)",
+	'USRLAN_191' => "Administrador puede aplicar restricciones",
+	'USRLAN_192' => "",
+	'USRLAN_193' => "Sin cambios - no guardado",
+	'USRLAN_194' => "Firma modificable por",
+	'USRLAN_195' => "Último mensaje",
+	'USRLAN_198' => "Nombre del campo",
+	'USRLAN_199' => "Operación",
+	'USRLAN_200' => "Valor",
+	'USRLAN_201' => "Comentarios",
+	'USRLAN_202' => "Visitas",
+	'USRLAN_203' => "Días como miembro",
+	'USRLAN_204' => "Núcleo",
+	'USRLAN_206' => "Cálculo actual",
+	'USRLAN_207' => "Tipo",
+	'USRLAN_208' => "Nombre del rango",
+	'USRLAN_209' => "Umbral mínimo",
+	'USRLAN_210' => "Prefijo de idioma",
+	'USRLAN_211' => "Imagen del rango",
+	'USRLAN_212' => "Rango de usuario", 
+	'USRLAN_214' => "Añadir nuevo rango",
+	'USRLAN_216' => "--seleccionar imagen--",
+	'USRLAN_219' => "Mayores de 30 días",
+	'LAN_MAINADMIN' => "Administrador principal",
+	'LAN_NOTVERIFIED' => "No verificado",
+	'LAN_BANNED' => "Bloqueado",
+	'LAN_BOUNCED' => "Rebotado",
+	'LAN_UI_1_HOUR' => "1 hora",
+	'LAN_UI_3_HOURS' => "3 horas",
+	'LAN_UI_6_HOURS' => "6 horas",
+	'LAN_UI_12_HOURS' => "12 horas",
+	'LAN_UI_24_HOURS' => "24 horas",
+	'LAN_UI_48_HOURS' => "48 horas",
+	'LAN_UI_3_DAYS' => "3 días",
+	'USRLAN_220' => "Todas las clases",
+	'USRLAN_221' => "Editar permisos de admin",
+	'USRLAN_222' => "Va a eliminar [x] ([y]) ID #[z]. ¿Confirmar?",
+	'USRLAN_223' => "Usuario no encontrado.",
+	'USRLAN_224' => "Correo enviado a:",
+	'USRLAN_225' => "Error enviando a:",
+	'USRLAN_226' => "Permisos insuficientes.",
+	'USRLAN_227' => "Error desconocido.",
+	'USRLAN_228' => "Está a punto de convertir al Usuario #[b][x][/b]: [b][y][/b] ([z]) en [b]administrador[/b].",
+	'USRLAN_229' => "Establezca los permisos y haga clic en [b]Actualizar[/b] para continuar o [b]Volver[/b] para cancelar.",
+	'USRLAN_230' => "Actualizar admin [x] ([y])",
+	'USRLAN_231' => "Permisos insuficientes.",
+	'USRLAN_232' => "Falta clave de activación.",
+	'USRLAN_233' => "Válido",
+	'USRLAN_234' => "Inválido",
+	'USRLAN_235' => "Usuario requiere verificación.",
+	'USRLAN_236' => "Acción fallida.",
+	'USRLAN_237' => "Nombre y nombre visible deben coincidir. Establecido a [b][x][/b].",
+	'USRLAN_238' => "Su estado actual es [b]Activo[/b]",
+	'USRLAN_239' => "Notificación y estado",
+	'USRLAN_240' => "Activar, no notificar",
+	'USRLAN_241' => "Activar, notificar (contraseña)",
+	'USRLAN_242' => "Requerir activación, notificar (contraseña y enlace)",
+	'USRLAN_243' => "Establecer permisos",
+	'USRLAN_244' => "Violación de seguridad - [x] intentó quitar admin a [u]",
+	'USRLAN_245' => "Violación - [x] intentó hacer admin a [u]",
+	'USRLAN_246' => "(No requerido)",
+	'USRLAN_247' => "Nos",
+	'USRLAN_248' => "Nos",
+	'USRLAN_249' => "Nos",
+	'USRLAN_250' => "Nos",
+	'USRLAN_251' => "Dejar en blanco para no cambiar",
+	'USRLAN_252' => "Reenviar correo de activación a no activados",
+	'USRLAN_253' => "Mayores de",
+	'USRLAN_254' => "Restablecer todas las contraseñas",
+	'USRLAN_255' => "Notificar usuario",
+	'USRLAN_256' => "Estimado/a",
+	'USRLAN_257' => "¿Permitir a usuarios eliminar su cuenta?",
+	'UCSLAN_1' => "Enviando notificación a",
+	'UCSLAN_2' => "Privilegios actualizados",
+	'UCSLAN_4' => "Sus privilegios han sido actualizados en",
+	'UCSLAN_5' => "Ahora tiene acceso a:",
+	'UCSLAN_6' => "Establecer clase para usuario",
+	'UCSLAN_7' => "Establecer clases",
+	'UCSLAN_9' => "Clases actualizadas.",
+	'UCSLAN_10' => "Atentamente,",
+	'UCSLAN_11' => "Clase de usuario ID [x] cambiada a [y]",
+	'UCSLAN_12' => "Solo privilegios básicos",
+	'USFLAN_1' => "No se encontró IP - sin información",
+	'USFLAN_3' => "Mensajes desde IP",
+	'USFLAN_4' => "Host",
+	'USFLAN_5' => "Haga clic para bloquear esta IP",
+	'USFLAN_6' => "ID de usuario",
+	'USFLAN_7' => "Información de usuario",
+	'USRLAN_AS_1' => "Acceder como [x]",
+	'USRLAN_AS_2' => "Salir de la cuenta [x]",
+	'USRLAN_AS_3' => "Ya está conectado como otro usuario. Salga primero.",
+];

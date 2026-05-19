@@ -1,22 +1,22 @@
 <?php
 /*
- * e107 website system
- *
- * Copyright (C) 2008-2009 e107 Inc (e107.org)
- * Released under the terms and conditions of the
- * GNU General Public License (http://www.gnu.org/licenses/gpl.txt)
- *
- *
- *
- * $Source: /cvs_backup/e107_0.8/e107_languages/English/admin/help/links.php,v $
- * $Revision$
- * $Date$
- * $Author$
- */
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
 if (!defined('e107_INIT')) { exit; }
 
-$text = "Enter all your site links here. Links added here will be shown in your main navigation menu, for other links please use the Links Page plugin.
+$caption = "Ayuda:<br />
+			# Gestión de Enlaces";
+$text = "Introduzca todos los enlaces de su sitio aquí. Los enlaces se mostrarán en el menú principal de navegación. Para los demás enlaces utilice el gestor de plugins - Página de Enlaces.
 <br />
 ";
-$ns -> tablerender("Links Help", $text);
+$ns -> tablerender($caption, $text);

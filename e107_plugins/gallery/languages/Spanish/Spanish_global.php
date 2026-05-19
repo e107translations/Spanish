@@ -1,18 +1,22 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2020/11/17 20:07:41
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: tgtje $
+|       Traducción Spanish(ES) -> KANONimpresor
+|       (http://www.kanonimpresor.com), 2025
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("LAN_PLUGIN_GALLERY_TITLE", "Galería");
-define("LAN_PLUGIN_GALLERY_DIZ", "Una galería de imágenes simple");
-define("LAN_PLUGIN_GALLERY_SEF_01", "Galería SEF");
-define("LAN_PLUGIN_GALLERY_SEF_02", "URLs de SEF habilitadas.");
-define("LAN_PLUGIN_GALLERY_SEF_03", "URLs de SEF desactivadas.");
-define("LAN_PLUGIN_GALLERY_SEF_04", "Galería por defecto");
+return [
+	'LAN_PLUGIN_GALLERY_TITLE' => "Galería",
+	'LAN_PLUGIN_GALLERY_DIZ' => "Una galería de imágenes simple",
+	'LAN_PLUGIN_GALLERY_SEF_01' => "Galería SEF",
+	'LAN_PLUGIN_GALLERY_SEF_02' => "URLs SEF activadas.",
+	'LAN_PLUGIN_GALLERY_SEF_03' => "URLs SEF desactivadas.",
+	'LAN_PLUGIN_GALLERY_SEF_04' => "Galería predeterminada",
+];

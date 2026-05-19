@@ -1,17 +1,28 @@
 <?php
+/*
++---------------------------------------------------------------+
+|       e107 content management system.
+|       Spanish language file)
+|
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
++---------------------------------------------------------------+
+*/
 
-// Bing-Translated Language file 
-// Generated for e107 v2.x by the Multi-Language Plugin
-// https://github.com/e107inc/multilan
+// define("FLALAN_1", "Failed login attempts");
 
-define("FLALAN_2", "No hay intentos de login fallidos han sido registrados");
-define("FLALAN_3", "Intento borrado");
-define("FLALAN_4", "Usuario intentó iniciar sesión con contraseña incorrecta");
-define("FLALAN_5", "IP (s) prohibido");
-define("FLALAN_7", "Datos");
-define("FLALAN_8", "Dirección IP y Host");
-define("FLALAN_10", "Borrar / Ban comprobado las entradas");
-define("FLALAN_15", "Las siguientes direcciones IP han sido prohibido auto - usuario trató de inicios de sesión fallidos más de diez");
-define("FLALAN_16", "eliminar esta lista de prohibición de auto");
-define("FLALAN_17", "Lista de auto-ban eliminado");
-define("FLALAN_18", "Podría no ban IP dirección - IP--- en lista blanca");
+return [
+	'FLALAN_2' => "No se han registrado intentos de inicio fallidos",
+	'FLALAN_3' => "Intento(s) eliminado(s)",
+	'FLALAN_4' => "El usuario intentó iniciar sesión con nombre de usuario/contraseña incorrectos",
+	'FLALAN_5' => "IP(s) bloqueada(s)",
+	'FLALAN_7' => "Datos",
+	'FLALAN_8' => "Dirección IP / Host",
+	'FLALAN_10' => "Eliminar / Bloquear entradas marcadas",
+	'FLALAN_15' => "Las siguientes direcciones IP fueron bloqueadas automáticamente - más de 10 intentos fallidos",
+	'FLALAN_16' => "eliminar esta lista de bloqueos automáticos",
+	'FLALAN_17' => "Lista de bloqueos automáticos eliminada",
+];

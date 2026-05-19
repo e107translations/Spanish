@@ -1,121 +1,126 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/01/31 22:09:12
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("TPVLAN_1", "Usted está viendo una vista previa de la <b>' '. PREVIEWTHEMENAME.» '</b> tema. No se ha establecido como el tema principal de su sitio, se ha activado para proporcionar una vista previa de cómo se ve el tema.<br>Establecer este tema como tema de su sitio, <a href=''.e_ADMIN.'theme.php?choose'>volver a su gestor de temas</a> y selecciona 'Establecer como tema de sitio'.<br>Para escuchar más temas por favor <a href=''.e_ADMIN.'theme.php'>haga clic aquí</a>");
-define("TPVLAN_2", "Escuchar tema");
-define("TPVLAN_3", "Sitio tema cambiado.");
-define("TPVLAN_5", "Sitio web");
-define("TPVLAN_6", "Fecha de lanzamiento");
-define("TPVLAN_7", "Información");
-define("TPVLAN_9", "Escuchar tema");
-define("TPVLAN_10", "Como tema de sitio");
-define("TPVLAN_11", "Versión");
-define("TPVLAN_12", "No hay vista previa disponible");
-define("TPVLAN_13", "Subir tema (.zip o. tar.gz formato)");
-define("TPVLAN_14", "Subir el tema");
-define("TPVLAN_15", "No podría cargar el archivo como la carpeta '.e_THEME.' no tiene los permisos correctos - por favor CHMOD a 777 y volver a subir el archivo.");
-define("TPVLAN_16", "Mensaje de admin");
-define("TPVLAN_17", "Ese archivo no parece ser un archivo .zip o .tar válido.");
-define("TPVLAN_18", "Ha ocurrido un error, no un archivo el archivo");
-define("TPVLAN_19", "El tema ha sido subido y descomprimido.");
-define("TPVLAN_20", "Extracción y carga de tema auto está desactivado como tu carpeta de temas no tiene los permisos correctos - por favor CHMOD carpeta e107_themes a 777.");
-define("TPVLAN_21", "Este es el tema del sitio seleccionado");
-define("TPVLAN_22", "Hojas de estilo");
-define("TPVLAN_23", "hoja de estilo predeterminada");
-define("TPVLAN_24", "no hay información");
-define("TPVLAN_26", "Administrador de Temas");
-define("TPVLAN_27", "Por favor, seleccione hoja de estilos para utilizar");
-define("TPVLAN_28", "en");
-define("TPVLAN_29", "apagado");
-define("TPVLAN_30", "Imágenes de tema de la precarga:");
-define("TPVLAN_31", "Este es el tema seleccionado admin");
-define("TPVLAN_32", "Como tema de Admin");
-define("TPVLAN_33", "Tema del sitio");
-define("TPVLAN_34", "Tema de administración");
-define("TPVLAN_35", "Guardar las opciones");
-define("TPVLAN_36", "Mensaje de admin");
-define("TPVLAN_37", "Opciones de Theme guardados");
-define("TPVLAN_38", "Subir el tema");
-define("TPVLAN_39", "Temas disponibles");
-define("TPVLAN_40", "Tema de administración en");
-define("TPVLAN_41", "Por favor, seleccione el estilo de diseño de admin para usar");
-define("TPVLAN_42", "Guardar las opciones de admin");
-define("TPVLAN_43", "Opciones de admin guardados");
-define("TPVLAN_46", "PCLZIP Extracto de error:");
-define("TPVLAN_47", "PCLTAR Extracto de error:");
-define("TPVLAN_48", "Código:");
-define("TPVLAN_49", "Cumplimiento de normas");
-define("TPVLAN_50", "Diseños");
-define("TPVLAN_51", "Cambio de tema");
-define("TPVLAN_52", "Nombre");
-define("TPVLAN_53", "Complementos sugeridos");
-define("TPVLAN_54", "Ajustes preestablecidos del menú");
-define("TPVLAN_55", "Por defecto");
-define("TPVLAN_56", "Filtro de visibilidad");
-define("TPVLAN_57", "Compatibilidad");
-define("TPVLAN_58", "Este tema viene con contenido de ejemplo preinstalados (como las páginas y menús) que se podría utilizar en su sitio Web.");
-define("TPVLAN_59", "Tenga en cuenta que la voluntad de contenido de ejemplo [b] sobrescribe [/ b] su contenido actual con el siguiente");
-define("TPVLAN_60", "[x] ha historial en tu mesa [y]");
-define("TPVLAN_61", "¿Te gustaría reemplazar [b] [/b] su contenido actual con el ejemplo por defecto contenido proporcionado por el tema?");
-define("TPVLAN_62", "Encuentra Temas");
-define("TPVLAN_63", "Convertir");
-define("TPVLAN_64", "Este Asistente creará un archivo meta theme.xml para su tema.");
-define("TPVLAN_65", "Antes de que empieces :");
-define("TPVLAN_66", "Asegúrese de que el directorio de su tema se puede escribir");
-define("TPVLAN_67", "Seleccione la carpeta de su tema para comenzar.");
-define("TPVLAN_68", "Seleccione la carpeta de su tema");
-define("TPVLAN_69", "Disponible para descarga");
-define("TPVLAN_70", "Vista previa/Live-demo:");
-define("TPVLAN_71", "No especificado");
-define("TPVLAN_72", "Establecer páginas que deben utilizar automáticamente este diseño. Una por línea.");
-define("TPVLAN_73", "Activar Menús");
-define("TPVLAN_74", "Activa el siguiente:");
-define("TPVLAN_75", "Precio");
-define("TPVLAN_76", "Gratis");
-define("TPVLAN_77", "¡Recomendado!");
-define("TPVLAN_78", "Requisitos");
-define("TPVLAN_79", "cURL está actualmente obligado a utilizar esta función. Póngase en contacto con su proveedor de alojamiento web para habilitar cURL");
-define("TPVLAN_80", "No se encontraron temas que coincidan con los criterios de búsqueda");
-define("TPVLAN_CONV_1", "Paso 1");
-define("TPVLAN_CONV_2", "Paso 2");
-define("TPVLAN_CONV_3", "El nombre de su tema. (Debe ser escrito en Inglés)");
-define("TPVLAN_CONV_4", "Si usted tiene un archivo de idioma, introduzca el valor LAN_XXX para el nombre del tema");
-define("TPVLAN_CONV_5", "La versión de su tema. Formato: x.x");
-define("TPVLAN_CONV_6", "Fecha de creación de su tema");
-define("TPVLAN_CONV_7", "Compatible con esta versión de e10");
-define("TPVLAN_CONV_8", "Nombre del autor");
-define("TPVLAN_CONV_9", "URL del Sitio Web del Autor");
-define("TPVLAN_CONV_10", "Una breve descripción de una sola línea del plugin. (!@#$%^&* caracteres no permitidos) (Debe ser escritos en Inglés)");
-define("TPVLAN_CONV_11", "Palabra clave/Tag para este tema (Debe ser escrito en Inglés)");
-define("TPVLAN_CONV_12", "Una descripción completa del tema (Debe ser escrito en Inglés)");
-define("TPVLAN_CONV_13", "¿Qué categoría de tema es esto?");
-define("TPVLAN_CONV_14", "Habilite esta hoja de estilo como una opción seleccionable en el Theme Manager.");
-define("TPVLAN_CONV_15", "Dar esta hoja de estilo un nombre");
-define("TPVLAN_CONV_16", "URL a una demostración en vivo de este tema.");
-define("TPVLAN_83", "Descarga automática no es posible!");
-define("TPVLAN_84", "[Descargar manualmente]");
-define("TPVLAN_85", "Conectando ...");
-define("TPVLAN_86", "No se pudo cambiar el tema del sitio.");
-define("TPVLAN_88", "Convertidor");
-define("TPVLAN_89", "Aplicar las preferencias del panel de control a todos los administradores");
-define("TPVLAN_91", "Crear un nuevo tema basado en");
-define("TPVLAN_92", "Nueva carpeta de temas");
-define("TPVLAN_93", "Selección");
-define("TPVLAN_94", "El tema del sitio cambió a [x].");
-define("TPVLAN_95", "Piel");
-define("TPVLAN_96", "Establecer URLs/script-paths que deberían utilizar automáticamente este diseño. Uno por línea.");
-define("TPVLAN_97", "Este tema requiere una versión más reciente de e107.");
-define("TPVLANHELP_01", "El administrador de temas le permite establecer el tema público de su sitio y el tema de sus áreas de administración.");
-define("TPVLANHELP_02", "Mira los consejos de herramientas (cuando estén disponibles) para más detalles.");
-define("TPVLANHELP_03", "Por defecto, el filtro de visibilidad cambiará el diseño del tema basado en una coincidencia parcial de la URL.");
-define("TPVLANHELP_04", "Termina las líneas con una [b]![/b] para que coincidan exactamente con el final de la URL.");
-define("TPVLANHELP_05", "Termina las líneas con un [b]$[/b] para que coincidan exactamente con el final del camino del guión.");
-define("TPVLANHELP_06", "Línea de inicio con una [b]:[/b] para que coincida parcial o totalmente con la constante e_ROUTE.");
+
+return [
+	'TPVLAN_1' => "Estás viendo una previsualización del tema <b>{PREVIEWTHEMENAME}</b>. No se ha establecido como tema principal, se activó para mostrar su apariencia.<br />Para establecerlo como tema principal, <a href='{e_ADMIN}theme.php?choose'>vuelve al gestor de temas</a> y selecciona 'Establecer como tema principal'.<br />Para previsualizar más temas <a href='{e_ADMIN}theme.php'>haz clic aquí</a>",
+	'TPVLAN_2' => "Vista previa del tema",
+	'TPVLAN_3' => "Tema del sitio cambiado.",
+	'TPVLAN_5' => "Sitio web",
+	'TPVLAN_6' => "Fecha de lanzamiento",
+	'TPVLAN_7' => "Información",
+	'TPVLAN_9' => "Previsualizar tema",
+	'TPVLAN_10' => "Establecer como tema principal",
+	'TPVLAN_11' => "Versión",
+	'TPVLAN_12' => "Sin vista previa disponible",
+	'TPVLAN_13' => "Subir tema (formato .zip o .tar.gz)",
+	'TPVLAN_14' => "Subir tema",
+	'TPVLAN_15' => "Error al subir: el directorio ".e_THEME." no tiene permisos - CHMOD 777 necesario.",
+	'TPVLAN_16' => "Mensaje de admin",
+	'TPVLAN_17' => "El archivo no es un .zip o .tar válido.",
+	'TPVLAN_18' => "Error al descomprimir el archivo",
+	'TPVLAN_19' => "Tema subido y descomprimido correctamente.",
+	'TPVLAN_20' => "Subida automática desactivada: directorio themes sin permisos 777.",
+	'TPVLAN_21' => "Tema actualmente seleccionado",
+	'TPVLAN_22' => "Hojas de estilo",
+	'TPVLAN_23' => "hoja de estilos predeterminada",
+	'TPVLAN_24' => "sin información",
+	'TPVLAN_26' => "Gestor de temas",
+	'TPVLAN_27' => "Selecciona hoja de estilos",
+	'TPVLAN_28' => "activado",
+	'TPVLAN_29' => "desactivado",
+	'TPVLAN_30' => "Precargar imágenes del tema:",
+	'TPVLAN_31' => "Tema de administración actual",
+	'TPVLAN_32' => "Establecer como tema de admin",
+	'TPVLAN_33' => "Tema principal", 
+	'TPVLAN_34' => "Tema de admin", 
+	'TPVLAN_35' => "Guardar opciones", 
+	'TPVLAN_36' => "Mensaje de admin",
+	'TPVLAN_37' => "Opciones guardadas",
+	'TPVLAN_38' => "Subir tema",
+	'TPVLAN_39' => "Temas disponibles",
+	'TPVLAN_40' => "Tema de admin establecido en",
+	'TPVLAN_41' => "Selecciona estilo de diseño para admin",
+	'TPVLAN_42' => "Guardar opciones de admin",
+	'TPVLAN_43' => "Opciones de admin guardadas",
+	'TPVLAN_46' => "Error PCLZIP:",
+	'TPVLAN_47' => "Error PCLTAR: ",
+	'TPVLAN_48' => "código:",
+	'TPVLAN_49' => "Cumplimiento",
+	'TPVLAN_50' => "Diseños",
+	'TPVLAN_51' => "Cambiar tema",
+	'TPVLAN_52' => "Nombre",
+	'TPVLAN_53' => "Plugins recomendados",
+	'TPVLAN_54' => "Preajustes de menú",
+	'TPVLAN_55' => "Predeterminado",
+	'TPVLAN_56' => "Filtro de visibilidad",
+	'TPVLAN_57' => "Compatibilidad",
+	'TPVLAN_58' => "Este tema incluye contenido de ejemplo (páginas y menús) que podría sobrescribir tu contenido actual.",
+	'TPVLAN_59' => "¡Atención! El contenido de ejemplo [b]sobrescribirá[/b]:",
+	'TPVLAN_60' => "[x] registros en tu tabla [y]",
+	'TPVLAN_61' => "¿Le gustaría [b]reemplazar[/b] su contenido actual con el contenido de ejemplo predeterminado proporcionado por el tema?",
+	'TPVLAN_62' => "Buscar temas",
+	'TPVLAN_63' => "Convertir",
+	'TPVLAN_64' => "Este asistente creará theme.xml para tu tema.",
+	'TPVLAN_65' => "Antes de empezar:",
+	'TPVLAN_66' => "Asegura permisos de escritura en el directorio",
+	'TPVLAN_67' => "Selecciona el directorio del tema",
+	'TPVLAN_68' => "Seleccionar carpeta del tema",
+	'TPVLAN_69' => "Disponible para descarga",
+	'TPVLAN_70' => "Demo en vivo: ",
+	'TPVLAN_71' => "No especificado",
+	'TPVLAN_72' => "Páginas que usan este diseño. Una por línea.",
+	'TPVLAN_73' => "Activar menús",
+	'TPVLAN_74' => "Activa lo siguiente:",
+	'TPVLAN_75' => "Precio",
+	'TPVLAN_76' => "Gratis",
+	'TPVLAN_77' => "¡Recomendado!",
+	'TPVLAN_78' => "Requisitos",
+	'TPVLAN_79' => "Se requiere cURL. Contacta con tu proveedor de hosting.",
+	'TPVLAN_80' => "No se encontraron temas",
+	'TPVLAN_CONV_1' => "Paso 1",
+	'TPVLAN_CONV_2' => "Paso 2",
+	'TPVLAN_CONV_3' => "Nombre del tema (en inglés)",
+	'TPVLAN_CONV_4' => "Valor LAN_XXX del nombre (si existe)",
+	'TPVLAN_CONV_5' => "Versión del tema (formato x.x)",
+	'TPVLAN_CONV_6' => "Fecha de creación",
+	'TPVLAN_CONV_7' => "Compatible con e107 versión",
+	'TPVLAN_CONV_8' => "Nombre del autor",
+	'TPVLAN_CONV_9' => "URL del autor",
+	'TPVLAN_CONV_10' => "Descripción breve (solo inglés)",
+	'TPVLAN_CONV_11' => "Etiquetas (en inglés)",
+	'TPVLAN_CONV_12' => "Descripción completa (en inglés)",
+	'TPVLAN_CONV_13' => "Categoría del tema",
+	'TPVLAN_CONV_14' => "Habilitar hoja de estilos en gestor",
+	'TPVLAN_CONV_15' => "Nombre de la hoja de estilos",
+	'TPVLAN_CONV_16' => "URL de demo en vivo",
+	'TPVLAN_83' => "¡Descarga automática no posible!",
+	'TPVLAN_84' => "[Descarga manual]",
+	'TPVLAN_85' => "Conectando...",
+	'TPVLAN_86' => "Error al cambiar tema.",
+	'TPVLAN_88' => "Conversor",
+	'TPVLAN_89' => "Aplicar preferencias a todos los admins",
+	'TPVLAN_91' => "Crear nuevo tema basado en",
+	'TPVLAN_92' => "Nueva carpeta de tema",
+	'TPVLAN_93' => "Selección",
+	'TPVLAN_94' => "Tema principal cambiado a [x].",
+	'TPVLAN_95' => "Skin",
+	'TPVLAN_96' => "URLs/rutas que usan este diseño. Una por línea.",
+	'TPVLANHELP_01' => "El gestor de temas permite configurar el tema público y el de administración.",
+	'TPVLANHELP_02' => "Consulta los tooltips para más detalles.",
+	'TPVLANHELP_03' => "El filtro de visibilidad cambia el diseño según coincidencia parcial de URL.",
+	'TPVLANHELP_04' => "Finaliza con [b]![/b] para coincidencia exacta al final de URL.",
+	'TPVLANHELP_05' => "Finaliza con [b]$[/b] para coincidencia exacta de ruta.",
+	'TPVLANHELP_06' => "Inicia con [b]:[/b] para coincidencia con e107::route()",
+	'TPVLAN_97' => "Este tema requiere una versión más nueva de e107.",
+];

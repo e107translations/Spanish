@@ -1,39 +1,41 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/06 18:43:29
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
 
-define("CACLAN_1", "Estado del sistema de memoria caché");
-define("CACLAN_2", "Estado de caché de sistema");
-define("CACLAN_3", "Gestión de caché");
-define("CACLAN_5", "Vaciar caché contenido");
-define("CACLAN_6", "Vaciado de la caché");
-define("CACLAN_10", "El directorio de caché no es escribible. Por favor asegúrese de este directorio es CHMOD 0777");
-define("CACLAN_11", "Caché de contenido");
-define("CACLAN_12", "Caché del sistema");
-define("CACLAN_13", "Caché de contenido contiene contenido de la página prestado. Esto incluye cualquier contenido (html) que ves prestados en su sitio.");
-define("CACLAN_14", "Caché del sistema contiene información de configuración del sistema. Esto incluye sitio pref, menús activo, etc..  Aquí no será contenido ningún contenido real.");
-define("CACLAN_16", "Caché del sistema vacío");
-define("CACLAN_17", "Actualmente contiene");
-define("CACLAN_18", "archivo");
-define("CACLAN_19", "archivos");
-define("CACLAN_20", "Caché de estructura DB");
-define("CACLAN_21", "Caché de estructura de base de datos contiene información del sistema acerca de estructura de tablas de base de datos, necesitada varias rutinas del núcleo. Aquí no será contenido ningún contenido real.");
-define("CACLAN_22", "Caché de miniatura");
-define("CACLAN_23", "Archivos de caché miniatura contiene datos de imagen binarios. Están allí para salvar a un montón de trabajo de la CPU del servidor.");
-define("CACLAN_24", "Caché de estructura vacía DB");
-define("CACLAN_25", "Vaciar caché miniatura");
-define("CACLAN_26", "Vaciar el caché de todos");
-define("CACLAN_27", "Caché del navegador vacía");
-define("CACLAN_28", "JS/CSS Cache");
-define("CACLAN_29", "Consolidar y almacenar en caché los archivos javascript y archivos de hojas de estilo en cascada.");
-define("CACLAN_30", "Vaciar JS/CSS Cache");
-
-
+return [
+	'CACLAN_1' => "Estado del sistema de caché",
+	'CACLAN_2' => "Establecer estado de la caché",
+	'CACLAN_3' => "Gestión de la caché",
+	'CACLAN_5' => "Vaciar caché de contenido",
+	'CACLAN_6' => "Caché vaciada",
+	'CACLAN_10' => "El directorio de caché no tiene permisos de escritura. Asegúrate de establecer CHMOD 0777 en este directorio",
+	'CACLAN_11' => "Caché de contenido",
+	'CACLAN_12' => "Caché del sistema",
+	'CACLAN_13' => "La caché de contenido almacena el HTML renderizado de las páginas. Incluye todo el contenido visible en tu sitio.",
+	'CACLAN_14' => "La caché del sistema guarda configuraciones como preferencias del sitio, menús activos, etc. No contiene contenido visible.",
+	'CACLAN_16' => "Vaciar caché del sistema",
+	'CACLAN_17' => "Actualmente",
+	'CACLAN_18' => "archivo",
+	'CACLAN_19' => "archivos",
+	'CACLAN_20' => "Caché de estructura de la base de datos",
+	'CACLAN_21' => "Almacena información sobre la estructura de las tablas de la base de datos, necesaria para el núcleo del sistema. Sin contenido visible.",
+	'CACLAN_22' => "Caché de miniaturas",
+	'CACLAN_23' => "Almacena datos binarios de imágenes para reducir la carga del servidor.",
+	'CACLAN_24' => "Vaciar caché de estructura de BD",
+	'CACLAN_25' => "Vaciar caché de miniaturas",
+	'CACLAN_26' => "Vaciar toda la caché",
+	'CACLAN_27' => "Vaciar caché del navegador",
+	'CACLAN_28' => "Caché JS/CSS",
+	'CACLAN_29' => "Consolidar y almacenar archivos JavaScript y hojas de estilo CSS.",
+	'CACLAN_30' => "Vaciar caché JS/CSS",
+];

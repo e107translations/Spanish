@@ -1,269 +1,272 @@
 <?php
 /*
 +---------------------------------------------------------------+
-|        e107 website content management system Spanish Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2016/02/24 18:24:49
+|       e107 content management system.
+|       Spanish language file)
 |
-|        $Author: Administrador $
+|       Traducción Spanish(es-ES) -> KANONimpresor
+|       (https://marketingdeperformance.online/), 2026
+|
+|       Released under the terms and conditions of the
+|       GNU General Public License (http://gnu.org).
 +---------------------------------------------------------------+
 */
-define("EPL_ADLAN_0", "Instalar");
-define("EPL_ADLAN_1", "Desinstalar");
-define("EPL_ADLAN_2", "¿Está seguro que desea desinstalar este plugin?");
-define("EPL_ADLAN_3", "Confirme la desinstalación");
-define("EPL_ADLAN_4", "Desinstalar anulado.");
-define("EPL_ADLAN_5", "El procedimiento de instalación creará las entradas nuevas de preferencia.");
-define("EPL_ADLAN_6", "... entonces haz clic aquí para comenzar el procedimiento de instalación");
-define("EPL_ADLAN_7", "Tablas de bases de datos actualizadas con éxito.");
-define("EPL_ADLAN_8", "Configuración de preferencias creados con éxito.");
-define("EPL_ADLAN_9", "Comandos SQL no se pudo. Asegúrese de que actualizar todos los cambios están bien.");
-define("EPL_ADLAN_10", "Nombre");
-define("EPL_ADLAN_11", "Versión");
-define("EPL_ADLAN_13", "Compatible");
-define("EPL_ADLAN_14", "Descripción");
-define("EPL_ADLAN_15", "Lea el archivo Léame para obtener más información");
-define("EPL_ADLAN_16", "Información de plugin");
-define("EPL_ADLAN_17", "Más información...");
-define("EPL_ADLAN_18", "No se puede crear con éxito tablas para este plugin.");
-define("EPL_ADLAN_19", "Tablas de bases de datos creadas con éxito.");
-define("EPL_ADLAN_21", "Plugin ya está instalado.");
-define("EPL_ADLAN_22", "Instalado");
-define("EPL_ADLAN_23", "No instalado");
-define("EPL_ADLAN_24", "Actualización disponible");
-define("EPL_ADLAN_25", "Ninguna instalación necesaria");
-define("EPL_ADLAN_26", "... a continuación, haga clic aquí para comenzar a desinstalar procedimiento");
-define("EPL_ADLAN_27", "No se puede eliminar con éxito");
-define("EPL_ADLAN_28", "Tablas de base de datos eliminadas correctamente.");
-define("EPL_ADLAN_29", "Configuración de preferencias eliminado correctamente.");
-define("EPL_ADLAN_30", "por favor borrar manualmente.");
-define("EPL_ADLAN_31", "Por favor, ahora puedes borrar la carpeta");
-define("EPL_ADLAN_32", "y todos los archivos en su interior para completar el proceso de desinstalación.");
-define("EPL_ADLAN_33", "Plugin instalado con éxito.");
-define("EPL_ADLAN_34", "Plugin actualizado correctamente.");
-define("EPL_ADLAN_35", "Configuración del analizador agregada exitosamente.");
-define("EPL_ADLAN_36", "Insertar código analizador falló, formateado incorrectamente.");
-define("EPL_ADLAN_37", "Subir plugin (formato .zip)");
-define("EPL_ADLAN_38", "Cargar Plugin");
-define("EPL_ADLAN_39", "No podría cargar el archivo como la carpeta '.e_PLUGIN.' no tiene los permisos correctos - por favor, cambie los permisos de escritura y volver a subir el archivo.");
-define("EPL_ADLAN_40", "Mensaje de admin");
-define("EPL_ADLAN_41", "Ese archivo no parece ser un archivo .zip o .tar válido.");
-define("EPL_ADLAN_42", "Ha ocurrido un error, no un archivo el archivo");
-define("EPL_ADLAN_43", "El plugin se ha subido y agregar a la lista de plugins no instalada.");
-define("EPL_ADLAN_44", "Extracción y carga de plugin de auto está deshabilitado como subir archivos a la carpeta plugins no se permitieron en la actualidad - si usted quiere ser capaz de hacer esto, por favor, cambie los permisos de la carpeta '.e_PLUGIN.' para permitir subidas.");
-define("EPL_ADLAN_45", "Su menú ha subido y descomprimido, para activar ir a <a href=''.e_ADMIN.'menus.php'>la página de menús</a>.");
-define("EPL_ADLAN_46", "PCLZIP Extracto de error:");
-define("EPL_ADLAN_47", "PCLTAR Extracto de error:");
-define("EPL_ADLAN_48", "Código:");
-define("EPL_ADLAN_49", "Tablas que no se elimina durante la desinstalación proceso por petición");
-define("EPL_WEBSITE", "Sitio web");
-define("EPL_NOINSTALL", "Ninguna instalación necesaria, solo activar desde la pantalla de menús. Para desinstalar, borrar la");
-define("EPL_DIRECTORY", "directorio.");
-define("EPL_NOINSTALL_1", "Ninguna instalación necesaria, para eliminar eliminar el");
-define("EPL_UPGRADE", "Actualización");
-define("EPL_ADLAN_50", "Comentario eliminado correctamente");
-define("EPL_ADLAN_53", "Directorio no grabable");
-define("EPL_ADLAN_54", "Por favor, seleccione las opciones para desinstalar el plugin:");
-define("EPL_ADLAN_55", "Desinstalar plugin");
-define("EPL_ADLAN_57", "Eliminar tablas de plugin");
-define("EPL_ADLAN_58", "Si no se retiran las mesas, el plugin puede reinstalarse sin pérdida de datos.  No la creación de tablas durante la reinstalación. Mesas tendrán que ser eliminados manualmente para eliminar.");
-define("EPL_ADLAN_59", "Eliminar archivos de plugin");
-define("EPL_ADLAN_60", "e107 tratará de eliminar todos los archivos relacionados con el plugin.");
-define("EPL_ADLAN_62", "Cancelar la desinstalación");
-define("EPL_ADLAN_63", "Desinstalar:");
-define("EPL_ADLAN_64", "Carpeta de");
-define("EPL_ADLAN_70", "No instalado el plugin necesario:");
-define("EPL_ADLAN_71", "Versión más reciente del plugin necesaria:");
-define("EPL_ADLAN_72", "Versión:");
-define("EPL_ADLAN_73", "Necesaria extensión de PHP no cargado:");
-define("EPL_ADLAN_74", "Nueva versión PHP requerida:");
-define("EPL_ADLAN_75", "Versión más reciente de MySQL requerida:");
-define("EPL_ADLAN_76", "Error en plugin.xml");
-define("EPL_ADLAN_77", "No se puede encontrar plugin.xml");
-define("EPL_ADLAN_78", "Eliminar las clases de usuario creado por el plugin:");
-define("EPL_ADLAN_79", "Sólo eliminar estos si no se han utilizado para otros fines.");
-define("EPL_ADLAN_80", "Eliminar campos de usuario creados por el plugin:");
-define("EPL_ADLAN_81", "XHTML");
-define("EPL_ADLAN_82", "Icono");
-define("EPL_ADLAN_83", "Notas de la");
-define("EPL_ADLAN_84", "Instalación seleccionada");
-define("EPL_ADLAN_85", "Desinstalar seleccionada");
-define("EPL_ADLAN_86", "Todos los archivos extraídos");
-define("EPL_ADLAN_87", "Eliminación de archivos no pudo");
-define("EPL_ADLAN_88", "Hecho para v2");
-define("EPL_ADLAN_89", "Buscar en Internet");
-define("EPL_ADLAN_90", "Enrollamiento es actualmente necesaria para utilizar esta función. Comuníquese con su proveedor de alojamiento web para permitir el enrollamiento");
-define("EPL_ADLAN_91", "Destacados");
-define("EPL_ADLAN_92", "Compro");
-define("EPL_ADLAN_93", "Gratis");
-define("EPL_ADLAN_94", "Conexión de...");
-define("EPL_ADLAN_95", "Incapaz de continuar");
-define("EPL_ADLAN_96", "por ejemplo. http://website.com/some-plugin.zip");
-define("EPL_ADLAN_97", "Hubo un problema de extraer el archivo .zip al directorio de plugin.");
-define("EPL_ADLAN_98", "Archivo desconocido:");
-define("EPL_ADLAN_99", "Mensajes de error por encima de esta línea");
-define("EPL_ADLAN_100", "Haga clic aquí para instalar algunos");
-define("EPL_ADLAN_101", "No hay plugins instalados - [x].");
-define("EPL_ADLAN_102", "Este asistente construir un área de administración para tu plugin y generar un archivo plugin.xml de meta. Antes de empezar:");
-define("EPL_ADLAN_103", "Crear una nueva carpeta permisos de escritura en el directorio [x], por ejemplo. [b] myplugin [/ b]");
-define("EPL_ADLAN_105", "Crear la tabla utilizando phpMyAdmin en la misma base de datos como e107 y con el mismo prefijo de la tabla. Por ejemplo [b]e107_miplugin[/b]");
-define("EPL_ADLAN_106", "Seleccione la carpeta del plugin para comenzar.");
-define("EPL_ADLAN_107", "Construir un archivo de área de administración y xml para:");
-define("EPL_ADLAN_108", "Comprobar archivos de idioma:");
-define("EPL_ADLAN_109", "Información básica.");
-define("EPL_ADLAN_112", "Revise todos los campos y modificar si es necesario.");
-define("EPL_ADLAN_113", "Revisar todas las fichas antes de pulsar en 'Generate'.");
-define("EPL_ADLAN_114", "Plugin generador");
-define("EPL_ADLAN_115", "Paso 2");
-define("EPL_ADLAN_116", "Cuadro de texto");
-define("EPL_ADLAN_117", "Cuadro de texto (número de)");
-define("EPL_ADLAN_118", "Cuadro de texto (url)");
-define("EPL_ADLAN_119", "Área de texto");
-define("EPL_ADLAN_120", "Área de texto enriquecido");
-define("EPL_ADLAN_121", "Verdadero o falso");
-define("EPL_ADLAN_122", "Función personalizada");
-define("EPL_ADLAN_123", "Imagen");
-define("EPL_ADLAN_124", "Menú desplegable");
-define("EPL_ADLAN_125", "Desplegable (userclasses)");
-define("EPL_ADLAN_126", "Desplegable (idiomas)");
-define("EPL_ADLAN_127", "Icono");
-define("EPL_ADLAN_128", "Archivo");
-define("EPL_ADLAN_129", "Nombre de la preferencia");
-define("EPL_ADLAN_130", "Valor por defecto");
-define("EPL_ADLAN_131", "Tipo de campo...");
-define("EPL_ADLAN_132", "[x] se ha generado");
-define("EPL_ADLAN_133", "[x] le falta!");
-define("EPL_ADLAN_134", "Por favor crea [b] [/b] [x] en su directorio con el siguiente contenido: [y]");
-define("EPL_ADLAN_135", "El nombre del plugin. (Debe estar escrito en inglés)");
-define("EPL_ADLAN_136", "Si usted tiene un archivo de idioma, introduzca el valor LAN_XXX para el nombre del plugin");
-define("EPL_ADLAN_137", "Fecha de creación de tu plugin");
-define("EPL_ADLAN_138", "La versión de su plugin. Formato: x.x");
-define("EPL_ADLAN_139", "Compatible con esta versión de e107");
-define("EPL_ADLAN_140", "Nombre del autor");
-define("EPL_ADLAN_141", "URL del sitio web del autor");
-define("EPL_ADLAN_142", "Una breve descripción de una línea del plugin");
-define("EPL_ADLAN_143", "(Debe estar escrito en inglés)");
-define("EPL_ADLAN_144", "Palabra clave o etiqueta para este plugin");
-define("EPL_ADLAN_145", "Una descripción completa del plugin");
-define("EPL_ADLAN_146", "¿Qué categoría de plugin es este?");
-define("EPL_ADLAN_147", "Configuración");
-define("EPL_ADLAN_148", "usuarios de");
-define("EPL_ADLAN_149", "contenido");
-define("EPL_ADLAN_150", "herramientas");
-define("EPL_ADLAN_151", "administrar");
-define("EPL_ADLAN_152", "Misc");
-define("EPL_ADLAN_153", "menú");
-define("EPL_ADLAN_154", "Acerca de");
-define("EPL_ADLAN_155", "Guardado:");
-define("EPL_ADLAN_156", "No podía guardar:");
-define("EPL_ADLAN_157", "Área principal");
-define("EPL_ADLAN_158", "Categorías");
-define("EPL_ADLAN_159", "Otros 1");
-define("EPL_ADLAN_160", "Otros 2");
-define("EPL_ADLAN_161", "Otros 3");
-define("EPL_ADLAN_162", "Otros 4");
-define("EPL_ADLAN_163", "Excluir esta tabla");
-define("EPL_ADLAN_164", "Campo");
-define("EPL_ADLAN_165", "Pie de foto");
-define("EPL_ADLAN_166", "Tipo");
-define("EPL_ADLAN_167", "Datos");
-define("EPL_ADLAN_168", "Ancho");
-define("EPL_ADLAN_169", "Lote");
-define("EPL_ADLAN_170", "Filtro");
-define("EPL_ADLAN_171", "En línea");
-define("EPL_ADLAN_172", "Validar");
-define("EPL_ADLAN_173", "Pantalla");
-define("EPL_ADLAN_174", "Punta de Ayuda");
-define("EPL_ADLAN_175", "Parámetros para Leer");
-define("EPL_ADLAN_176", "Parámetros para Escribir");
-define("EPL_ADLAN_177", "Se requiere para llenar el campo");
-define("EPL_ADLAN_178", "Aparece por defecto");
-define("EPL_ADLAN_179", "Cuadro de texto");
-define("EPL_ADLAN_180", "Escondido");
-define("EPL_ADLAN_181", "Verdadero o falso");
-define("EPL_ADLAN_182", "Cuadro de texto (número de)");
-define("EPL_ADLAN_183", "Menú desplegable");
-define("EPL_ADLAN_184", "Desplegable (userclasses)");
-define("EPL_ADLAN_186", "Función personalizada");
-define("EPL_ADLAN_187", "Escondido");
-define("EPL_ADLAN_188", "Usuario");
-define("EPL_ADLAN_189", "Cuadro de texto");
-define("EPL_ADLAN_190", "Menú desplegable");
-define("EPL_ADLAN_191", "Función personalizada");
-define("EPL_ADLAN_192", "Escondido");
-define("EPL_ADLAN_193", "Cuadro de texto");
-define("EPL_ADLAN_194", "Cuadro de texto (url)");
-define("EPL_ADLAN_195", "Cuadro de texto (email)");
-define("EPL_ADLAN_196", "Cuadro de texto (ip)");
-define("EPL_ADLAN_197", "Cuadro de texto (número de)");
-define("EPL_ADLAN_198", "Cuadro de texto (contraseña)");
-define("EPL_ADLAN_199", "Cuadro de texto (palabras clave)");
-define("EPL_ADLAN_200", "Menú desplegable");
-define("EPL_ADLAN_201", "Desplegable (userclasses)");
-define("EPL_ADLAN_202", "Desplegable (idiomas)");
-define("EPL_ADLAN_203", "Icono");
-define("EPL_ADLAN_204", "Imagen");
-define("EPL_ADLAN_205", "Archivo");
-define("EPL_ADLAN_206", "Función personalizada");
-define("EPL_ADLAN_207", "Escondido");
-define("EPL_ADLAN_208", "Área de texto");
-define("EPL_ADLAN_209", "Área de texto enriquecido");
-define("EPL_ADLAN_210", "Cuadro de texto");
-define("EPL_ADLAN_211", "Cuadro de texto (palabras clave)");
-define("EPL_ADLAN_212", "Función personalizada");
-define("EPL_ADLAN_213", "Imagen (string)");
-define("EPL_ADLAN_214", "Imágenes (matriz)");
-define("EPL_ADLAN_215", "Escondido");
-define("EPL_ADLAN_216", "Haga clic aquí");
-define("EPL_ADLAN_217", "[x] al vist tu zona de administración generados");
-define("EPL_ADLAN_218", "No podría escribir a [x]");
-define("EPL_ADLAN_219", "No hay archivos se han creado. Por favor copia y pega el siguiente código en los archivos.");
-define("EPL_ADLAN_220", "Buscar Plugins");
-define("EPL_ADLAN_221", "Verificación del archivo de idioma");
-define("EPL_ADLAN_222", "Archivos de plugin");
-define("EPL_ADLAN_223", "Utiliza");
-define("EPL_ADLAN_224", "Sin usar");
-define("EPL_ADLAN_225", "No está seguro");
-define("EPL_ADLAN_226", "Archivo de idioma plugin Check");
-define("EPL_ADLAN_227", "Exploración de cambios");
-define("EPL_ADLAN_228", "Carpetas de plugin se escanean cada minutos [x] para los cambios. Haga clic en el botón de abajo para explorar ahora.");
-define("EPL_ADLAN_229", "Actualización");
-define("EPL_ADLAN_230", "Descarga e instalación:");
-define("EPL_ADLAN_231", "Quitar iconos de Media-Manager");
-define("EPL_ADLAN_232", "Crear archivos");
-define("TPVLAN_81", "Descargando ...");
-define("TPVLAN_82", "¡Descarga completa!");
-define("EPL_ADLAN_233", "Agregarndo enlace:");
-define("EPL_ADLAN_234", "Eliminando enlaceo:");
-define("EPL_ADLAN_235", "Descarga automática no es posible.");
-define("EPL_ADLAN_236", "Descargar manualmente");
-define("EPL_ADLAN_237", "Descargar");
-define("EPL_ADLAN_238", "¡Instalación completa!");
-define("EPL_ADLAN_239", "Agregando tabla:");
-define("EPL_ADLAN_240", "Quitando tabla:");
-define("EPL_ADLAN_241", "Agregando preferencias:");
-define("EPL_ADLAN_242", "Quitando preferencias:");
-define("EPL_ADLAN_243", "Actualizando preferencias:");
-define("EPL_ADLAN_244", "Sólo se permiten 5 categorías de medios durante la instalación.");
-define("EPL_ADLAN_245", "Agregando categoría de medios: [x]");
-define("EPL_ADLAN_246", "Eliminando todas las categorías de medios propiedad de: [x]");
-define("EPL_ADLAN_247", "Actualizaciones que se instalarán");
-define("EPL_ADLAN_249", "Agregando campo extendido:");
-define("EPL_ADLAN_250", "Quitando campo extendido:");
-define("EPL_ADLAN_251", "Campo extendido en el lugar:");
-define("EPL_ADLAN_252", "Permisos:");
-define("EPL_ADLAN_253", "Terminado");
-define("LAN_RELEASED", "Liberado");
-define("LAN_REPAIR_PLUGIN_SETTINGS", "Reparar los ajustes del complemento");
-define("LAN_SYNC_WITH_GIT_REPO", "Sincronizar con Git Repo");
-define("LAN_ADDONS", "Complementos");
-define("LAN_UPGRADE_SUCCESSFUL", "Actualización exitosa");
-define("LAN_INSTALL_SUCCESSFUL", "Instalación exitosa");
-define("LAN_INSTALL_FAIL", "Error de instalación");
-define("LAN_UNINSTALL_FAIL", "No se puede desinstalar!");
-define("LAN_PLUGIN_IS_USED", "[X] Plugin es utilizado por:");
-define("EPL_ADLAN_254", "Esto verificará los archivos de idioma de su complemento para detectar errores y definiciones LAN comunes o duplicadas.");
-define("EPL_ADLAN_255", "Sobrescribir archivos");
-define("EPL_ADLAN_256", "Saltado [x] (ya existe)");
-define("EPL_ADLAN_257","Sólo lectura");
+
+return [
+	'EPL_ADLAN_0' => "Instalar",
+	'EPL_ADLAN_1' => "Desinstalar",
+	'EPL_ADLAN_2' => "¿Está seguro de que desea desinstalar este plugin?",
+	'EPL_ADLAN_3' => "Confirmar desinstalación",
+	'EPL_ADLAN_4' => "Desinstalación cancelada.",
+	'EPL_ADLAN_5' => "El proceso de instalación creará nuevas entradas de preferencias.",
+	'EPL_ADLAN_6' => "... luego haga clic aquí para iniciar el proceso de instalación",
+	'EPL_ADLAN_7' => "Tablas de la base de datos actualizadas correctamente.",
+	'EPL_ADLAN_8' => "Configuraciones de preferencias creadas exitosamente.",
+	'EPL_ADLAN_9' => "Comandos SQL fallidos. Verifique que todos los cambios de actualización sean correctos.",
+	'EPL_ADLAN_10' => "Nombre",
+	'EPL_ADLAN_11' => "Versión",
+	'EPL_ADLAN_13' => "Compatible",
+	'EPL_ADLAN_14' => "Descripción",
+	'EPL_ADLAN_15' => "Lea el archivo README para más información",
+	'EPL_ADLAN_16' => "Información del Plugin",
+	'EPL_ADLAN_17' => "Más información...",
+	'EPL_ADLAN_18' => "No se pudieron crear las tablas para este plugin.",
+	'EPL_ADLAN_19' => "Tablas de la base de datos creadas correctamente.",
+	'EPL_ADLAN_21' => "El plugin ya está instalado.",
+	'EPL_ADLAN_22' => "Instalado",
+	'EPL_ADLAN_23' => "No instalado",
+	'EPL_ADLAN_24' => "Actualización disponible",
+	'EPL_ADLAN_25' => "No se requiere instalación",
+	'EPL_ADLAN_26' => "... luego haga clic aquí para iniciar el proceso de desinstalación",
+	'EPL_ADLAN_27' => "No se pudo eliminar ",
+	'EPL_ADLAN_28' => "Tablas de la base de datos eliminadas correctamente.",
+	'EPL_ADLAN_29' => "Configuraciones de preferencias eliminadas correctamente.",
+	'EPL_ADLAN_30' => "por favor elimínelo manualmente.",
+	'EPL_ADLAN_31' => "Ahora elimine la carpeta ",
+	'EPL_ADLAN_32' => "y todos los archivos dentro para completar la desinstalación.",
+	'EPL_ADLAN_33' => "Plugin instalado correctamente.",
+	'EPL_ADLAN_34' => "Plugin actualizado correctamente.",
+	'EPL_ADLAN_35' => "Configuraciones del analizador añadidas correctamente.",
+	'EPL_ADLAN_36' => "Inserción de código del analizador fallida, formato incorrecto.",
+	'EPL_ADLAN_37' => "Subir plugin (formato .zip)",
+	'EPL_ADLAN_38' => "Subir Plugin",
+	'EPL_ADLAN_39' => "No se pudo subir el archivo porque la carpeta ".e_PLUGIN." no tiene los permisos correctos - cambie los permisos de escritura y vuelva a subir el archivo.",
+	'EPL_ADLAN_40' => "Mensaje de Administración",
+	'EPL_ADLAN_41' => "El archivo no parece ser un archivo .zip o .tar válido.",
+	'EPL_ADLAN_42' => "Ocurrió un error, no se pudo descomprimir el archivo",
+	'EPL_ADLAN_43' => "Su plugin ha sido subido y añadido a la lista de plugins no instalados.",
+	'EPL_ADLAN_44' => "La subida y extracción automática de plugins está desactivada ya que actualmente no se permiten subidas a su carpeta de plugins - si desea habilitar esto, cambie los permisos en su carpeta ".e_PLUGIN." para permitir subidas.",
+	'EPL_ADLAN_45' => "Su elemento de menú ha sido subido y descomprimido, para activarlo vaya a <a href='".e_ADMIN."menus.php'>su página de menús</a>.",
+	'EPL_ADLAN_46' => "Error de extracción PCLZIP:",
+	'EPL_ADLAN_47' => "Error de extracción PCLTAR: ",
+	'EPL_ADLAN_48' => "código:",
+	'EPL_ADLAN_49' => "Tablas no eliminadas durante la desinstalación por solicitud",
+	'EPL_WEBSITE' => "Sitio web",
+	'EPL_NOINSTALL' => "No se requiere instalación, active desde su pantalla de menús. Para desinstalar, elimine el ",
+	'EPL_DIRECTORY' => "directorio.",
+	'EPL_NOINSTALL_1' => "No se requiere instalación, para eliminar borre el ",
+	'EPL_UPGRADE' => "Actualizar a:",
+	'EPL_ADLAN_50' => "Comentarios eliminados correctamente",
+	'EPL_ADLAN_53' => "Directorio no escribible",
+	'EPL_ADLAN_54' => "Seleccione las opciones para desinstalar el plugin:",
+	'EPL_ADLAN_55' => "Desinstalar plugin",
+	'EPL_ADLAN_57' => "Eliminar tablas del plugin",
+	'EPL_ADLAN_58' => "Si no se eliminan las tablas, el plugin puede reinstalarse sin pérdida de datos. La creación de tablas durante la reinstalación fallará. Las tablas deberán eliminarse manualmente.",
+	'EPL_ADLAN_59' => "Eliminar archivos del plugin",
+	'EPL_ADLAN_60' => "e107 intentará eliminar todos los archivos relacionados con el plugin.",
+	'EPL_ADLAN_62' => "Cancelar desinstalación",
+	'EPL_ADLAN_63' => "Desinstalar:",
+	'EPL_ADLAN_64' => "Carpeta",
+	'EPL_ADLAN_70' => "Plugin requerido no instalado: ",
+	'EPL_ADLAN_71' => "Se requiere versión más reciente del plugin: ",
+	'EPL_ADLAN_72' => " Versión: ",
+	'EPL_ADLAN_73' => "Extensión PHP requerida no cargada: ",
+	'EPL_ADLAN_74' => "Se requiere versión PHP más reciente: ",
+	'EPL_ADLAN_75' => "Se requiere versión MySQL más reciente: ",
+	'EPL_ADLAN_76' => "Error en plugin.xml",
+	'EPL_ADLAN_77' => "No se encuentra plugin.xml",
+	'EPL_ADLAN_78' => "Eliminar Clases de Usuario creadas por el plugin:",
+	'EPL_ADLAN_79' => "Solo elimine estas si no las ha usado para otros propósitos.",
+	'EPL_ADLAN_80' => "Eliminar campos extendidos de usuario creados por el plugin:",
+	'EPL_ADLAN_81' => "Xhtml",
+	'EPL_ADLAN_82' => "Icono",
+	'EPL_ADLAN_83' => "Notas",
+	'EPL_ADLAN_84' => "Instalar Seleccionados",
+	'EPL_ADLAN_85' => "Desinstalar Seleccionados",
+	'EPL_ADLAN_86' => "Todos los archivos eliminados de ",
+	'EPL_ADLAN_87' => "Error al eliminar archivo ",
+	'EPL_ADLAN_88' => "Creado para v2",
+	'EPL_ADLAN_89' => "Buscar en línea",
+	'EPL_ADLAN_90' => "Se requiere cURL para esta función. Contacte a su proveedor de hosting para habilitar cURL",
+	'EPL_ADLAN_91' => "Destacado",
+	'EPL_ADLAN_92' => "Comprar",
+	'EPL_ADLAN_93' => "Gratis",
+	'EPL_ADLAN_94' => "Conectando...",
+	'EPL_ADLAN_95' => "No se puede continuar",
+	'EPL_ADLAN_96' => "ej. https://website.com/some-plugin.zip",
+	'EPL_ADLAN_97' => "Hubo un problema al extraer el archivo .zip a su directorio de plugins.",
+	'EPL_ADLAN_98' => "Archivo desconocido:",
+	'EPL_ADLAN_99' => "Mensajes de error arriba de esta línea",
+	'EPL_ADLAN_100' => "haga clic aquí para instalar algunos",
+	'EPL_ADLAN_101' => "No hay plugins instalados - [x].",
+	'EPL_ADLAN_102' => "Este asistente creará un área de administración para su plugin y generará un archivo plugin.xml. Antes de comenzar:",
+	'EPL_ADLAN_103' => "Cree una carpeta escribible en el directorio [x] ej. [b]miplugin[/b]",
+	'EPL_ADLAN_105' => "Cree su tabla usando phpMyAdmin en la misma base de datos que e107 y con el mismo prefijo de tabla. ej. [b]e107_myplugin[/b]",
+	'EPL_ADLAN_106' => "Seleccione la carpeta de su plugin para comenzar.",
+	'EPL_ADLAN_107' => "Construir área de administración y archivo xml para:",
+	'EPL_ADLAN_108' => "Verificar archivos de idioma:",
+	'EPL_ADLAN_109' => "Información Básica",
+	'EPL_ADLAN_112' => "Revise todos los campos y modifique si es necesario.",
+	'EPL_ADLAN_113' => "Revise TODAS las pestañas antes de hacer clic en 'Generar'.",
+	'EPL_ADLAN_114' => "Creador de Plugins",
+	'EPL_ADLAN_115' => "Paso 2",
+	'EPL_ADLAN_116' => "Caja de Texto",
+	'EPL_ADLAN_117' => "Caja de Texto (número)",
+	'EPL_ADLAN_118' => "Caja de Texto (url)",
+	'EPL_ADLAN_119' => "Área de Texto",
+	'EPL_ADLAN_120' => "Área de Texto Enriquecido",
+	'EPL_ADLAN_121' => "Verdadero/Falso",
+	'EPL_ADLAN_122' => "Función Personalizada",
+	'EPL_ADLAN_123' => "Imagen",
+	'EPL_ADLAN_124' => "Desplegable",
+	'EPL_ADLAN_125' => "Desplegable (clases de usuario)",
+	'EPL_ADLAN_126' => "Desplegable (idiomas)",
+	'EPL_ADLAN_127' => "Icono",
+	'EPL_ADLAN_128' => "Archivo",
+	'EPL_ADLAN_129' => "Nombre de Preferencia",
+	'EPL_ADLAN_130' => "Valor Predeterminado",
+	'EPL_ADLAN_131' => "Tipo de Campo...",
+	'EPL_ADLAN_132' => "[x] ha sido generado",
+	'EPL_ADLAN_133' => "¡Falta [x]!",
+	'EPL_ADLAN_134' => "Cree [b][x][/b] en su directorio de plugin con el siguiente contenido: [y]",
+	'EPL_ADLAN_135' => "Nombre de su plugin. (Debe estar escrito en inglés)",
+	'EPL_ADLAN_136' => "Si tiene un archivo de idioma, ingrese el valor LAN_XXX para el nombre del plugin",
+	'EPL_ADLAN_137' => "Fecha de creación de su plugin",
+	'EPL_ADLAN_138' => "Versión de su plugin. Formato: x.x o x.x.x",
+	'EPL_ADLAN_139' => "Compatible con esta versión de e107",
+	'EPL_ADLAN_140' => "Nombre del Autor",
+	'EPL_ADLAN_141' => "URL del Sitio del Autor",
+	'EPL_ADLAN_142' => "Descripción breve de una línea del plugin",
+	'EPL_ADLAN_143' => "(Debe estar escrito en inglés)",
+	'EPL_ADLAN_144' => "Palabra Clave/Etiqueta para este plugin",
+	'EPL_ADLAN_145' => "Descripción completa del plugin",
+	'EPL_ADLAN_146' => "¿En qué categoría pertenece este plugin?",
+	'EPL_ADLAN_147' => "configuraciones",
+	'EPL_ADLAN_148' => "usuarios",
+	'EPL_ADLAN_149' => "contenido",
+	'EPL_ADLAN_150' => "herramientas",
+	'EPL_ADLAN_151' => "gestión",
+	'EPL_ADLAN_152' => "misceláneo",
+	'EPL_ADLAN_153' => "menú",
+	'EPL_ADLAN_154' => "acerca de",
+	'EPL_ADLAN_155' => "Guardado:",
+	'EPL_ADLAN_156' => "No se pudo guardar:",
+	'EPL_ADLAN_157' => "Área Principal",
+	'EPL_ADLAN_158' => "Categorías",
+	'EPL_ADLAN_159' => "Otro 1",
+	'EPL_ADLAN_160' => "Otro 2",
+	'EPL_ADLAN_161' => "Otro 3",
+	'EPL_ADLAN_162' => "Otro 4",
+	'EPL_ADLAN_163' => "Excluir esta tabla",
+	'EPL_ADLAN_164' => "Campo",
+	'EPL_ADLAN_165' => "Etiqueta",
+	'EPL_ADLAN_166' => "Tipo",
+	'EPL_ADLAN_167' => "Datos",
+	'EPL_ADLAN_168' => "Ancho",
+	'EPL_ADLAN_169' => "Lote",
+	'EPL_ADLAN_170' => "Filtro",
+	'EPL_ADLAN_171' => "En línea",
+	'EPL_ADLAN_172' => "Validar",
+	'EPL_ADLAN_173' => "Mostrar",
+	'EPL_ADLAN_174' => "Ayuda Emergente",
+	'EPL_ADLAN_175' => "Parámetros de Lectura",
+	'EPL_ADLAN_176' => "Parámetros de Escritura",
+	'EPL_ADLAN_177' => "El campo es obligatorio",
+	'EPL_ADLAN_178' => "Mostrado por Defecto",
+	'EPL_ADLAN_179' => "Caja de Texto",
+	'EPL_ADLAN_180' => "Oculto",
+	'EPL_ADLAN_181' => "Verdadero/Falso",
+	'EPL_ADLAN_182' => "Caja de Texto (número)",
+	'EPL_ADLAN_183' => "Desplegable",
+	'EPL_ADLAN_184' => "Desplegable (clases de usuario)",
+	'EPL_ADLAN_186' => "Función Personalizada",
+	'EPL_ADLAN_187' => "Oculto",
+	'EPL_ADLAN_188' => "Usuario",
+	'EPL_ADLAN_189' => "Caja de Texto",
+	'EPL_ADLAN_190' => "Desplegable",
+	'EPL_ADLAN_191' => "Función Personalizada",
+	'EPL_ADLAN_192' => "Oculto",
+	'EPL_ADLAN_193' => "Caja de Texto",
+	'EPL_ADLAN_194' => "Caja de Texto (url)",
+	'EPL_ADLAN_195' => "Caja de Texto (email)",
+	'EPL_ADLAN_196' => "Caja de Texto (ip)",
+	'EPL_ADLAN_197' => "Caja de Texto (número)",
+	'EPL_ADLAN_198' => "Caja de Texto (contraseña)",
+	'EPL_ADLAN_199' => "Caja de Texto (palabras clave)",
+	'EPL_ADLAN_200' => "Desplegable",
+	'EPL_ADLAN_201' => "Desplegable (clases de usuario)",
+	'EPL_ADLAN_202' => "Desplegable (idiomas)",
+	'EPL_ADLAN_203' => "Icono",
+	'EPL_ADLAN_204' => "Imagen",
+	'EPL_ADLAN_205' => "Archivo",
+	'EPL_ADLAN_206' => "Función Personalizada",
+	'EPL_ADLAN_207' => "Oculto",
+	'EPL_ADLAN_208' => "Área de Texto",
+	'EPL_ADLAN_209' => "Área de Texto Enriquecido",
+	'EPL_ADLAN_210' => "Caja de Texto",
+	'EPL_ADLAN_211' => "Caja de Texto (palabras clave)",
+	'EPL_ADLAN_212' => "Función Personalizada",
+	'EPL_ADLAN_213' => "Imagen (cadena)",
+	'EPL_ADLAN_214' => "Imágenes (array)",
+	'EPL_ADLAN_215' => "Oculto",
+	'EPL_ADLAN_216' => "Haga Clic Aquí",
+	'EPL_ADLAN_217' => "[x] para visitar su área de administración generada",
+	'EPL_ADLAN_218' => "No se pudo escribir en [x]",
+	'EPL_ADLAN_219' => "No se han creado archivos. Copie y pegue el código a continuación en sus archivos.",
+	'EPL_ADLAN_220' => "Buscar Plugins",
+	'EPL_ADLAN_221' => "Verificación de Archivos de Idioma",
+	'EPL_ADLAN_222' => "Archivos del Plugin",
+	'EPL_ADLAN_223' => "Usado",
+	'EPL_ADLAN_224' => "No Usado",
+	'EPL_ADLAN_225' => "Incierto",
+	'EPL_ADLAN_226' => "Verificación de Archivos de Idioma del Plugin",
+	'EPL_ADLAN_227' => "Buscar Cambios",
+	'EPL_ADLAN_228' => "Las carpetas de plugins se escanean cada [x] minutos en busca de cambios. Haga clic en el botón para escanear ahora.",
+	'EPL_ADLAN_229' => "Actualizar",
+	'EPL_ADLAN_230' => "Descargando e Instalando: ",
+	'EPL_ADLAN_231' => "Eliminar iconos del Gestor Multimedia",
+	'EPL_ADLAN_232' => "Crear Archivos",
+	'EPL_ADLAN_233' => "Añadiendo Enlace:", 
+	'EPL_ADLAN_234' => "Eliminando Enlace:", 
+	'EPL_ADLAN_235' => "Descarga automática no posible.",
+	'EPL_ADLAN_236' => "Descargue Manualmente",
+	'EPL_ADLAN_237' => "Descargar",
+	'EPL_ADLAN_238' => "¡Instalación Completa!",
+	'EPL_ADLAN_239' => "Añadiendo Tabla:",
+	'EPL_ADLAN_240' => "Eliminando Tabla:",
+	'EPL_ADLAN_241' => "Añadiendo Pref:", 
+	'EPL_ADLAN_242' => "Eliminando Pref:",
+	'EPL_ADLAN_243' => "Actualizando Pref:",
+	'EPL_ADLAN_244' => "Solo se permiten 5 Categorías Multimedia durante la instalación.",
+	'EPL_ADLAN_245' => "Añadiendo Categoría Multimedia: [x]",  
+	'EPL_ADLAN_246' => "Eliminando Todas las Categorías Multimedia de: [x]", 
+	'EPL_ADLAN_247' => "Actualizaciones por Instalar",
+	'EPL_ADLAN_249' => "Añadiendo Campo Extendido: ",  
+	'EPL_ADLAN_250' => "Eliminando Campo Extendido: ",  
+	'EPL_ADLAN_251' => "Campo Extendido dejado en su lugar: ",  
+	'EPL_ADLAN_252' => "Perm: ",
+	'EPL_ADLAN_253' => "Completado",
+	'LAN_RELEASED' => "Publicado",
+	'LAN_REPAIR_PLUGIN_SETTINGS' => "Reparar configuraciones del plugin",
+	'LAN_SYNC_WITH_GIT_REPO' => "Sincronizar con Repositorio Git",
+	'LAN_ADDONS' => "Complementos",
+	'LAN_UPGRADE_SUCCESSFUL' => "Actualización exitosa",
+	'LAN_INSTALL_SUCCESSFUL' => "Instalación exitosa",
+	'LAN_INSTALL_FAIL' => "¡Instalación fallida!",
+	'LAN_UNINSTALL_FAIL' => "¡No se pudo desinstalar!",
+	'LAN_PLUGIN_IS_USED' => "[x] plugin es usado por:",
+	'EPL_ADLAN_254' => "Esto verificará los archivos de idioma de su plugin en busca de errores y definiciones LAN duplicadas.",
+	'EPL_ADLAN_255' => "Sobrescribir Archivos",
+	'EPL_ADLAN_256' => "Omitido [x] (ya existe)",
+	'EPL_ADLAN_257' => "Solo Lectura",
+];
